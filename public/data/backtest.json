@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T20:15:18.230Z",
+  "generatedAt": "2026-12-06T06:55:50.629Z",
   "dataset": {
     "source": "https://github.com/Greco1899/scrape_ufc_stats",
     "license": "GPL-3.0 (repository LICENSE file)",
     "upstream": "ufcstats.com (scraped by the repository author)",
-    "retrievedAt": "2026-12-05T20:11:20.197Z",
+    "retrievedAt": "2026-12-06T06:51:49.574Z",
     "files": [
       {
         "name": "ufc_event_details.csv",
@@ -4431,7 +4431,7 @@
     "dataVersion": "fe6210b7a33e",
     "oddsDataVersion": null,
     "featurePipeline": "features-3",
-    "codeCommit": "ff7759ebe62eac23638db7e062442d27066f510c",
+    "codeCommit": "49350c5a6dccd342ee50760e67cfe2a7f595dc38",
     "codeDirty": false,
     "node": "v22.23.5",
     "seed": 20261025,
