@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-10T14:01:02.299Z",
+  "generatedAt": "2026-12-11T09:05:13.553Z",
   "dataset": {
     "source": "https://github.com/Greco1899/scrape_ufc_stats",
     "license": "GPL-3.0 (repository LICENSE file)",
     "upstream": "ufcstats.com (scraped by the repository author)",
-    "retrievedAt": "2026-12-10T13:57:02.742Z",
+    "retrievedAt": "2026-12-11T09:02:34.014Z",
     "files": [
       {
         "name": "ufc_event_details.csv",
         "url": "https://raw.githubusercontent.com/Greco1899/scrape_ufc_stats/main/ufc_event_details.csv",
-        "bytes": 103431,
-        "sha256": "a9a39f9f23798ec2f175576e4bb1e2f89e621c13a6325c7b160448a36a013925"
+        "bytes": 103687,
+        "sha256": "e96606ac5e7c5ee6834b86d7c41c273a04948da5d815b52fe8f30d02fcd361d5"
       },
       {
         "name": "ufc_fight_results.csv",
         "url": "https://raw.githubusercontent.com/Greco1899/scrape_ufc_stats/main/ufc_fight_results.csv",
-        "bytes": 2123100,
-        "sha256": "22a60bbabeb7d94fb458b51f36824bb52b227f2905ca438dabc4ed9f1eb5e33b"
+        "bytes": 2128191,
+        "sha256": "a4cbb9ef60f3d8e6b3595ad945ebd0e8168b0c3cfcd49cd6047f599d5ad1670d"
       },
       {
         "name": "ufc_fighter_tott.csv",
@@ -27,8 +27,8 @@
       {
         "name": "ufc_fight_stats.csv",
         "url": "https://raw.githubusercontent.com/Greco1899/scrape_ufc_stats/main/ufc_fight_stats.csv",
-        "bytes": 7732632,
-        "sha256": "4ddcda763e61878f1bd6a5cd13878b78e6fa3c99bf5274d71874e250c3d19a0c"
+        "bytes": 7750324,
+        "sha256": "a231003b3fc6be2c8bea8dd0b7db621c2e96ab37fefa8fadf44d52f12f474aee"
       },
       {
         "name": "LICENSE",
@@ -39,23 +39,23 @@
     ]
   },
   "ingest": {
-    "rowsRead": 9040,
-    "bouts": 9013,
+    "rowsRead": 9062,
+    "bouts": 9035,
     "droppedNoEvent": 27,
     "droppedBadBout": 0,
     "droppedBadOutcome": 0,
     "results": {
-      "a": 4391,
-      "b": 4465,
+      "a": 4403,
+      "b": 4475,
       "draw": 67,
       "nc": 90
     },
     "fighterProfiles": 4621,
     "ambiguousNames": 18,
-    "firstDate": "1994-03-11",
-    "lastDate": "2026-11-21",
+    "firstDate": "1993-11-12",
+    "lastDate": "2026-12-05",
     "statsCoverage": {
-      "boutsWithStats": 8992,
+      "boutsWithStats": 9014,
       "statsRowsSkipped": 42,
       "statsBoutsUnmatched": 27
     }
@@ -104,57 +104,57 @@
     "eloKValidation": [
       {
         "k": 16,
-        "logLoss": 0.687818871079074
+        "logLoss": 0.6878159307892779
       },
       {
         "k": 24,
-        "logLoss": 0.6860955958745016
+        "logLoss": 0.6860902875730213
       },
       {
         "k": 32,
-        "logLoss": 0.6848328572882619
+        "logLoss": 0.6848253341335763
       },
       {
         "k": 48,
-        "logLoss": 0.6833978256166638
+        "logLoss": 0.6833871798266121
       },
       {
         "k": 64,
-        "logLoss": 0.6831149377419204
+        "logLoss": 0.683103045748912
       },
       {
         "k": 96,
-        "logLoss": 0.6852122946668752
+        "logLoss": 0.6852013776179035
       },
       {
         "k": 128,
-        "logLoss": 0.6901878113599644
+        "logLoss": 0.6901794898759905
       }
     ],
     "statsDecay": 0.9,
     "statsDecayValidation": [
       {
         "decay": 1,
-        "logLoss": 0.6888651655449
+        "logLoss": 0.6898715555376446
       },
       {
         "decay": 0.9,
-        "logLoss": 0.6879400469567215
+        "logLoss": 0.6889455918383272
       },
       {
         "decay": 0.8,
-        "logLoss": 0.6884931803124777
+        "logLoss": 0.6895538037047714
       },
       {
         "decay": 0.7,
-        "logLoss": 0.6897132282329825
+        "logLoss": 0.6908342489323864
       }
     ],
     "rows": {
-      "total": 9013,
-      "scoredDecisive": 8856,
+      "total": 9035,
+      "scoredDecisive": 8878,
       "excludedDrawOrNoContest": 157,
-      "testScored": 6352,
+      "testScored": 6366,
       "testPeriod": "2014-2026"
     },
     "models": [
@@ -162,18 +162,18 @@
         "id": "coin",
         "label": "Coin flip (0.5)",
         "metrics": {
-          "n": 6352,
-          "logLoss": 0.6931471805600184,
+          "n": 6366,
+          "logLoss": 0.6931471805600187,
           "brier": 0.25,
           "accuracy": 0.5,
-          "ece": 0.004880352644836272,
+          "ece": 0.004869619855482232,
           "reliability": [
             {
               "lo": 0.5,
               "hi": 0.55,
-              "n": 6352,
+              "n": 6366,
               "meanPredicted": 0.5,
-              "observed": 0.49511964735516373
+              "observed": 0.49513038014451777
             },
             {
               "lo": 0.55,
@@ -247,68 +247,68 @@
           "hi": 0.6931471805599451
         },
         "logLossVsElo": {
-          "estimate": 0.011278252249532683,
-          "lo": 0.007164522121571632,
-          "hi": 0.015082297084307144
+          "estimate": 0.011488308262148915,
+          "lo": 0.007728017333914263,
+          "hi": 0.015298517475326356
         }
       },
       {
         "id": "elo",
         "label": "Elo only",
         "metrics": {
-          "n": 6352,
-          "logLoss": 0.6818689283104123,
-          "brier": 0.24444292492033945,
-          "accuracy": 0.5574622166246851,
-          "ece": 0.010444475104967344,
+          "n": 6366,
+          "logLoss": 0.6816588722977963,
+          "brier": 0.2443415187099327,
+          "accuracy": 0.5577285579641847,
+          "ece": 0.01011720575932716,
           "reliability": [
             {
               "lo": 0.5,
               "hi": 0.55,
-              "n": 3120,
-              "meanPredicted": 0.5235882693622429,
-              "observed": 0.5182692307692308
+              "n": 3126,
+              "meanPredicted": 0.5235593618691753,
+              "observed": 0.5182341650671785
             },
             {
               "lo": 0.55,
               "hi": 0.6,
-              "n": 1846,
-              "meanPredicted": 0.5734385288929027,
-              "observed": 0.5644637053087758
+              "n": 1848,
+              "meanPredicted": 0.5734353280884913,
+              "observed": 0.5643939393939394
             },
             {
               "lo": 0.6,
               "hi": 0.65,
-              "n": 864,
-              "meanPredicted": 0.6227804366082681,
-              "observed": 0.6041666666666666
+              "n": 867,
+              "meanPredicted": 0.6227260277636933,
+              "observed": 0.6055363321799307
             },
             {
               "lo": 0.65,
               "hi": 0.7,
-              "n": 361,
-              "meanPredicted": 0.670462161539326,
-              "observed": 0.6426592797783933
+              "n": 363,
+              "meanPredicted": 0.6704516131065663,
+              "observed": 0.6446280991735537
             },
             {
               "lo": 0.7,
               "hi": 0.75,
-              "n": 103,
-              "meanPredicted": 0.7215883538219129,
-              "observed": 0.6893203883495146
+              "n": 104,
+              "meanPredicted": 0.7215012873458208,
+              "observed": 0.6923076923076923
             },
             {
               "lo": 0.75,
               "hi": 0.8,
               "n": 46,
-              "meanPredicted": 0.7714690258810891,
+              "meanPredicted": 0.7714651482525419,
               "observed": 0.7391304347826086
             },
             {
               "lo": 0.8,
               "hi": 0.85,
               "n": 11,
-              "meanPredicted": 0.8067172613229079,
+              "meanPredicted": 0.8067099813151185,
               "observed": 1
             },
             {
@@ -334,14 +334,14 @@
             }
           ],
           "calibration": {
-            "slope": 0.8757072213715179,
-            "intercept": -0.027742984212422512
+            "slope": 0.8826601063422426,
+            "intercept": -0.0278923658334093
           }
         },
         "logLoss": {
-          "estimate": 0.6818689283104125,
-          "lo": 0.6780661121611488,
-          "hi": 0.6860064888303197
+          "estimate": 0.6816588722977962,
+          "lo": 0.6778947680835857,
+          "hi": 0.6854286707700036
         },
         "logLossVsElo": {
           "estimate": 0,
@@ -353,66 +353,66 @@
         "id": "lr",
         "label": "Logistic regression (results features)",
         "metrics": {
-          "n": 6352,
-          "logLoss": 0.6576650704733067,
-          "brier": 0.23277140613603203,
-          "accuracy": 0.6082336272040302,
-          "ece": 0.011082066260929776,
+          "n": 6366,
+          "logLoss": 0.6575252117585735,
+          "brier": 0.2327062259392508,
+          "accuracy": 0.6092522777254162,
+          "ece": 0.011253186460008458,
           "reliability": [
             {
               "lo": 0.5,
               "hi": 0.55,
-              "n": 1924,
-              "meanPredicted": 0.5246463415533155,
-              "observed": 0.5285862785862786
+              "n": 1916,
+              "meanPredicted": 0.5244724579907355,
+              "observed": 0.5328810020876826
             },
             {
               "lo": 0.55,
               "hi": 0.6,
-              "n": 1752,
-              "meanPredicted": 0.5738939502840461,
-              "observed": 0.5856164383561644
+              "n": 1764,
+              "meanPredicted": 0.5738628712326809,
+              "observed": 0.5833333333333334
             },
             {
               "lo": 0.6,
               "hi": 0.65,
-              "n": 1256,
-              "meanPredicted": 0.6234342385655082,
-              "observed": 0.6321656050955414
+              "n": 1253,
+              "meanPredicted": 0.6235870353506097,
+              "observed": 0.6296887470071828
             },
             {
               "lo": 0.65,
               "hi": 0.7,
-              "n": 734,
-              "meanPredicted": 0.6730088937524199,
-              "observed": 0.6893732970027248
+              "n": 740,
+              "meanPredicted": 0.6730988529038889,
+              "observed": 0.6959459459459459
             },
             {
               "lo": 0.7,
               "hi": 0.75,
-              "n": 442,
-              "meanPredicted": 0.7216685984126621,
-              "observed": 0.755656108597285
+              "n": 441,
+              "meanPredicted": 0.7216213264350145,
+              "observed": 0.7482993197278912
             },
             {
               "lo": 0.75,
               "hi": 0.8,
-              "n": 178,
-              "meanPredicted": 0.7708057024628818,
-              "observed": 0.7528089887640449
+              "n": 182,
+              "meanPredicted": 0.7701996968522478,
+              "observed": 0.7637362637362637
             },
             {
               "lo": 0.8,
               "hi": 0.85,
-              "n": 62,
-              "meanPredicted": 0.816311769770836,
-              "observed": 0.8064516129032258
+              "n": 66,
+              "meanPredicted": 0.8161015174915764,
+              "observed": 0.803030303030303
             },
             {
               "lo": 0.85,
               "hi": 0.9,
               "n": 4,
-              "meanPredicted": 0.8649385806049797,
+              "meanPredicted": 0.8661964471480076,
               "observed": 0.75
             },
             {
@@ -431,92 +431,92 @@
             }
           ],
           "calibration": {
-            "slope": 1.0871852176631533,
-            "intercept": -0.024077386782668526
+            "slope": 1.0855234370736209,
+            "intercept": -0.02392848183468595
           }
         },
         "logLoss": {
-          "estimate": 0.6576650704733064,
-          "lo": 0.651874988481955,
-          "hi": 0.6638193010314198
+          "estimate": 0.6575252117585719,
+          "lo": 0.6512409664356347,
+          "hi": 0.6639003590824525
         },
         "logLossVsElo": {
-          "estimate": -0.024203857837106126,
-          "lo": -0.029178390835209216,
-          "hi": -0.01907463471043689
+          "estimate": -0.024133660539224305,
+          "lo": -0.028881534949141297,
+          "hi": -0.0191041087691684
         }
       },
       {
         "id": "lrStats",
         "label": "Logistic regression (results + rolling fight stats)",
         "metrics": {
-          "n": 6352,
-          "logLoss": 0.650691504574949,
-          "brier": 0.22948774878650896,
-          "accuracy": 0.6164200251889169,
-          "ece": 0.014907418384085705,
+          "n": 6366,
+          "logLoss": 0.6507687760836622,
+          "brier": 0.2295250493268494,
+          "accuracy": 0.6171065032987747,
+          "ece": 0.01465328234202691,
           "reliability": [
             {
               "lo": 0.5,
               "hi": 0.55,
-              "n": 1545,
-              "meanPredicted": 0.5243916475964697,
-              "observed": 0.5055016181229773
+              "n": 1554,
+              "meanPredicted": 0.5245893569776465,
+              "observed": 0.5083655083655083
             },
             {
               "lo": 0.55,
               "hi": 0.6,
-              "n": 1513,
-              "meanPredicted": 0.5740243282643693,
-              "observed": 0.5902181097157965
+              "n": 1509,
+              "meanPredicted": 0.5743538374102858,
+              "observed": 0.5911199469847581
             },
             {
               "lo": 0.6,
               "hi": 0.65,
-              "n": 1154,
-              "meanPredicted": 0.6238304244343164,
-              "observed": 0.6308492201039861
+              "n": 1150,
+              "meanPredicted": 0.6239269506580675,
+              "observed": 0.6304347826086957
             },
             {
               "lo": 0.65,
               "hi": 0.7,
-              "n": 905,
-              "meanPredicted": 0.6729395689135804,
-              "observed": 0.6607734806629835
+              "n": 903,
+              "meanPredicted": 0.6728405666833475,
+              "observed": 0.6578073089700996
             },
             {
               "lo": 0.7,
               "hi": 0.75,
-              "n": 638,
-              "meanPredicted": 0.7228204081945035,
-              "observed": 0.700626959247649
+              "n": 646,
+              "meanPredicted": 0.7228475615710825,
+              "observed": 0.7043343653250774
             },
             {
               "lo": 0.75,
               "hi": 0.8,
-              "n": 378,
-              "meanPredicted": 0.7731178943759509,
-              "observed": 0.7619047619047619
+              "n": 381,
+              "meanPredicted": 0.7731598064285014,
+              "observed": 0.7559055118110236
             },
             {
               "lo": 0.8,
               "hi": 0.85,
-              "n": 158,
-              "meanPredicted": 0.8195679779075913,
-              "observed": 0.8164556962025317
+              "n": 161,
+              "meanPredicted": 0.8195287076542543,
+              "observed": 0.8198757763975155
             },
             {
               "lo": 0.85,
               "hi": 0.9,
-              "n": 52,
-              "meanPredicted": 0.868890028088213,
-              "observed": 0.8846153846153846
+              "n": 53,
+              "meanPredicted": 0.8692937447130092,
+              "observed": 0.8867924528301887
             },
             {
               "lo": 0.9,
               "hi": 0.95,
               "n": 9,
-              "meanPredicted": 0.9097990091725777,
+              "meanPredicted": 0.9105684686514083,
               "observed": 0.6666666666666666
             },
             {
@@ -528,86 +528,86 @@
             }
           ],
           "calibration": {
-            "slope": 0.9573037986778103,
-            "intercept": -0.027611702052349706
+            "slope": 0.9534666201337473,
+            "intercept": -0.027358311091465193
           }
         },
         "logLoss": {
-          "estimate": 0.6506915045749466,
-          "lo": 0.6440520805714443,
-          "hi": 0.6582091551786764
+          "estimate": 0.6507687760836603,
+          "lo": 0.6439176144088837,
+          "hi": 0.6579165487722614
         },
         "logLossVsElo": {
-          "estimate": -0.031177423735465868,
-          "lo": -0.03734565887479829,
-          "hi": -0.024145634653246165
+          "estimate": -0.030890096214135822,
+          "lo": -0.03734920254019212,
+          "hi": -0.02422017223949741
         }
       },
       {
         "id": "gbm",
         "label": "Boosted trees (all features)",
         "metrics": {
-          "n": 6352,
-          "logLoss": 0.6561673326974373,
-          "brier": 0.23204196260228643,
-          "accuracy": 0.6125629722921915,
-          "ece": 0.006389422319868094,
+          "n": 6366,
+          "logLoss": 0.6560304424695002,
+          "brier": 0.2319917533282775,
+          "accuracy": 0.6125510524662269,
+          "ece": 0.007022591311296937,
           "reliability": [
             {
               "lo": 0.5,
               "hi": 0.55,
-              "n": 1665,
-              "meanPredicted": 0.5250266457209398,
-              "observed": 0.5303303303303303
+              "n": 1669,
+              "meanPredicted": 0.524906294828249,
+              "observed": 0.5278609946075494
             },
             {
               "lo": 0.55,
               "hi": 0.6,
-              "n": 1529,
-              "meanPredicted": 0.5745039642148749,
-              "observed": 0.5761935905820798
+              "n": 1498,
+              "meanPredicted": 0.5741014570811379,
+              "observed": 0.5787716955941254
             },
             {
               "lo": 0.6,
               "hi": 0.65,
-              "n": 1380,
-              "meanPredicted": 0.624075493266086,
-              "observed": 0.6347826086956522
+              "n": 1396,
+              "meanPredicted": 0.6237423537164637,
+              "observed": 0.6318051575931232
             },
             {
               "lo": 0.65,
               "hi": 0.7,
-              "n": 987,
-              "meanPredicted": 0.6740943013743436,
-              "observed": 0.668693009118541
+              "n": 980,
+              "meanPredicted": 0.6735959813859239,
+              "observed": 0.6642857142857143
             },
             {
               "lo": 0.7,
               "hi": 0.75,
-              "n": 523,
-              "meanPredicted": 0.7225995968249307,
-              "observed": 0.7304015296367112
+              "n": 538,
+              "meanPredicted": 0.7217769980778911,
+              "observed": 0.7304832713754646
             },
             {
               "lo": 0.75,
               "hi": 0.8,
-              "n": 227,
-              "meanPredicted": 0.7694173226431562,
-              "observed": 0.7797356828193832
+              "n": 241,
+              "meanPredicted": 0.7693471476592223,
+              "observed": 0.7925311203319502
             },
             {
               "lo": 0.8,
               "hi": 0.85,
-              "n": 38,
-              "meanPredicted": 0.8216479349716154,
-              "observed": 0.7631578947368421
+              "n": 41,
+              "meanPredicted": 0.8180993053085756,
+              "observed": 0.7804878048780488
             },
             {
               "lo": 0.85,
               "hi": 0.9,
               "n": 3,
-              "meanPredicted": 0.8602193043512295,
-              "observed": 1
+              "meanPredicted": 0.8617617092376362,
+              "observed": 0.6666666666666666
             },
             {
               "lo": 0.9,
@@ -625,86 +625,86 @@
             }
           ],
           "calibration": {
-            "slope": 1.0277175223330715,
-            "intercept": -0.02415919683708737
+            "slope": 1.0242947106919327,
+            "intercept": -0.025121211124175615
           }
         },
         "logLoss": {
-          "estimate": 0.6561673326974379,
-          "lo": 0.6499701673347777,
-          "hi": 0.6628680634322924
+          "estimate": 0.656030442469501,
+          "lo": 0.6497506986890819,
+          "hi": 0.6625551582559864
         },
         "logLossVsElo": {
-          "estimate": -0.02570159561297464,
-          "lo": -0.03117290540761624,
-          "hi": -0.019878450507755243
+          "estimate": -0.02562842982829522,
+          "lo": -0.030948259640561776,
+          "hi": -0.020119334461416654
         }
       },
       {
         "id": "ens",
         "label": "Ensemble (logistic + trees)",
         "metrics": {
-          "n": 6352,
-          "logLoss": 0.6500620159491624,
-          "brier": 0.22919927421222253,
-          "accuracy": 0.6197260705289672,
-          "ece": 0.012490748140333404,
+          "n": 6366,
+          "logLoss": 0.6499687104019544,
+          "brier": 0.2291604495455908,
+          "accuracy": 0.6175777568331763,
+          "ece": 0.012203069925774364,
           "reliability": [
             {
               "lo": 0.5,
               "hi": 0.55,
-              "n": 1673,
-              "meanPredicted": 0.5251529008238895,
-              "observed": 0.5200239091452481
+              "n": 1692,
+              "meanPredicted": 0.5254099999400063,
+              "observed": 0.5171394799054374
             },
             {
               "lo": 0.55,
               "hi": 0.6,
-              "n": 1581,
-              "meanPredicted": 0.574138286520326,
-              "observed": 0.5945604048070842
+              "n": 1566,
+              "meanPredicted": 0.5746539083309568,
+              "observed": 0.5862068965517241
             },
             {
               "lo": 0.6,
               "hi": 0.65,
-              "n": 1269,
-              "meanPredicted": 0.6239237390618247,
-              "observed": 0.6335697399527187
+              "n": 1243,
+              "meanPredicted": 0.6236665295038942,
+              "observed": 0.6419951729686243
             },
             {
               "lo": 0.65,
               "hi": 0.7,
-              "n": 915,
-              "meanPredicted": 0.6736416120979217,
-              "observed": 0.687431693989071
+              "n": 938,
+              "meanPredicted": 0.6728111473100915,
+              "observed": 0.6780383795309168
             },
             {
               "lo": 0.7,
               "hi": 0.75,
-              "n": 554,
-              "meanPredicted": 0.7215370999283979,
-              "observed": 0.740072202166065
+              "n": 565,
+              "meanPredicted": 0.7219456006777211,
+              "observed": 0.7451327433628319
             },
             {
               "lo": 0.75,
               "hi": 0.8,
-              "n": 276,
-              "meanPredicted": 0.7703053106425146,
-              "observed": 0.7681159420289855
+              "n": 279,
+              "meanPredicted": 0.7713960202957162,
+              "observed": 0.7670250896057348
             },
             {
               "lo": 0.8,
               "hi": 0.85,
               "n": 76,
-              "meanPredicted": 0.8207078867372277,
+              "meanPredicted": 0.821416146526782,
               "observed": 0.8552631578947368
             },
             {
               "lo": 0.85,
               "hi": 0.9,
-              "n": 8,
-              "meanPredicted": 0.8605691185315535,
-              "observed": 0.875
+              "n": 7,
+              "meanPredicted": 0.8601139859881201,
+              "observed": 0.7142857142857143
             },
             {
               "lo": 0.9,
@@ -722,103 +722,103 @@
             }
           ],
           "calibration": {
-            "slope": 1.089878462100369,
-            "intercept": -0.0265423660460878
+            "slope": 1.0873229239764757,
+            "intercept": -0.026920938916092048
           }
         },
         "logLoss": {
-          "estimate": 0.6500620159491626,
-          "lo": 0.6440257439983309,
-          "hi": 0.6570481249560007
+          "estimate": 0.6499687104019564,
+          "lo": 0.6436885623785373,
+          "hi": 0.6564785180181143
         },
         "logLossVsElo": {
-          "estimate": -0.031806912361249946,
-          "lo": -0.0372498546003558,
-          "hi": -0.025767902682187503
+          "estimate": -0.031690161895839807,
+          "lo": -0.03722763479031705,
+          "hi": -0.025866652626583674
         }
       }
     ],
     "statsVsResults": {
-      "estimate": -0.00697356589835974,
-      "lo": -0.011277980466281878,
-      "hi": -0.002635182649685542
+      "estimate": -0.006756435674911517,
+      "lo": -0.011033886344380999,
+      "hi": -0.0024378108928389567
     },
     "statsAdopted": true,
     "calibrationMethods": [
       {
         "method": "none",
-        "n": 5394,
-        "logLoss": 0.6483206529186148,
+        "n": 5408,
+        "logLoss": 0.6484100467529054,
         "vsNone": null,
         "foldDiffs": []
       },
       {
         "method": "temperature",
-        "n": 5394,
-        "logLoss": 0.6486970565538925,
+        "n": 5408,
+        "logLoss": 0.6487835426888166,
         "vsNone": {
-          "estimate": 0.00037640363527928765,
-          "lo": -0.0007503902095752055,
-          "hi": 0.0014507707313486744
+          "estimate": 0.00037349593591195856,
+          "lo": -0.0006202015749762692,
+          "hi": 0.0014908624462132943
         },
         "foldDiffs": [
-          -0.0006597380562706679,
-          -0.00029750691549382556,
-          0.001135475900507339,
-          -0.0010849200282511853,
-          0.0006531883068229331,
-          -0.0010520432781668332,
-          0.000725901018065828,
-          0.0005257916763987285,
-          0.002858114646752811,
-          0.001224041786541722,
-          0.000008757976289365487
+          -0.0007541665825248148,
+          -0.00040328495098055256,
+          0.0011691327341478367,
+          -0.0011178079901709716,
+          0.0006501644955556934,
+          -0.001098589949357471,
+          0.000749955843710086,
+          0.00053328487488014,
+          0.002967396817340706,
+          0.0012852330826087183,
+          0.000016612819525020873
         ]
       },
       {
         "method": "platt",
-        "n": 5394,
-        "logLoss": 0.6486970565538925,
+        "n": 5408,
+        "logLoss": 0.6487835426888166,
         "vsNone": {
-          "estimate": 0.00037640363527928765,
-          "lo": -0.0007503902095752055,
-          "hi": 0.0014507707313486744
+          "estimate": 0.00037349593591195856,
+          "lo": -0.0006202015749762692,
+          "hi": 0.0014908624462132943
         },
         "foldDiffs": [
-          -0.0006597380562706677,
-          -0.00029750691549382133,
-          0.001135475900507339,
-          -0.0010849200282511844,
-          0.0006531883068229272,
-          -0.0010520432781668313,
-          0.0007259010180658314,
-          0.0005257916763987219,
-          0.0028581146467528077,
-          0.0012240417865417186,
-          0.000008757976289363755
+          -0.0007541665825248145,
+          -0.00040328495098054855,
+          0.0011691327341478367,
+          -0.00111780799017097,
+          0.0006501644955556934,
+          -0.0010985899493574714,
+          0.0007499558437100895,
+          0.00053328487488014,
+          0.0029673968173407088,
+          0.0012852330826087183,
+          0.000016612819525021294
         ]
       },
       {
         "method": "isotonic",
-        "n": 5394,
-        "logLoss": 0.6497371776538051,
+        "n": 5408,
+        "logLoss": 0.6495824175043408,
         "vsNone": {
-          "estimate": 0.0014165247351921298,
-          "lo": 0.00014467336297408813,
-          "hi": 0.0028035869685605398
+          "estimate": 0.0011723707514382977,
+          "lo": -0.00009224513396844552,
+          "hi": 0.0024302227196929295
         },
         "foldDiffs": [
-          0.0017878765679688986,
-          0.00036838258660755756,
-          0.0028204081035077032,
-          0.00047109076174685013,
-          0.0048625478314607475,
-          -0.0003091027021829377,
-          -0.00006290531511892153,
-          0.0010268651639077345,
-          0.00276276617469024,
-          0.00017116099812917814,
-          0.0020576730851481124
+          -0.0005019421081019872,
+          -0.0008938745895070131,
+          0.004589580079231583,
+          -0.000058646531538210386,
+          0.005058341788747116,
+          -0.0001850685669634673,
+          -0.0002654473788352911,
+          0.00005716240755293313,
+          0.003469908614661268,
+          -0.0003868585536100235,
+          0.0023309798467724915
         ]
       }
     ],
@@ -828,13 +828,13 @@
         "incumbent": "results-only model",
         "mode": "promote",
         "reasons": [
-          "log loss -0.0070 versus results-only model [-0.0113, -0.0026]",
+          "log loss -0.0068 versus results-only model [-0.0110, -0.0024]",
           "the interval is entirely below zero",
           "the improvement is at least 0.002",
           "better in 11 of 13 yearly folds",
-          "calibration slope 0.96 is acceptable"
+          "calibration slope 0.95 is acceptable"
         ],
-        "estimate": -0.00697356589835974,
+        "estimate": -0.006756435674911517,
         "foldWinShare": 0.8461538461538461
       },
       {
@@ -842,27 +842,27 @@
         "incumbent": "logistic stats model",
         "mode": "reject",
         "reasons": [
-          "log loss +0.0055 versus logistic stats model [+0.0018, +0.0092]",
+          "log loss +0.0053 versus logistic stats model [+0.0012, +0.0093]",
           "the interval includes zero",
           "the improvement is under the 0.002 minimum",
-          "better in 2 of 13 yearly folds (needs 60%)",
-          "calibration slope 1.03 is acceptable"
+          "better in 3 of 13 yearly folds (needs 60%)",
+          "calibration slope 1.02 is acceptable"
         ],
-        "estimate": 0.005475828122491227,
-        "foldWinShare": 0.15384615384615385
+        "estimate": 0.005261666385840603,
+        "foldWinShare": 0.23076923076923078
       },
       {
         "name": "Ensemble of logistic and trees",
         "incumbent": "logistic stats model",
         "mode": "shadow",
         "reasons": [
-          "log loss -0.0006 versus logistic stats model [-0.0026, +0.0013]",
+          "log loss -0.0008 versus logistic stats model [-0.0029, +0.0012]",
           "the interval includes zero",
           "the improvement is under the 0.002 minimum",
           "better in 9 of 13 yearly folds",
           "calibration slope 1.09 is acceptable"
         ],
-        "estimate": -0.000629488625784079,
+        "estimate": -0.000800065681703986,
         "foldWinShare": 0.6923076923076923
       },
       {
@@ -870,12 +870,12 @@
         "incumbent": "no recalibration",
         "mode": "reject",
         "reasons": [
-          "log loss +0.0004 versus no recalibration [-0.0008, +0.0015]",
+          "log loss +0.0004 versus no recalibration [-0.0006, +0.0015]",
           "the interval includes zero",
           "the improvement is under the 0.002 minimum",
           "better in 4 of 11 yearly folds (needs 60%)"
         ],
-        "estimate": 0.00037640363527928765,
+        "estimate": 0.00037349593591195856,
         "foldWinShare": 0.36363636363636365
       },
       {
@@ -883,12 +883,12 @@
         "incumbent": "no recalibration",
         "mode": "reject",
         "reasons": [
-          "log loss +0.0004 versus no recalibration [-0.0008, +0.0015]",
+          "log loss +0.0004 versus no recalibration [-0.0006, +0.0015]",
           "the interval includes zero",
           "the improvement is under the 0.002 minimum",
           "better in 4 of 11 yearly folds (needs 60%)"
         ],
-        "estimate": 0.00037640363527928765,
+        "estimate": 0.00037349593591195856,
         "foldWinShare": 0.36363636363636365
       },
       {
@@ -896,24 +896,24 @@
         "incumbent": "no recalibration",
         "mode": "reject",
         "reasons": [
-          "log loss +0.0014 versus no recalibration [+0.0001, +0.0028]",
+          "log loss +0.0012 versus no recalibration [-0.0001, +0.0024]",
           "the interval includes zero",
           "the improvement is under the 0.002 minimum",
-          "better in 2 of 11 yearly folds (needs 60%)"
+          "better in 6 of 11 yearly folds (needs 60%)"
         ],
-        "estimate": 0.0014165247351921298,
-        "foldWinShare": 0.18181818181818182
+        "estimate": 0.0011723707514382977,
+        "foldWinShare": 0.5454545454545454
       }
     ],
     "treesVsStats": {
-      "estimate": 0.005475828122491227,
-      "lo": 0.0017865607388721726,
-      "hi": 0.009225795628508893
+      "estimate": 0.005261666385840603,
+      "lo": 0.0012300869801308459,
+      "hi": 0.009251840272968938
     },
     "ensembleVsStats": {
-      "estimate": -0.000629488625784079,
-      "lo": -0.002566689704477688,
-      "hi": 0.0012916301553503075
+      "estimate": -0.000800065681703986,
+      "lo": -0.0028598126871177488,
+      "hi": 0.0012026263281049569
     },
     "primary": "lrStats",
     "byYear": [
@@ -921,105 +921,105 @@
         "year": 2014,
         "n": 494,
         "coinLogLoss": 0.6931471805599468,
-        "eloLogLoss": 0.672203397244786,
-        "lrLogLoss": 0.6662175055202079,
-        "lrStatsLogLoss": 0.6711158290033301
+        "eloLogLoss": 0.6722038047611779,
+        "lrLogLoss": 0.6662886452689295,
+        "lrStatsLogLoss": 0.6711312569762643
       },
       {
         "year": 2015,
         "n": 464,
         "coinLogLoss": 0.6931471805599468,
-        "eloLogLoss": 0.6821365842269834,
-        "lrLogLoss": 0.6658147127109624,
-        "lrStatsLogLoss": 0.6565077924340931
+        "eloLogLoss": 0.6821360724084609,
+        "lrLogLoss": 0.6656542944132597,
+        "lrStatsLogLoss": 0.6565811525056077
       },
       {
         "year": 2016,
         "n": 483,
         "coinLogLoss": 0.6931471805599468,
-        "eloLogLoss": 0.6724812133748432,
-        "lrLogLoss": 0.6498540843070874,
-        "lrStatsLogLoss": 0.656968566687986
+        "eloLogLoss": 0.6724798522310306,
+        "lrLogLoss": 0.6499902637787299,
+        "lrStatsLogLoss": 0.6571935188955589
       },
       {
         "year": 2017,
         "n": 446,
         "coinLogLoss": 0.6931471805599468,
-        "eloLogLoss": 0.6839228697374539,
-        "lrLogLoss": 0.6682964308194737,
-        "lrStatsLogLoss": 0.6602338487448716
+        "eloLogLoss": 0.6839214849266484,
+        "lrLogLoss": 0.6686493819334063,
+        "lrStatsLogLoss": 0.6606358325751625
       },
       {
         "year": 2018,
         "n": 469,
         "coinLogLoss": 0.6931471805599468,
-        "eloLogLoss": 0.6828985985158413,
-        "lrLogLoss": 0.6658372672500692,
-        "lrStatsLogLoss": 0.6514689856356604
+        "eloLogLoss": 0.6828988625663682,
+        "lrLogLoss": 0.6658097021600116,
+        "lrStatsLogLoss": 0.6514405049755644
       },
       {
         "year": 2019,
         "n": 506,
         "coinLogLoss": 0.6931471805599468,
-        "eloLogLoss": 0.7014632216378909,
-        "lrLogLoss": 0.6798595301174782,
-        "lrStatsLogLoss": 0.6652087225985012
+        "eloLogLoss": 0.7014623518536232,
+        "lrLogLoss": 0.6797263843532756,
+        "lrStatsLogLoss": 0.6650638237365707
       },
       {
         "year": 2020,
         "n": 444,
         "coinLogLoss": 0.6931471805599468,
-        "eloLogLoss": 0.6777936694374539,
-        "lrLogLoss": 0.6557967263044583,
-        "lrStatsLogLoss": 0.6495772783399053
+        "eloLogLoss": 0.6777927220725395,
+        "lrLogLoss": 0.6558868817092182,
+        "lrStatsLogLoss": 0.6496842337512632
       },
       {
         "year": 2021,
         "n": 497,
         "coinLogLoss": 0.6931471805599468,
-        "eloLogLoss": 0.6814029444731429,
-        "lrLogLoss": 0.6713757671771227,
-        "lrStatsLogLoss": 0.6603976740886551
+        "eloLogLoss": 0.6814028903446442,
+        "lrLogLoss": 0.6714371934015341,
+        "lrStatsLogLoss": 0.6604809371839373
       },
       {
         "year": 2022,
         "n": 506,
         "coinLogLoss": 0.6931471805599468,
-        "eloLogLoss": 0.6779286750535006,
-        "lrLogLoss": 0.651598641953141,
-        "lrStatsLogLoss": 0.6503238482529659
+        "eloLogLoss": 0.6779280705091911,
+        "lrLogLoss": 0.6515431463552633,
+        "lrStatsLogLoss": 0.6502802378085826
       },
       {
         "year": 2023,
         "n": 504,
         "coinLogLoss": 0.6931471805599468,
-        "eloLogLoss": 0.684443083380577,
-        "lrLogLoss": 0.6492732063182991,
-        "lrStatsLogLoss": 0.6454395197763457
+        "eloLogLoss": 0.6844424843633385,
+        "lrLogLoss": 0.6493046648557533,
+        "lrStatsLogLoss": 0.6454957963008893
       },
       {
         "year": 2024,
         "n": 513,
         "coinLogLoss": 0.6931471805599468,
-        "eloLogLoss": 0.680776218210134,
-        "lrLogLoss": 0.6484909149851067,
-        "lrStatsLogLoss": 0.6278623934326772
+        "eloLogLoss": 0.6807762129652221,
+        "lrLogLoss": 0.6484774202148329,
+        "lrStatsLogLoss": 0.6278478456546553
       },
       {
         "year": 2025,
         "n": 513,
         "coinLogLoss": 0.6931471805599468,
-        "eloLogLoss": 0.6790145034253874,
-        "lrLogLoss": 0.6345337199501359,
-        "lrStatsLogLoss": 0.6259698545976861
+        "eloLogLoss": 0.6790143598363709,
+        "lrLogLoss": 0.6346144763636892,
+        "lrStatsLogLoss": 0.6261379682046145
       },
       {
         "year": 2026,
-        "n": 513,
+        "n": 527,
         "coinLogLoss": 0.6931471805599468,
-        "eloLogLoss": 0.6870023470926944,
-        "lrLogLoss": 0.6456744102833102,
-        "lrStatsLogLoss": 0.6411610831709329
+        "eloLogLoss": 0.6843337982282788,
+        "lrLogLoss": 0.6439307503869683,
+        "lrStatsLogLoss": 0.6415566612861701
       }
     ],
     "experienced": [
@@ -1028,39 +1028,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 3169,
-            "logLoss": 0.693147180559919,
+            "n": 3174,
+            "logLoss": 0.6931471805599193,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 3169,
-            "logLoss": 0.6815848157900588,
-            "accuracy": 0.5556958030924581
+            "n": 3174,
+            "logLoss": 0.681454901312926,
+            "accuracy": 0.555765595463138
           },
           {
             "id": "lr",
-            "n": 3169,
-            "logLoss": 0.6542597666489263,
-            "accuracy": 0.6118649416219628
+            "n": 3174,
+            "logLoss": 0.6542974782177621,
+            "accuracy": 0.6131064902331443
           },
           {
             "id": "lrStats",
-            "n": 3169,
-            "logLoss": 0.6423309066708529,
-            "accuracy": 0.6266961186494162
+            "n": 3174,
+            "logLoss": 0.6426250848445949,
+            "accuracy": 0.6260239445494644
           },
           {
             "id": "gbm",
-            "n": 3169,
-            "logLoss": 0.6498671191419039,
-            "accuracy": 0.6188071946986431
+            "n": 3174,
+            "logLoss": 0.6500962364942487,
+            "accuracy": 0.6194076874606175
           },
           {
             "id": "ens",
-            "n": 3169,
-            "logLoss": 0.6427931862417292,
-            "accuracy": 0.6273272325654781
+            "n": 3174,
+            "logLoss": 0.6430097263010733,
+            "accuracy": 0.6228733459357277
           }
         ]
       },
@@ -1069,39 +1069,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 3183,
-            "logLoss": 0.6931471805599199,
+            "n": 3192,
+            "logLoss": 0.6931471805599204,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 3183,
-            "logLoss": 0.682151791199823,
-            "accuracy": 0.5592208608231228
+            "n": 3192,
+            "logLoss": 0.6818616930703421,
+            "accuracy": 0.5596804511278195
           },
           {
             "id": "lr",
-            "n": 3183,
-            "logLoss": 0.6610553965240333,
-            "accuracy": 0.6046182846371347
+            "n": 3192,
+            "logLoss": 0.6607347437944519,
+            "accuracy": 0.6054197994987469
           },
           {
             "id": "lrStats",
-            "n": 3183,
-            "logLoss": 0.6590153295067949,
-            "accuracy": 0.6061891297518065
+            "n": 3192,
+            "logLoss": 0.6588665442518292,
+            "accuracy": 0.6082393483709273
           },
           {
             "id": "gbm",
-            "n": 3183,
-            "logLoss": 0.6624398356058543,
-            "accuracy": 0.6063462142632736
+            "n": 3192,
+            "logLoss": 0.6619311848772251,
+            "accuracy": 0.605733082706767
           },
           {
             "id": "ens",
-            "n": 3183,
-            "logLoss": 0.6572988746808163,
-            "accuracy": 0.6121583411875589
+            "n": 3192,
+            "logLoss": 0.656888452111294,
+            "accuracy": 0.612312030075188
           }
         ]
       },
@@ -1110,39 +1110,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 621,
+            "n": 623,
             "logLoss": 0.693147180559947,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 621,
-            "logLoss": 0.6771301545463452,
-            "accuracy": 0.5660225442834138
+            "n": 623,
+            "logLoss": 0.6768652407163444,
+            "accuracy": 0.5658105939004815
           },
           {
             "id": "lr",
-            "n": 621,
-            "logLoss": 0.6562824916747289,
-            "accuracy": 0.607085346215781
+            "n": 623,
+            "logLoss": 0.656220511948848,
+            "accuracy": 0.608346709470305
           },
           {
             "id": "lrStats",
-            "n": 621,
-            "logLoss": 0.6415672202333327,
-            "accuracy": 0.6360708534621579
+            "n": 623,
+            "logLoss": 0.6419064160568069,
+            "accuracy": 0.637239165329053
           },
           {
             "id": "gbm",
-            "n": 621,
-            "logLoss": 0.6526653492240135,
-            "accuracy": 0.6215780998389694
+            "n": 623,
+            "logLoss": 0.6530797389325645,
+            "accuracy": 0.622792937399679
           },
           {
             "id": "ens",
-            "n": 621,
-            "logLoss": 0.6432118152906234,
-            "accuracy": 0.6376811594202898
+            "n": 623,
+            "logLoss": 0.6435670652785327,
+            "accuracy": 0.6276083467094703
           }
         ]
       },
@@ -1164,25 +1164,25 @@
           {
             "id": "lr",
             "n": 936,
-            "logLoss": 0.6624956733937376,
-            "accuracy": 0.5972222222222222
+            "logLoss": 0.6625779167793092,
+            "accuracy": 0.5993589743589743
           },
           {
             "id": "lrStats",
             "n": 936,
-            "logLoss": 0.646358581444469,
-            "accuracy": 0.6239316239316239
+            "logLoss": 0.6464640023516625,
+            "accuracy": 0.6271367521367521
           },
           {
             "id": "gbm",
             "n": 936,
-            "logLoss": 0.6646957675161269,
-            "accuracy": 0.5982905982905983
+            "logLoss": 0.6642727641329613,
+            "accuracy": 0.5993589743589743
           },
           {
             "id": "ens",
             "n": 936,
-            "logLoss": 0.6524405843579368,
+            "logLoss": 0.6522081445262746,
             "accuracy": 0.6143162393162394
           }
         ]
@@ -1192,39 +1192,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 1235,
-            "logLoss": 0.6931471805599242,
+            "n": 1250,
+            "logLoss": 0.6931471805599237,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 1235,
-            "logLoss": 0.6411471032510493,
-            "accuracy": 0.6607287449392713
+            "n": 1250,
+            "logLoss": 0.6411336594792365,
+            "accuracy": 0.6616
           },
           {
             "id": "lr",
-            "n": 1235,
-            "logLoss": 0.583489578899003,
-            "accuracy": 0.7360323886639676
+            "n": 1250,
+            "logLoss": 0.583173513385219,
+            "accuracy": 0.7376
           },
           {
             "id": "lrStats",
-            "n": 1235,
-            "logLoss": 0.566089806981409,
-            "accuracy": 0.7417004048582996
+            "n": 1250,
+            "logLoss": 0.5655319383832837,
+            "accuracy": 0.7424
           },
           {
             "id": "gbm",
-            "n": 1235,
-            "logLoss": 0.5753091278101493,
-            "accuracy": 0.7433198380566801
+            "n": 1250,
+            "logLoss": 0.5749096889998013,
+            "accuracy": 0.7424
           },
           {
             "id": "ens",
-            "n": 1235,
-            "logLoss": 0.5658800590867598,
-            "accuracy": 0.7417004048582996
+            "n": 1250,
+            "logLoss": 0.5653220907852685,
+            "accuracy": 0.7424
           }
         ]
       },
@@ -1233,39 +1233,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 1545,
-            "logLoss": 0.6931471805599174,
+            "n": 1554,
+            "logLoss": 0.6931471805599172,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 1545,
-            "logLoss": 0.6987149942762714,
-            "accuracy": 0.49902912621359224
+            "n": 1554,
+            "logLoss": 0.6980778653656009,
+            "accuracy": 0.5003217503217503
           },
           {
             "id": "lr",
-            "n": 1545,
-            "logLoss": 0.693822975065794,
-            "accuracy": 0.5245954692556635
+            "n": 1554,
+            "logLoss": 0.6941990670583237,
+            "accuracy": 0.5222007722007722
           },
           {
             "id": "lrStats",
-            "n": 1545,
-            "logLoss": 0.6938608477721037,
-            "accuracy": 0.5051779935275081
+            "n": 1554,
+            "logLoss": 0.6939629221285362,
+            "accuracy": 0.508043758043758
           },
           {
             "id": "gbm",
-            "n": 1545,
-            "logLoss": 0.7009599203785188,
-            "accuracy": 0.5158576051779935
+            "n": 1554,
+            "logLoss": 0.7002755341800891,
+            "accuracy": 0.5183397683397684
           },
           {
             "id": "ens",
-            "n": 1545,
-            "logLoss": 0.6942068030348993,
-            "accuracy": 0.5110032362459547
+            "n": 1554,
+            "logLoss": 0.6938584813757555,
+            "accuracy": 0.5054697554697555
           }
         ]
       },
@@ -1274,39 +1274,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 1178,
-            "logLoss": 0.6931471805599259,
+            "n": 1182,
+            "logLoss": 0.6931471805599257,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 1178,
-            "logLoss": 0.6784453453928132,
-            "accuracy": 0.5505093378607809
+            "n": 1182,
+            "logLoss": 0.6780884451482995,
+            "accuracy": 0.5511844331641286
           },
           {
             "id": "lr",
-            "n": 1178,
-            "logLoss": 0.6577749154480867,
-            "accuracy": 0.6044142614601019
+            "n": 1182,
+            "logLoss": 0.657473846687775,
+            "accuracy": 0.6057529610829103
           },
           {
             "id": "lrStats",
-            "n": 1178,
-            "logLoss": 0.6523325742649099,
-            "accuracy": 0.6273344651952462
+            "n": 1182,
+            "logLoss": 0.6525295750030606,
+            "accuracy": 0.628595600676819
           },
           {
             "id": "gbm",
-            "n": 1178,
-            "logLoss": 0.656055473656836,
-            "accuracy": 0.6069609507640068
+            "n": 1182,
+            "logLoss": 0.6561468550465434,
+            "accuracy": 0.6082910321489001
           },
           {
             "id": "ens",
-            "n": 1178,
-            "logLoss": 0.6507878109693526,
-            "accuracy": 0.6162988115449916
+            "n": 1182,
+            "logLoss": 0.6508516605868374,
+            "accuracy": 0.6159052453468697
           }
         ]
       },
@@ -1315,39 +1315,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 5174,
-            "logLoss": 0.693147180559996,
+            "n": 5184,
+            "logLoss": 0.6931471805599962,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 5174,
-            "logLoss": 0.6826483988703161,
-            "accuracy": 0.5590452261306532
+            "n": 5184,
+            "logLoss": 0.6824729627473931,
+            "accuracy": 0.5592206790123457
           },
           {
             "id": "lr",
-            "n": 5174,
-            "logLoss": 0.6576400613159263,
-            "accuracy": 0.6091032083494395
+            "n": 5184,
+            "logLoss": 0.6575369234703166,
+            "accuracy": 0.6100501543209876
           },
           {
             "id": "lrStats",
-            "n": 5174,
-            "logLoss": 0.650317871004254,
-            "accuracy": 0.6139350599149594
+            "n": 5184,
+            "logLoss": 0.6503672976263446,
+            "accuracy": 0.6144868827160493
           },
           {
             "id": "gbm",
-            "n": 5174,
-            "logLoss": 0.6561928004109705,
-            "accuracy": 0.613838422883649
+            "n": 5184,
+            "logLoss": 0.6560038993240406,
+            "accuracy": 0.6135223765432098
           },
           {
             "id": "ens",
-            "n": 5174,
-            "logLoss": 0.6498967692282916,
-            "accuracy": 0.6205063780440665
+            "n": 5184,
+            "logLoss": 0.649767389584338,
+            "accuracy": 0.6179591049382716
           }
         ]
       },
@@ -1356,39 +1356,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 394,
+            "n": 395,
             "logLoss": 0.6931471805599467,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 394,
-            "logLoss": 0.6693088656497025,
-            "accuracy": 0.6065989847715736
+            "n": 395,
+            "logLoss": 0.6688714313756083,
+            "accuracy": 0.6075949367088608
           },
           {
             "id": "lr",
-            "n": 394,
-            "logLoss": 0.6431621942067784,
-            "accuracy": 0.6116751269035533
+            "n": 395,
+            "logLoss": 0.6434494865881396,
+            "accuracy": 0.6151898734177215
           },
           {
             "id": "lrStats",
-            "n": 394,
-            "logLoss": 0.6353903906530829,
-            "accuracy": 0.6294416243654822
+            "n": 395,
+            "logLoss": 0.6352888465545647,
+            "accuracy": 0.6329113924050633
           },
           {
             "id": "gbm",
-            "n": 394,
-            "logLoss": 0.6505491937802681,
-            "accuracy": 0.6116751269035533
+            "n": 395,
+            "logLoss": 0.6493944679819516,
+            "accuracy": 0.620253164556962
           },
           {
             "id": "ens",
-            "n": 394,
-            "logLoss": 0.6400184122062326,
-            "accuracy": 0.6269035532994924
+            "n": 395,
+            "logLoss": 0.6393018967214669,
+            "accuracy": 0.6278481012658228
           }
         ]
       },
@@ -1397,39 +1397,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 675,
+            "n": 677,
             "logLoss": 0.693147180559947,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 675,
-            "logLoss": 0.6754098623457333,
-            "accuracy": 0.5525925925925926
+            "n": 677,
+            "logLoss": 0.6751840263743025,
+            "accuracy": 0.552437223042836
           },
           {
             "id": "lr",
-            "n": 675,
-            "logLoss": 0.648691115051379,
-            "accuracy": 0.6229629629629629
+            "n": 677,
+            "logLoss": 0.6481179907031746,
+            "accuracy": 0.6225997045790251
           },
           {
             "id": "lrStats",
-            "n": 675,
-            "logLoss": 0.6274662081214735,
-            "accuracy": 0.6274074074074074
+            "n": 677,
+            "logLoss": 0.6267598711340062,
+            "accuracy": 0.6270310192023634
           },
           {
             "id": "gbm",
-            "n": 675,
-            "logLoss": 0.6501880226957001,
-            "accuracy": 0.6155555555555555
+            "n": 677,
+            "logLoss": 0.6494490266666353,
+            "accuracy": 0.6159527326440177
           },
           {
             "id": "ens",
-            "n": 675,
-            "logLoss": 0.6357326840381097,
-            "accuracy": 0.6392592592592593
+            "n": 677,
+            "logLoss": 0.6350191293155186,
+            "accuracy": 0.6373707533234859
           }
         ]
       },
@@ -1438,39 +1438,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 731,
+            "n": 732,
             "logLoss": 0.693147180559947,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 731,
-            "logLoss": 0.6836912627570607,
-            "accuracy": 0.5533515731874145
+            "n": 732,
+            "logLoss": 0.683454652655688,
+            "accuracy": 0.5539617486338798
           },
           {
             "id": "lr",
-            "n": 731,
-            "logLoss": 0.6621993569162034,
-            "accuracy": 0.5978112175102599
+            "n": 732,
+            "logLoss": 0.6619628516053567,
+            "accuracy": 0.5997267759562842
           },
           {
             "id": "lrStats",
-            "n": 731,
-            "logLoss": 0.6603946868249803,
-            "accuracy": 0.6032831737346102
+            "n": 732,
+            "logLoss": 0.6604514528626133,
+            "accuracy": 0.6065573770491803
           },
           {
             "id": "gbm",
-            "n": 731,
-            "logLoss": 0.6612554088024138,
-            "accuracy": 0.6087551299589603
+            "n": 732,
+            "logLoss": 0.659862413002604,
+            "accuracy": 0.6161202185792349
           },
           {
             "id": "ens",
-            "n": 731,
-            "logLoss": 0.6577800848913424,
-            "accuracy": 0.6019151846785226
+            "n": 732,
+            "logLoss": 0.6570706970493092,
+            "accuracy": 0.6010928961748634
           }
         ]
       },
@@ -1479,39 +1479,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 955,
-            "logLoss": 0.6931471805599342,
+            "n": 957,
+            "logLoss": 0.6931471805599341,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 955,
-            "logLoss": 0.6735472958696737,
-            "accuracy": 0.5675392670157068
+            "n": 957,
+            "logLoss": 0.6733073195109338,
+            "accuracy": 0.567398119122257
           },
           {
             "id": "lr",
-            "n": 955,
-            "logLoss": 0.6428871885135404,
-            "accuracy": 0.6376963350785341
+            "n": 957,
+            "logLoss": 0.6424112190581566,
+            "accuracy": 0.6384535005224661
           },
           {
             "id": "lrStats",
-            "n": 955,
-            "logLoss": 0.6409160507694573,
-            "accuracy": 0.6450261780104712
+            "n": 957,
+            "logLoss": 0.6408424530782817,
+            "accuracy": 0.644723092998955
           },
           {
             "id": "gbm",
-            "n": 955,
-            "logLoss": 0.6471596784885403,
-            "accuracy": 0.6282722513089005
+            "n": 957,
+            "logLoss": 0.6469593788665177,
+            "accuracy": 0.6269592476489029
           },
           {
             "id": "ens",
-            "n": 955,
-            "logLoss": 0.6409500678512413,
-            "accuracy": 0.6408376963350786
+            "n": 957,
+            "logLoss": 0.6406730076226189,
+            "accuracy": 0.6394984326018809
           }
         ]
       },
@@ -1520,39 +1520,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 890,
-            "logLoss": 0.6931471805599373,
+            "n": 892,
+            "logLoss": 0.6931471805599372,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 890,
-            "logLoss": 0.6892721452302268,
-            "accuracy": 0.551123595505618
+            "n": 892,
+            "logLoss": 0.6888875529368288,
+            "accuracy": 0.5510089686098655
           },
           {
             "id": "lr",
-            "n": 890,
-            "logLoss": 0.662360568708868,
-            "accuracy": 0.597752808988764
+            "n": 892,
+            "logLoss": 0.6621786655729194,
+            "accuracy": 0.5986547085201793
           },
           {
             "id": "lrStats",
-            "n": 890,
-            "logLoss": 0.663053340429066,
-            "accuracy": 0.5932584269662922
+            "n": 892,
+            "logLoss": 0.6633081712351467,
+            "accuracy": 0.5930493273542601
           },
           {
             "id": "gbm",
-            "n": 890,
-            "logLoss": 0.6603873297303107,
-            "accuracy": 0.604494382022472
+            "n": 892,
+            "logLoss": 0.6605840221840549,
+            "accuracy": 0.600896860986547
           },
           {
             "id": "ens",
-            "n": 890,
-            "logLoss": 0.658011982962873,
-            "accuracy": 0.6101123595505618
+            "n": 892,
+            "logLoss": 0.6581813023901115,
+            "accuracy": 0.6065022421524664
           }
         ]
       },
@@ -1561,39 +1561,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 728,
+            "n": 732,
             "logLoss": 0.693147180559947,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 728,
-            "logLoss": 0.6948657191212478,
-            "accuracy": 0.5439560439560439
+            "n": 732,
+            "logLoss": 0.6945085205469801,
+            "accuracy": 0.5443989071038251
           },
           {
             "id": "lr",
-            "n": 728,
-            "logLoss": 0.6672904763130001,
-            "accuracy": 0.6002747252747253
+            "n": 732,
+            "logLoss": 0.6678925399852877,
+            "accuracy": 0.5997267759562842
           },
           {
             "id": "lrStats",
-            "n": 728,
-            "logLoss": 0.6630842020307208,
-            "accuracy": 0.6071428571428571
+            "n": 732,
+            "logLoss": 0.6642474269410147,
+            "accuracy": 0.6024590163934426
           },
           {
             "id": "gbm",
-            "n": 728,
-            "logLoss": 0.6572007491545323,
-            "accuracy": 0.6098901098901099
+            "n": 732,
+            "logLoss": 0.657775024199362,
+            "accuracy": 0.6079234972677595
           },
           {
             "id": "ens",
-            "n": 728,
-            "logLoss": 0.6566560868586271,
-            "accuracy": 0.625
+            "n": 732,
+            "logLoss": 0.6573908085654285,
+            "accuracy": 0.6147540983606558
           }
         ]
       },
@@ -1602,39 +1602,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 457,
+            "n": 459,
             "logLoss": 0.6931471805599468,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 457,
-            "logLoss": 0.6838903080040103,
-            "accuracy": 0.5328227571115973
+            "n": 459,
+            "logLoss": 0.6838143938338141,
+            "accuracy": 0.5348583877995643
           },
           {
             "id": "lr",
-            "n": 457,
-            "logLoss": 0.677119152495509,
-            "accuracy": 0.5754923413566739
+            "n": 459,
+            "logLoss": 0.6763285012050686,
+            "accuracy": 0.5773420479302832
           },
           {
             "id": "lrStats",
-            "n": 457,
-            "logLoss": 0.6836820184390401,
-            "accuracy": 0.5711159737417943
+            "n": 459,
+            "logLoss": 0.683313086810914,
+            "accuracy": 0.5751633986928104
           },
           {
             "id": "gbm",
-            "n": 457,
-            "logLoss": 0.6797719370178489,
-            "accuracy": 0.5908096280087527
+            "n": 459,
+            "logLoss": 0.6793893214073397,
+            "accuracy": 0.5904139433551199
           },
           {
             "id": "ens",
-            "n": 457,
-            "logLoss": 0.6775127983008203,
-            "accuracy": 0.5667396061269147
+            "n": 459,
+            "logLoss": 0.6771494740756688,
+            "accuracy": 0.5642701525054467
           }
         ]
       },
@@ -1650,233 +1650,233 @@
           {
             "id": "elo",
             "n": 462,
-            "logLoss": 0.6759454480614702,
+            "logLoss": 0.6759452379023421,
             "accuracy": 0.5898268398268398
           },
           {
             "id": "lr",
             "n": 462,
-            "logLoss": 0.6480133331712564,
+            "logLoss": 0.6479411594642444,
             "accuracy": 0.6385281385281385
           },
           {
             "id": "lrStats",
             "n": 462,
-            "logLoss": 0.6332958733005027,
+            "logLoss": 0.6332059044786124,
             "accuracy": 0.658008658008658
           },
           {
             "id": "gbm",
             "n": 462,
-            "logLoss": 0.6246593700896657,
-            "accuracy": 0.6666666666666666
+            "logLoss": 0.6271753199706082,
+            "accuracy": 0.6558441558441559
           },
           {
             "id": "ens",
             "n": 462,
-            "logLoss": 0.6250153633200178,
-            "accuracy": 0.6645021645021645
+            "logLoss": 0.6262273972016722,
+            "accuracy": 0.6666666666666666
           }
         ]
       }
     ],
     "calibration": {
-      "rows": 5394,
-      "lrLogLoss": 0.6561807662628061,
-      "calibratedLogLoss": 0.6561282387101414,
+      "rows": 5408,
+      "lrLogLoss": 0.6560272401413579,
+      "calibratedLogLoss": 0.6559831134761398,
       "diff": {
-        "estimate": -0.000052527552664775855,
-        "lo": -0.0002731540284264308,
-        "hi": 0.00020061670069000274
+        "estimate": -0.000044126665218128795,
+        "lo": -0.0002718785252329676,
+        "hi": 0.00020282347429718424
       },
       "temperatures": [
-        0.9704378723680734,
-        1.0545582492318157,
-        1.0319058993777137,
-        1.0188774299372536,
-        0.9682777320865523,
-        0.9897983399834152,
-        0.9704662819669551,
-        1.0026218663803736,
-        1.0212970875718133,
-        1.0446849404097327,
-        1.0772276356520378
+        0.9660908854306408,
+        1.0483160279059924,
+        1.0245156576463534,
+        1.0123949167425976,
+        0.9630651524570394,
+        0.9844712830552378,
+        0.9656342063377205,
+        0.997974514498062,
+        1.0166730213153157,
+        1.040184533427087,
+        1.0726396018357645
       ]
     },
     "folds": [
       {
         "year": 2014,
-        "trainRows": 2504,
+        "trainRows": 2512,
         "trainEnd": "2013-12-28",
         "testRows": 494,
         "calibrationTemperature": null
       },
       {
         "year": 2015,
-        "trainRows": 2998,
+        "trainRows": 3006,
         "trainEnd": "2014-12-20",
         "testRows": 464,
         "calibrationTemperature": null
       },
       {
         "year": 2016,
-        "trainRows": 3462,
+        "trainRows": 3470,
         "trainEnd": "2015-12-19",
         "testRows": 483,
-        "calibrationTemperature": 0.9704378723680734
+        "calibrationTemperature": 0.9660908854306408
       },
       {
         "year": 2017,
-        "trainRows": 3945,
+        "trainRows": 3953,
         "trainEnd": "2016-12-30",
         "testRows": 446,
-        "calibrationTemperature": 1.0545582492318157
+        "calibrationTemperature": 1.0483160279059924
       },
       {
         "year": 2018,
-        "trainRows": 4391,
+        "trainRows": 4399,
         "trainEnd": "2017-12-30",
         "testRows": 469,
-        "calibrationTemperature": 1.0319058993777137
+        "calibrationTemperature": 1.0245156576463534
       },
       {
         "year": 2019,
-        "trainRows": 4860,
+        "trainRows": 4868,
         "trainEnd": "2018-12-29",
         "testRows": 506,
-        "calibrationTemperature": 1.0188774299372536
+        "calibrationTemperature": 1.0123949167425976
       },
       {
         "year": 2020,
-        "trainRows": 5366,
+        "trainRows": 5374,
         "trainEnd": "2019-12-21",
         "testRows": 444,
-        "calibrationTemperature": 0.9682777320865523
+        "calibrationTemperature": 0.9630651524570394
       },
       {
         "year": 2021,
-        "trainRows": 5810,
+        "trainRows": 5818,
         "trainEnd": "2020-12-19",
         "testRows": 497,
-        "calibrationTemperature": 0.9897983399834152
+        "calibrationTemperature": 0.9844712830552378
       },
       {
         "year": 2022,
-        "trainRows": 6307,
+        "trainRows": 6315,
         "trainEnd": "2021-12-18",
         "testRows": 506,
-        "calibrationTemperature": 0.9704662819669551
+        "calibrationTemperature": 0.9656342063377205
       },
       {
         "year": 2023,
-        "trainRows": 6813,
+        "trainRows": 6821,
         "trainEnd": "2022-12-17",
         "testRows": 504,
-        "calibrationTemperature": 1.0026218663803736
+        "calibrationTemperature": 0.997974514498062
       },
       {
         "year": 2024,
-        "trainRows": 7317,
+        "trainRows": 7325,
         "trainEnd": "2023-12-16",
         "testRows": 513,
-        "calibrationTemperature": 1.0212970875718133
+        "calibrationTemperature": 1.0166730213153157
       },
       {
         "year": 2025,
-        "trainRows": 7830,
+        "trainRows": 7838,
         "trainEnd": "2024-12-14",
         "testRows": 513,
-        "calibrationTemperature": 1.0446849404097327
+        "calibrationTemperature": 1.040184533427087
       },
       {
         "year": 2026,
-        "trainRows": 8343,
+        "trainRows": 8351,
         "trainEnd": "2025-12-13",
-        "testRows": 513,
-        "calibrationTemperature": 1.0772276356520378
+        "testRows": 527,
+        "calibrationTemperature": 1.0726396018357645
       }
     ],
     "outcomes": {
       "period": "2014-2026",
       "distance": {
-        "n": 6386,
+        "n": 6400,
         "logLoss": {
-          "estimate": 0.6755370570800356,
-          "lo": 0.668394716358097,
-          "hi": 0.683506199515261
+          "estimate": 0.6756498682815056,
+          "lo": 0.6682262028182223,
+          "hi": 0.6829628334342759
         },
-        "baselineLogLoss": 0.6996196977834026,
+        "baselineLogLoss": 0.6998225323313555,
         "gain": {
-          "estimate": -0.02408264070336694,
-          "lo": -0.03242234827262223,
-          "hi": -0.014839893204033094
+          "estimate": -0.024172664049849857,
+          "lo": -0.03204445039634033,
+          "hi": -0.015364351494722784
         },
-        "accuracy": 0.5845599749451926,
-        "baselineAccuracy": 0.5025054807391168
+        "accuracy": 0.58375,
+        "baselineAccuracy": 0.5021875
       },
       "koShare": {
-        "n": 3209,
+        "n": 3214,
         "logLoss": {
-          "estimate": 0.589902205391916,
-          "lo": 0.5736415550872804,
-          "hi": 0.6087823875923211
+          "estimate": 0.589465141441138,
+          "lo": 0.5728036026747423,
+          "hi": 0.6070893203249252
         },
-        "baselineLogLoss": 0.6518305835531093,
+        "baselineLogLoss": 0.6517887940339971,
         "gain": {
-          "estimate": -0.0619283781611934,
-          "lo": -0.07667863744548609,
-          "hi": -0.0455430257518921
+          "estimate": -0.06232365259285907,
+          "lo": -0.07747483391470926,
+          "hi": -0.04561399148630031
         },
-        "accuracy": 0.6905578061701465,
-        "baselineAccuracy": 0.6453723901526955
+        "accuracy": 0.6916614810205352,
+        "baselineAccuracy": 0.6456129433727442
       },
       "joint": {
-        "n": 6337,
+        "n": 6351,
         "logLoss": {
-          "estimate": 1.623906231274055,
-          "lo": 1.6078743065903198,
-          "hi": 1.6406447440457288
+          "estimate": 1.623704385541405,
+          "lo": 1.6074192530557512,
+          "hi": 1.6411545033970592
         },
-        "baselineLogLoss": 1.7227703421164424,
+        "baselineLogLoss": 1.7227433856593388,
         "gain": {
-          "estimate": -0.09886411084238733,
-          "lo": -0.11164932869728333,
-          "hi": -0.0849189553654479
+          "estimate": -0.0990390001179338,
+          "lo": -0.11192819420244482,
+          "hi": -0.08442730048857996
         },
-        "accuracy": 0.3227079059491873,
-        "baselineAccuracy": 0.2412813634211772
+        "accuracy": 0.3235710911667454,
+        "baselineAccuracy": 0.2413793103448276
       },
       "jointDirect": {
-        "n": 6337,
+        "n": 6351,
         "logLoss": {
-          "estimate": 1.6227150394010665,
-          "lo": 1.604672616395961,
-          "hi": 1.6399411365482803
+          "estimate": 1.622445741041904,
+          "lo": 1.604615594751002,
+          "hi": 1.6402566030472903
         },
-        "baselineLogLoss": 1.623906231274055,
+        "baselineLogLoss": 1.623704385541405,
         "gain": {
-          "estimate": -0.0011911918729884366,
-          "lo": -0.00759647252763062,
-          "hi": 0.004897954223326098
+          "estimate": -0.0012586444995010663,
+          "lo": -0.007097205741933272,
+          "hi": 0.00518776626740171
         },
-        "accuracy": 0.33044027142180843,
-        "baselineAccuracy": 0.3227079059491873
+        "accuracy": 0.33144386710754214,
+        "baselineAccuracy": 0.3235710911667454
       },
       "jointHybrid": {
-        "n": 6337,
+        "n": 6351,
         "logLoss": {
-          "estimate": 1.6208073923080746,
-          "lo": 1.6038342629792328,
-          "hi": 1.640845469060809
+          "estimate": 1.620513424280332,
+          "lo": 1.6042559894543742,
+          "hi": 1.6383796940746729
         },
-        "baselineLogLoss": 1.623906231274055,
+        "baselineLogLoss": 1.623704385541405,
         "gain": {
-          "estimate": -0.0030988389659803986,
-          "lo": -0.009297543378761703,
-          "hi": 0.002996545082310826
+          "estimate": -0.003190961261073013,
+          "lo": -0.00936280160675037,
+          "hi": 0.002500248286993034
         },
-        "accuracy": 0.33233391194571565,
-        "baselineAccuracy": 0.3227079059491873
+        "accuracy": 0.33301842229570144,
+        "baselineAccuracy": 0.3235710911667454
       },
       "jointUsed": "independent",
       "jointDecision": {
@@ -1884,12 +1884,12 @@
         "incumbent": "independent winner-and-method joint",
         "mode": "shadow",
         "reasons": [
-          "log loss -0.0031 versus independent winner-and-method joint [-0.0093, +0.0030]",
+          "log loss -0.0032 versus independent winner-and-method joint [-0.0094, +0.0025]",
           "the interval includes zero",
           "the improvement is at least 0.002",
           "better in 6 of 13 yearly folds (needs 60%)"
         ],
-        "estimate": -0.0030988389659803986,
+        "estimate": -0.003190961261073013,
         "foldWinShare": 0.46153846153846156
       },
       "note": "The default joint distribution multiplies the win probability by the method model, assuming winner and method are independent given the features. A direct six-outcome model is tested against it each time and used only if it is clearly better."
@@ -1897,95 +1897,95 @@
     "featureWeights": [
       {
         "name": "elo",
-        "weight": 0.9444965956258887
+        "weight": 0.950197597382486
       },
       {
         "name": "experience",
-        "weight": -0.4375474893912466
+        "weight": -0.4393378759949269
       },
       {
         "name": "winRate",
-        "weight": -1.0762648989446852
+        "weight": -1.0799807927518914
       },
       {
         "name": "finishRate",
-        "weight": 0.9728753459340826
+        "weight": 0.9755133064602077
       },
       {
         "name": "koLossRate",
-        "weight": -0.757292451231772
+        "weight": -0.7600851693189992
       },
       {
         "name": "subLossRate",
-        "weight": -1.035536417643468
+        "weight": -1.01001599091022
       },
       {
         "name": "form",
-        "weight": 0.10861719728045553
+        "weight": 0.10528115936862054
       },
       {
         "name": "layoff",
-        "weight": 0.04472121484022338
+        "weight": 0.042227725862859056
       },
       {
         "name": "age",
-        "weight": -0.6047397847206164
+        "weight": -0.6031194068944415
       },
       {
         "name": "debut",
-        "weight": -0.10250519162038003
+        "weight": -0.11378913357125653
       },
       {
         "name": "oppElo",
-        "weight": 3.229146480319292
+        "weight": 3.2332706805565925
       },
       {
         "name": "activity",
-        "weight": 0.689238176248073
+        "weight": 0.6899512612014302
       },
       {
         "name": "sigDiff",
-        "weight": 0.1701705492467215
+        "weight": 0.17036424977039324
       },
       {
         "name": "sigLanded",
-        "weight": 0.01474340382917406
+        "weight": 0.015191990999336179
       },
       {
         "name": "sigAbsorbed",
-        "weight": -0.10713681073913162
+        "weight": -0.10680291317059465
       },
       {
         "name": "sigAcc",
-        "weight": 0.11224325504464094
+        "weight": 0.10668279607451124
       },
       {
         "name": "tdRate",
-        "weight": 0.09007245296002968
+        "weight": 0.09111490088290916
       },
       {
         "name": "tdDef",
-        "weight": 0.5588054796691553
+        "weight": 0.5651709043496447
       },
       {
         "name": "subRate",
-        "weight": -0.022192456403483603
+        "weight": -0.019832238689194513
       },
       {
         "name": "ctrlNet",
-        "weight": 0.3305481760600473
+        "weight": 0.32624885523934727
       },
       {
         "name": "kdFor",
-        "weight": -0.019985379812947766
+        "weight": -0.020911943202782363
       },
       {
         "name": "kdAgainst",
-        "weight": -0.24113786684253263
+        "weight": -0.24746369182048572
       }
     ]
   },
-  "predictionCount": 6352,
+  "predictionCount": 6366,
   "ablations": [
     {
       "label": "Results + rolling fight stats",
@@ -2004,10 +2004,10 @@
         "tdClash",
         "kdClash"
       ],
-      "n": 6352,
-      "logLoss": 0.650691504574949,
-      "accuracy": 0.6164200251889169,
-      "brier": 0.22948774878650896,
+      "n": 6366,
+      "logLoss": 0.6507687760836622,
+      "accuracy": 0.6171065032987747,
+      "brier": 0.2295250493268494,
       "note": "The stats model. Adopted only if it beats results-only beyond noise."
     },
     {
@@ -2029,10 +2029,10 @@
         "oppElo",
         "activity"
       ],
-      "n": 6352,
-      "logLoss": 0.6535183566598203,
-      "accuracy": 0.6176794710327456,
-      "brier": 0.23081682876063633,
+      "n": 6366,
+      "logLoss": 0.6534817009405791,
+      "accuracy": 0.6175777568331763,
+      "brier": 0.23079751087959163,
       "note": "The same model before the strength-of-schedule and activity features were added."
     },
     {
@@ -2042,10 +2042,10 @@
         "reachMissing",
         "reach"
       ],
-      "n": 6352,
-      "logLoss": 0.6510876023851507,
-      "accuracy": 0.6159477329974811,
-      "brier": 0.2296625635072349,
+      "n": 6366,
+      "logLoss": 0.6511910393886186,
+      "accuracy": 0.6152214891611687,
+      "brier": 0.2297121367993805,
       "note": "Tried and not adopted: no meaningful gain over the default model."
     },
     {
@@ -2065,10 +2065,10 @@
         "tdClash",
         "kdClash"
       ],
-      "n": 6352,
-      "logLoss": 0.6576650704733067,
-      "accuracy": 0.6082336272040302,
-      "brier": 0.23277140613603203,
+      "n": 6366,
+      "logLoss": 0.6575252117585735,
+      "accuracy": 0.6092522777254162,
+      "brier": 0.2327062259392508,
       "note": "The previous primary model."
     },
     {
@@ -2086,19 +2086,19 @@
         "ageMissing",
         "reachMissing"
       ],
-      "n": 6352,
-      "logLoss": 0.6581619868114914,
-      "accuracy": 0.603353274559194,
-      "brier": 0.23310081484128095,
+      "n": 6366,
+      "logLoss": 0.6582088996037713,
+      "accuracy": 0.6040684888469997,
+      "brier": 0.23311757776927544,
       "note": "Shows how much the fight statistics carry on their own."
     },
     {
       "label": "Results + stats, plus missing-profile flags",
       "excluded": [],
-      "n": 6352,
-      "logLoss": 0.6503692276966696,
-      "accuracy": 0.6266530226700252,
-      "brier": 0.22792229184511828,
+      "n": 6366,
+      "logLoss": 0.6508986544223109,
+      "accuracy": 0.6254319824065347,
+      "brier": 0.22815962217598088,
       "note": "Known leak: profile completeness today reflects future career length. Shown only for comparison."
     },
     {
@@ -2109,10 +2109,10 @@
         "ageMissing",
         "reachMissing"
       ],
-      "n": 6352,
-      "logLoss": 0.6643782214260411,
-      "accuracy": 0.5901290931989924,
-      "brier": 0.23604723283844822,
+      "n": 6366,
+      "logLoss": 0.6642396766284264,
+      "accuracy": 0.5911875589066918,
+      "brier": 0.2359814833480998,
       "note": "Needs no fighter-profile snapshot at all."
     },
     {
@@ -2130,10 +2130,10 @@
         "ageMissing",
         "reachMissing"
       ],
-      "n": 6352,
-      "logLoss": 0.6635098010698598,
-      "accuracy": 0.5918608312342569,
-      "brier": 0.23564661469965706,
+      "n": 6366,
+      "logLoss": 0.6633435227876441,
+      "accuracy": 0.5927584040213635,
+      "brier": 0.23556641116242613,
       "note": "Smallest feature set."
     }
   ],
@@ -2348,58 +2348,58 @@
         "label": "Elo only",
         "metrics": {
           "n": 2735,
-          "logLoss": 0.6839084748021288,
-          "brier": 0.24549178330747978,
+          "logLoss": 0.6839077766186874,
+          "brier": 0.24549143641962026,
           "accuracy": 0.5506398537477148,
-          "ece": 0.02149185735135619,
+          "ece": 0.02149124245023419,
           "reliability": [
             {
               "lo": 0.5,
               "hi": 0.55,
               "n": 1376,
-              "meanPredicted": 0.5232537712901011,
+              "meanPredicted": 0.5232538095998479,
               "observed": 0.5145348837209303
             },
             {
               "lo": 0.55,
               "hi": 0.6,
               "n": 778,
-              "meanPredicted": 0.5741514828474885,
+              "meanPredicted": 0.5741492610536358,
               "observed": 0.5539845758354756
             },
             {
               "lo": 0.6,
               "hi": 0.65,
               "n": 360,
-              "meanPredicted": 0.6219229501204866,
+              "meanPredicted": 0.6219220532092736,
               "observed": 0.5555555555555556
             },
             {
               "lo": 0.65,
               "hi": 0.7,
               "n": 149,
-              "meanPredicted": 0.6698082763846567,
+              "meanPredicted": 0.6698066144463253,
               "observed": 0.6912751677852349
             },
             {
               "lo": 0.7,
               "hi": 0.75,
               "n": 42,
-              "meanPredicted": 0.7237048477058854,
+              "meanPredicted": 0.7237015483258048,
               "observed": 0.6666666666666666
             },
             {
               "lo": 0.75,
               "hi": 0.8,
               "n": 25,
-              "meanPredicted": 0.7718259233823292,
+              "meanPredicted": 0.7718208557341981,
               "observed": 0.8
             },
             {
               "lo": 0.8,
               "hi": 0.85,
               "n": 4,
-              "meanPredicted": 0.8053888227743206,
+              "meanPredicted": 0.8053685155687015,
               "observed": 1
             },
             {
@@ -2425,19 +2425,19 @@
             }
           ],
           "calibration": {
-            "slope": 0.8059959718737044,
-            "intercept": -0.008798226195459433
+            "slope": 0.806029911942736,
+            "intercept": -0.00879594042192772
           }
         },
         "logLoss": {
-          "estimate": 0.6839084748021325,
-          "lo": 0.6779237080321499,
-          "hi": 0.6898366919028383
+          "estimate": 0.6839077766186891,
+          "lo": 0.67792309040553,
+          "hi": 0.6898354001438743
         },
         "vsMarket": {
-          "estimate": 0.06591976687772026,
-          "lo": 0.052714704804278055,
-          "hi": 0.0785078800040797
+          "estimate": 0.06591906869427686,
+          "lo": 0.05271451927342175,
+          "hi": 0.07850681207145754
         }
       },
       {
@@ -2445,65 +2445,65 @@
         "label": "Model: results features",
         "metrics": {
           "n": 2735,
-          "logLoss": 0.6667175014710415,
-          "brier": 0.23703864950202097,
-          "accuracy": 0.5952468007312615,
-          "ece": 0.014627543837692967,
+          "logLoss": 0.6667167821794346,
+          "brier": 0.23703325453470023,
+          "accuracy": 0.596709323583181,
+          "ece": 0.017508784618707956,
           "reliability": [
             {
               "lo": 0.5,
               "hi": 0.55,
-              "n": 878,
-              "meanPredicted": 0.523981829995265,
-              "observed": 0.5364464692482915
+              "n": 859,
+              "meanPredicted": 0.5234887464171251,
+              "observed": 0.5424912689173458
             },
             {
               "lo": 0.55,
               "hi": 0.6,
-              "n": 745,
-              "meanPredicted": 0.5739432834140433,
-              "observed": 0.5583892617449664
+              "n": 758,
+              "meanPredicted": 0.5734661286998813,
+              "observed": 0.5527704485488126
             },
             {
               "lo": 0.6,
               "hi": 0.65,
-              "n": 535,
-              "meanPredicted": 0.6233862052175475,
-              "observed": 0.6355140186915887
+              "n": 538,
+              "meanPredicted": 0.6236077845456265,
+              "observed": 0.6356877323420075
             },
             {
               "lo": 0.65,
               "hi": 0.7,
-              "n": 304,
-              "meanPredicted": 0.6724998866635027,
-              "observed": 0.6677631578947368
+              "n": 305,
+              "meanPredicted": 0.6728382760702645,
+              "observed": 0.6754098360655738
             },
             {
               "lo": 0.7,
               "hi": 0.75,
-              "n": 176,
-              "meanPredicted": 0.7205518894685801,
-              "observed": 0.7329545454545454
+              "n": 173,
+              "meanPredicted": 0.7203254766267659,
+              "observed": 0.7283236994219653
             },
             {
               "lo": 0.75,
               "hi": 0.8,
-              "n": 73,
-              "meanPredicted": 0.7688267860543886,
-              "observed": 0.7123287671232876
+              "n": 76,
+              "meanPredicted": 0.7677299837282692,
+              "observed": 0.7236842105263158
             },
             {
               "lo": 0.8,
               "hi": 0.85,
-              "n": 22,
-              "meanPredicted": 0.8175301887118468,
-              "observed": 0.6818181818181818
+              "n": 24,
+              "meanPredicted": 0.8171505498561228,
+              "observed": 0.6666666666666666
             },
             {
               "lo": 0.85,
               "hi": 0.9,
               "n": 2,
-              "meanPredicted": 0.8732998765035692,
+              "meanPredicted": 0.8750443332603153,
               "observed": 1
             },
             {
@@ -2522,19 +2522,19 @@
             }
           ],
           "calibration": {
-            "slope": 0.9505552055496531,
-            "intercept": -0.006840681310441974
+            "slope": 0.946253218307647,
+            "intercept": -0.0067427698299339965
           }
         },
         "logLoss": {
-          "estimate": 0.6667175014710407,
-          "lo": 0.6578564226944689,
-          "hi": 0.6758579071012225
+          "estimate": 0.6667167821794352,
+          "lo": 0.6577354977131101,
+          "hi": 0.6760310809644816
         },
         "vsMarket": {
-          "estimate": 0.04872879354662852,
-          "lo": 0.03682735863423839,
-          "hi": 0.059895466586745064
+          "estimate": 0.04872807425502303,
+          "lo": 0.03683918646728883,
+          "hi": 0.059864466087284636
         }
       },
       {
@@ -2542,72 +2542,72 @@
         "label": "Model: results + rolling fight stats",
         "metrics": {
           "n": 2735,
-          "logLoss": 0.6620196962807642,
-          "brier": 0.23456891373418004,
-          "accuracy": 0.5992687385740402,
-          "ece": 0.026777646126190904,
+          "logLoss": 0.662069427195372,
+          "brier": 0.234587090238007,
+          "accuracy": 0.6,
+          "ece": 0.025585049286495173,
           "reliability": [
             {
               "lo": 0.5,
               "hi": 0.55,
-              "n": 681,
-              "meanPredicted": 0.5242784379814189,
-              "observed": 0.48164464023494863
+              "n": 686,
+              "meanPredicted": 0.5244724986885162,
+              "observed": 0.4839650145772595
             },
             {
               "lo": 0.55,
               "hi": 0.6,
-              "n": 637,
-              "meanPredicted": 0.5746256969219969,
-              "observed": 0.5777080062794349
+              "n": 628,
+              "meanPredicted": 0.5750840438603465,
+              "observed": 0.5780254777070064
             },
             {
               "lo": 0.6,
               "hi": 0.65,
-              "n": 496,
-              "meanPredicted": 0.6236396863946275,
-              "observed": 0.6370967741935484
+              "n": 493,
+              "meanPredicted": 0.6237949208831984,
+              "observed": 0.6348884381338742
             },
             {
               "lo": 0.65,
               "hi": 0.7,
-              "n": 408,
-              "meanPredicted": 0.6726631390970672,
-              "observed": 0.6519607843137255
+              "n": 406,
+              "meanPredicted": 0.6723680232622831,
+              "observed": 0.6527093596059114
             },
             {
               "lo": 0.7,
               "hi": 0.75,
-              "n": 275,
-              "meanPredicted": 0.7221871073796349,
-              "observed": 0.6690909090909091
+              "n": 280,
+              "meanPredicted": 0.7220458315964099,
+              "observed": 0.675
             },
             {
               "lo": 0.75,
               "hi": 0.8,
-              "n": 149,
-              "meanPredicted": 0.7726851153193766,
-              "observed": 0.7114093959731543
+              "n": 151,
+              "meanPredicted": 0.7724749819931699,
+              "observed": 0.7019867549668874
             },
             {
               "lo": 0.8,
               "hi": 0.85,
-              "n": 65,
-              "meanPredicted": 0.8211580109646552,
-              "observed": 0.8
+              "n": 66,
+              "meanPredicted": 0.8209669196872601,
+              "observed": 0.803030303030303
             },
             {
               "lo": 0.85,
               "hi": 0.9,
-              "n": 21,
-              "meanPredicted": 0.8698712620179363,
-              "observed": 0.8571428571428571
+              "n": 22,
+              "meanPredicted": 0.8700669810203808,
+              "observed": 0.8636363636363636
             },
             {
               "lo": 0.9,
               "hi": 0.95,
               "n": 3,
-              "meanPredicted": 0.9148115340545946,
+              "meanPredicted": 0.9157961278995925,
               "observed": 0.3333333333333333
             },
             {
@@ -2619,19 +2619,19 @@
             }
           ],
           "calibration": {
-            "slope": 0.8309194147347096,
-            "intercept": -0.006128126390180203
+            "slope": 0.8271997877419376,
+            "intercept": -0.006057815901854553
           }
         },
         "logLoss": {
-          "estimate": 0.6620196962807632,
-          "lo": 0.6503182185302457,
-          "hi": 0.6730590289807847
+          "estimate": 0.6620694271953715,
+          "lo": 0.6503604117286429,
+          "hi": 0.6731480396815437
         },
         "vsMarket": {
-          "estimate": 0.04403098835635101,
-          "lo": 0.031035343590680612,
-          "hi": 0.05662473795398633
+          "estimate": 0.04408071927095931,
+          "lo": 0.031044979346202,
+          "hi": 0.05669907032234023
         }
       }
     ],
@@ -2640,57 +2640,57 @@
         "year": 2014,
         "n": 461,
         "market": 0.6025554551237042,
-        "elo": 0.6715176254374086,
-        "lr": 0.6640121832304196,
-        "lrStats": 0.666964975987394
+        "elo": 0.6715176463658302,
+        "lr": 0.6640216574597939,
+        "lrStats": 0.6669378540637525
       },
       {
         "year": 2015,
         "n": 433,
         "market": 0.6317854453703016,
-        "elo": 0.6820918541116261,
-        "lr": 0.6671467808553287,
-        "lrStats": 0.6587907227621581
+        "elo": 0.6820910350718162,
+        "lr": 0.6669038035897854,
+        "lrStats": 0.6587533726121148
       },
       {
         "year": 2016,
         "n": 449,
         "market": 0.6285204789090746,
-        "elo": 0.67356177647624,
-        "lr": 0.650193320692398,
-        "lrStats": 0.6626181934147422
+        "elo": 0.6735603012910667,
+        "lr": 0.6503132988550793,
+        "lrStats": 0.6628553991212821
       },
       {
         "year": 2017,
         "n": 408,
         "market": 0.614037528665668,
-        "elo": 0.686790780641955,
-        "lr": 0.6718427826250352,
-        "lrStats": 0.666326041095967
+        "elo": 0.6867892736062314,
+        "lr": 0.6721245530678885,
+        "lrStats": 0.666660865372017
       },
       {
         "year": 2018,
         "n": 440,
         "market": 0.5995630185658044,
-        "elo": 0.6829669616702517,
-        "lr": 0.6660285260453083,
-        "lrStats": 0.6545029679731008
+        "elo": 0.6829672466485543,
+        "lr": 0.6660172470605641,
+        "lrStats": 0.6544930949586136
       },
       {
         "year": 2019,
         "n": 460,
         "market": 0.6306491524944831,
-        "elo": 0.704829850927936,
-        "lr": 0.6812352742076971,
-        "lrStats": 0.6660282999455427
+        "elo": 0.704828885620147,
+        "lr": 0.6811713749427571,
+        "lrStats": 0.6659495353561585
       },
       {
         "year": 2020,
         "n": 84,
         "market": 0.6216501008775915,
-        "elo": 0.692942972920729,
-        "lr": 0.6668900005516658,
-        "lrStats": 0.6448299398594864
+        "elo": 0.6929433460679638,
+        "lr": 0.6664661690412735,
+        "lrStats": 0.644379368952922
       }
     ],
     "stack": {
@@ -2799,72 +2799,72 @@
           "label": "Model alone",
           "metrics": {
             "n": 2274,
-            "logLoss": 0.6610171571669746,
-            "brier": 0.23412742394785277,
-            "accuracy": 0.5989445910290238,
-            "ece": 0.02588288025808812,
+            "logLoss": 0.6610824681864346,
+            "brier": 0.2341504064566656,
+            "accuracy": 0.600263852242744,
+            "ece": 0.02324672882344769,
             "reliability": [
               {
                 "lo": 0.5,
                 "hi": 0.55,
-                "n": 545,
-                "meanPredicted": 0.524305124711639,
-                "observed": 0.47522935779816516
+                "n": 549,
+                "meanPredicted": 0.5245280372492359,
+                "observed": 0.4808743169398907
               },
               {
                 "lo": 0.55,
                 "hi": 0.6,
-                "n": 545,
-                "meanPredicted": 0.5747942624374324,
-                "observed": 0.5779816513761468
+                "n": 537,
+                "meanPredicted": 0.5752593603187294,
+                "observed": 0.5791433891992551
               },
               {
                 "lo": 0.6,
                 "hi": 0.65,
-                "n": 411,
-                "meanPredicted": 0.623690068365723,
-                "observed": 0.6326034063260341
+                "n": 410,
+                "meanPredicted": 0.6237842438706969,
+                "observed": 0.6268292682926829
               },
               {
                 "lo": 0.65,
                 "hi": 0.7,
-                "n": 352,
-                "meanPredicted": 0.6724027565855825,
-                "observed": 0.6477272727272727
+                "n": 350,
+                "meanPredicted": 0.6721518029585747,
+                "observed": 0.6485714285714286
               },
               {
                 "lo": 0.7,
                 "hi": 0.75,
-                "n": 228,
-                "meanPredicted": 0.7219546730603532,
-                "observed": 0.6754385964912281
+                "n": 232,
+                "meanPredicted": 0.7218962491292313,
+                "observed": 0.6810344827586207
               },
               {
                 "lo": 0.75,
                 "hi": 0.8,
-                "n": 122,
-                "meanPredicted": 0.7728061674363175,
-                "observed": 0.7377049180327869
+                "n": 124,
+                "meanPredicted": 0.7728573139130687,
+                "observed": 0.7338709677419355
               },
               {
                 "lo": 0.8,
                 "hi": 0.85,
                 "n": 56,
-                "meanPredicted": 0.8218881260377281,
+                "meanPredicted": 0.8218525902843222,
                 "observed": 0.8035714285714286
               },
               {
                 "lo": 0.85,
                 "hi": 0.9,
-                "n": 14,
-                "meanPredicted": 0.8712909931547973,
-                "observed": 0.7857142857142857
+                "n": 15,
+                "meanPredicted": 0.8705509067974688,
+                "observed": 0.8
               },
               {
                 "lo": 0.9,
                 "hi": 0.95,
                 "n": 1,
-                "meanPredicted": 0.9132707003657159,
+                "meanPredicted": 0.9136089562455025,
                 "observed": 0
               },
               {
@@ -2876,19 +2876,19 @@
               }
             ],
             "calibration": {
-              "slope": 0.8460050253805182,
-              "intercept": -0.009789672518165097
+              "slope": 0.8420976731017269,
+              "intercept": -0.009739413771783337
             }
           },
           "logLoss": {
-            "estimate": 0.6610171571669742,
-            "lo": 0.6486066243363613,
-            "hi": 0.6738243865561078
+            "estimate": 0.6610824681864346,
+            "lo": 0.6486542916133021,
+            "hi": 0.6739555938721351
           },
           "vsMarket": {
-            "estimate": 0.039899720332655764,
-            "lo": 0.027816164694386296,
-            "hi": 0.052812803003935024
+            "estimate": 0.039965031352116154,
+            "lo": 0.02791792198129061,
+            "hi": 0.05288533574906645
           }
         },
         {
@@ -2896,72 +2896,72 @@
           "label": "Market + model (walk-forward blend)",
           "metrics": {
             "n": 2274,
-            "logLoss": 0.620667836103339,
-            "brier": 0.2162697405328101,
-            "accuracy": 0.6407211961301671,
-            "ece": 0.03266528071608376,
+            "logLoss": 0.6206544171044596,
+            "brier": 0.21626326799965923,
+            "accuracy": 0.6411609498680739,
+            "ece": 0.03190328701235346,
             "reliability": [
               {
                 "lo": 0.5,
                 "hi": 0.55,
-                "n": 396,
-                "meanPredicted": 0.5240943490660621,
-                "observed": 0.5075757575757576
+                "n": 397,
+                "meanPredicted": 0.5241433372936191,
+                "observed": 0.5088161209068011
               },
               {
                 "lo": 0.55,
                 "hi": 0.6,
-                "n": 453,
-                "meanPredicted": 0.5744755443999248,
-                "observed": 0.565121412803532
+                "n": 451,
+                "meanPredicted": 0.5745042106743182,
+                "observed": 0.565410199556541
               },
               {
                 "lo": 0.6,
                 "hi": 0.65,
-                "n": 432,
-                "meanPredicted": 0.6219880663998473,
-                "observed": 0.5439814814814815
+                "n": 434,
+                "meanPredicted": 0.6220394782661756,
+                "observed": 0.5460829493087558
               },
               {
                 "lo": 0.65,
                 "hi": 0.7,
-                "n": 324,
-                "meanPredicted": 0.6754738915317221,
-                "observed": 0.7006172839506173
+                "n": 326,
+                "meanPredicted": 0.6758043620271438,
+                "observed": 0.7055214723926381
               },
               {
                 "lo": 0.7,
                 "hi": 0.75,
-                "n": 270,
-                "meanPredicted": 0.7243910306286814,
-                "observed": 0.7518518518518519
+                "n": 269,
+                "meanPredicted": 0.724913838326851,
+                "observed": 0.7472118959107806
               },
               {
                 "lo": 0.75,
                 "hi": 0.8,
-                "n": 214,
-                "meanPredicted": 0.7763894146677941,
-                "observed": 0.8037383177570093
+                "n": 211,
+                "meanPredicted": 0.776601696976572,
+                "observed": 0.8056872037914692
               },
               {
                 "lo": 0.8,
                 "hi": 0.85,
-                "n": 128,
-                "meanPredicted": 0.823665601427286,
-                "observed": 0.8515625
+                "n": 129,
+                "meanPredicted": 0.8235866462655748,
+                "observed": 0.8449612403100775
               },
               {
                 "lo": 0.85,
                 "hi": 0.9,
                 "n": 50,
-                "meanPredicted": 0.8706880337728458,
+                "meanPredicted": 0.8707430003333191,
                 "observed": 0.96
               },
               {
                 "lo": 0.9,
                 "hi": 0.95,
                 "n": 7,
-                "meanPredicted": 0.9076103366541004,
+                "meanPredicted": 0.9076381652344155,
                 "observed": 0.8571428571428571
               },
               {
@@ -2973,19 +2973,19 @@
               }
             ],
             "calibration": {
-              "slope": 1.0611918155293363,
-              "intercept": -0.022501106657961643
+              "slope": 1.0609608174423617,
+              "intercept": -0.0225178432925516
             }
           },
           "logLoss": {
-            "estimate": 0.620667836103339,
-            "lo": 0.607209334696443,
-            "hi": 0.6341917323312003
+            "estimate": 0.6206544171044609,
+            "lo": 0.6071768420423491,
+            "hi": 0.6341719801814637
           },
           "vsMarket": {
-            "estimate": -0.0004496007309793474,
-            "lo": -0.0021767036956689936,
-            "hi": 0.0013794844357581427
+            "estimate": -0.00046301972985744575,
+            "lo": -0.002212787723396365,
+            "hi": 0.0013888952999823831
           }
         },
         {
@@ -3086,17 +3086,17 @@
           }
         }
       ],
-      "marketWeight": 0.9612557265919754,
-      "modelWeight": 0.1565048495524566,
+      "marketWeight": 0.9608827562810974,
+      "modelWeight": 0.1567600135734407,
       "addsInformation": {
-        "estimate": -0.0007263747787353968,
-        "lo": -0.0023151331173701913,
-        "hi": 0.0009455230148755536
+        "estimate": -0.0007397937776134952,
+        "lo": -0.002343436790410389,
+        "hi": 0.000968134865708964
       },
       "marketSlope": 1.0302745014929837
     },
     "primaryModel": "lrStats",
-    "verdict": "On 2735 bouts with prices (2014-2020), the model's log loss 0.6620 is worse than the market's 0.6180 (gap +0.0440, 95% CI 0.0310 to 0.0566; positive means worse). Blending the model into the price changed log loss by -0.0004 [-0.0022, 0.0014] versus the raw price, and by -0.0007 [-0.0023, 0.0009] versus the price recalibrated on the same earlier years, so the model does not demonstrably add information beyond the price.",
+    "verdict": "On 2735 bouts with prices (2014-2020), the model's log loss 0.6621 is worse than the market's 0.6180 (gap +0.0441, 95% CI 0.0310 to 0.0567; positive means worse). Blending the model into the price changed log loss by -0.0005 [-0.0022, 0.0014] versus the raw price, and by -0.0007 [-0.0023, 0.0010] versus the price recalibrated on the same earlier years, so the model does not demonstrably add information beyond the price.",
     "caveats": [
       "The dataset does not say which bookmaker, or whether the price is opening, closing or best-available. Treat it as an as-recorded market price, not a verified closing line.",
       "Coverage ends March 2020 and only 2014 onward overlaps the model test years, so the comparison does not cover the last six years.",
@@ -3110,9 +3110,115 @@
     "attribution": "UFC Fights (2010-2020) with Betting Odds, OpenML dataset 43464, CC BY 4.0. The original uploader is not named in the OpenML metadata.",
     "md5": "5a25fab3ff4bd389d40ce432462e4443",
     "bytes": 545652,
-    "retrievedAt": "2026-12-10T14:01:02.156Z"
+    "retrievedAt": "2026-12-11T09:05:13.417Z"
   },
   "recentEvents": [
+    {
+      "event": "UFC Fight Night: Adesanya vs. Kopylov",
+      "date": "2026-12-05",
+      "bouts": [
+        {
+          "a": "Anvarbek Daniyalbekov",
+          "b": "Robert Bryczek",
+          "probA": 0.45557827099706416,
+          "winner": "a",
+          "correct": false
+        },
+        {
+          "a": "JunYong Park",
+          "b": "Marco Tulio",
+          "probA": 0.4099992487944724,
+          "winner": "a",
+          "correct": false
+        },
+        {
+          "a": "Mahammadali Osmanli",
+          "b": "Pavel Andrusca",
+          "probA": 0.2420597802864037,
+          "winner": "b",
+          "correct": true
+        },
+        {
+          "a": "Bruno Silva",
+          "b": "Jafel Filho",
+          "probA": 0.40346164993994843,
+          "winner": "b",
+          "correct": true
+        },
+        {
+          "a": "Matthieu Letho-Duclos",
+          "b": "Modestino Rodrigues",
+          "probA": 0.3982576578696984,
+          "winner": "a",
+          "correct": false
+        },
+        {
+          "a": "Mateusz Rebecki",
+          "b": "Elves Brener",
+          "probA": 0.6375961153087479,
+          "winner": "b",
+          "correct": false
+        },
+        {
+          "a": "Hecher Sosa",
+          "b": "Abdul Hussein",
+          "probA": 0.4416361604535713,
+          "winner": "b",
+          "correct": true
+        },
+        {
+          "a": "Uran Satybaldiev",
+          "b": "Ivan Gnizditskiy",
+          "probA": 0.5618778604920704,
+          "winner": "a",
+          "correct": true
+        },
+        {
+          "a": "Ion Cutelaba",
+          "b": "Magomed Tuchalov",
+          "probA": 0.45179855337942826,
+          "winner": "b",
+          "correct": true
+        },
+        {
+          "a": "Mairon Santos",
+          "b": "Akbar Abdullaev",
+          "probA": 0.7885141916262725,
+          "winner": "a",
+          "correct": true
+        },
+        {
+          "a": "Islam Dulatov",
+          "b": "Levan Chokheli",
+          "probA": 0.5435144273501133,
+          "winner": "b",
+          "correct": false
+        },
+        {
+          "a": "Gabriel Santos",
+          "b": "Luke Riley",
+          "probA": 0.4064941702709707,
+          "winner": "b",
+          "correct": true
+        },
+        {
+          "a": "Ian Machado Garry",
+          "b": "Yaroslav Amosov",
+          "probA": 0.585169540178337,
+          "winner": "a",
+          "correct": true
+        },
+        {
+          "a": "Roman Kopylov",
+          "b": "Israel Adesanya",
+          "probA": 0.3894602737917039,
+          "winner": "a",
+          "correct": false
+        }
+      ],
+      "accuracy": 0.5714285714285714,
+      "logLoss": 0.6564205992817163
+    },
     {
       "event": "UFC Fight Night: Prochazka vs. Stirling",
       "date": "2026-11-21",
@@ -3120,90 +3226,90 @@
         {
           "a": "John Mitchell",
           "b": "Shoaib Yousaf",
-          "probA": 0.5195065085468444,
+          "probA": 0.5194542944179852,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Alik Lorenz",
           "b": "Diyar Nurgozhay",
-          "probA": 0.35246560984891034,
+          "probA": 0.35109831523615403,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Nikolas Motta",
           "b": "Dom Mar Fan",
-          "probA": 0.2874475526687632,
+          "probA": 0.2850564821201728,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Jake Matthews",
           "b": "Tahir Abdullayev",
-          "probA": 0.501696746125955,
+          "probA": 0.5016991460196466,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Alessandro Costa",
           "b": "Amir Albazi",
-          "probA": 0.5775851086218763,
+          "probA": 0.5778532752987798,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Tallison Teixeira",
           "b": "Shamil Gaziev",
-          "probA": 0.7087753365844296,
+          "probA": 0.7082977659851175,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Aleksandre Topuria",
           "b": "Santiago Luna",
-          "probA": 0.3378881076483448,
+          "probA": 0.33634971660721735,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Ikram Aliskerov",
           "b": "Jared Cannonier",
-          "probA": 0.7825994319009715,
+          "probA": 0.7827712443952126,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Asu Almabayev",
           "b": "Kyoji Horiguchi",
-          "probA": 0.66603090927057,
+          "probA": 0.6663097053797153,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Brian Ortega",
           "b": "Dan Hooker",
-          "probA": 0.5756243913755731,
+          "probA": 0.574735737403438,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Aljamain Sterling",
           "b": "Kevin Vallejos",
-          "probA": 0.46268845345607806,
+          "probA": 0.4631020826412999,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Navajo Stirling",
           "b": "Jiri Prochazka",
-          "probA": 0.6187127712182523,
+          "probA": 0.6194203088045938,
           "winner": "a",
           "correct": true
         }
       ],
       "accuracy": 0.6666666666666666,
-      "logLoss": 0.5869567502879766
+      "logLoss": 0.5862721904252863
     },
     {
       "event": "UFC 334: Gane vs. Hokit",
@@ -3212,90 +3318,90 @@
         {
           "a": "Samuel Sanches",
           "b": "Evan Elder",
-          "probA": 0.5644261222915263,
+          "probA": 0.5648148946426086,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Alatengheili",
           "b": "Juan Diaz",
-          "probA": 0.23645649992110696,
+          "probA": 0.23610501680372628,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Bia Mesquita",
           "b": "Macy Chiasson",
-          "probA": 0.6253377103626767,
+          "probA": 0.626493258963995,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Jared Gordon",
           "b": "Melquizael Costa",
-          "probA": 0.24702172347176568,
+          "probA": 0.24694180814667271,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Donte Johnson",
           "b": "Cesar Almeida",
-          "probA": 0.7686523746027398,
+          "probA": 0.769595045099802,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Jim Miller",
           "b": "Terrance McKinney",
-          "probA": 0.2478595129980343,
+          "probA": 0.24847757500695586,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Chris Duncan",
           "b": "Drew Dober",
-          "probA": 0.6829884365371204,
+          "probA": 0.6843694697934859,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Charles Radtke",
           "b": "Stephen Thompson",
-          "probA": 0.5804216350576118,
+          "probA": 0.5798763189943843,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Bilal Hasan",
           "b": "Luis Gurule",
-          "probA": 0.7508455233831483,
+          "probA": 0.750841399618059,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Yousri Belgaroui",
           "b": "Caio Borralho",
-          "probA": 0.5723340792309846,
+          "probA": 0.5732021526253025,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Amanda Nunes",
           "b": "Kayla Harrison",
-          "probA": 0.3739917187712275,
+          "probA": 0.37402564759616835,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Josh Hokit",
           "b": "Ciryl Gane",
-          "probA": 0.4559360528509294,
+          "probA": 0.4558299452938752,
           "winner": "b",
           "correct": true
         }
       ],
       "accuracy": 0.5833333333333334,
-      "logLoss": 0.6807234982257002
+      "logLoss": 0.6808852630058153
     },
     {
       "event": "UFC Fight Night: Cortes Acosta vs. Walker",
@@ -3304,104 +3410,104 @@
         {
           "a": "Jonny Parsons",
           "b": "Jose Souza",
-          "probA": 0.4735705735898611,
+          "probA": 0.4727198639524166,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Wellington Turman",
           "b": "Seokhyeon Ko",
-          "probA": 0.19447973191626916,
+          "probA": 0.19355627857975707,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Andre Petroski",
           "b": "Mantas Kondratavicius",
-          "probA": 0.2998505755158028,
+          "probA": 0.2991689179354692,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Austin Bashi",
           "b": "Carlos Calderon",
-          "probA": 0.7697876444858439,
+          "probA": 0.7703639203228057,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Jose Delano",
           "b": "Murtazali Magomedov",
-          "probA": 0.4461955610666935,
+          "probA": 0.44513874361869427,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Gabriella Fernandes",
           "b": "Karine Silva",
-          "probA": 0.2533154875193582,
+          "probA": 0.25265044394048153,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Gabriel Lorenco",
           "b": "Thomas Petersen",
-          "probA": 0.3729507980291285,
+          "probA": 0.37245152385277075,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Keiichiro Nakamura",
           "b": "Ollie Schmid",
-          "probA": 0.5543455526470246,
+          "probA": 0.554964833816989,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Mitch Raposo",
           "b": "Marcos Degli",
-          "probA": 0.6017821306868144,
+          "probA": 0.6021743048922239,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Priscila Cachoeira",
           "b": "Nina Milosevic",
-          "probA": 0.14086299445199377,
+          "probA": 0.14114751753861746,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Lucas Fernando",
           "b": "Billy Elekana",
-          "probA": 0.6217115858452759,
+          "probA": 0.6219448609850409,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Elijah Smith",
           "b": "Davey Grant",
-          "probA": 0.7964719694212378,
+          "probA": 0.7954852494455399,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Virna Jandiroba",
           "b": "Tatiana Suarez",
-          "probA": 0.367719986595768,
+          "probA": 0.36828991300390496,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Johnny Walker",
           "b": "Waldo Cortes Acosta",
-          "probA": 0.41360117550557185,
+          "probA": 0.4122527234033173,
           "winner": "a",
           "correct": false
         }
       ],
       "accuracy": 0.7857142857142857,
-      "logLoss": 0.5132728151386334
+      "logLoss": 0.513364006483216
     },
     {
       "event": "UFC Fight Night: Moicano vs. Nolan",
@@ -3410,90 +3516,90 @@
         {
           "a": "Tainara Lisboa",
           "b": "Lucia Szabova",
-          "probA": 0.399316604670465,
+          "probA": 0.40024657458758367,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Talita Alencar",
           "b": "Piera Rodriguez",
-          "probA": 0.4510868583637698,
+          "probA": 0.4504790814153403,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Nick Klein",
           "b": "Joe Kropschot",
-          "probA": 0.5267794944969982,
+          "probA": 0.526683936050654,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Mickey Gall",
           "b": "Zach Reese",
-          "probA": 0.2115079818157813,
+          "probA": 0.2101705294984222,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Julian Erosa",
           "b": "JeongYeong Lee",
-          "probA": 0.420700976605161,
+          "probA": 0.42025946409584153,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Rodrigo Sezinando",
           "b": "Theodor Berggren",
-          "probA": 0.529876822946303,
+          "probA": 0.5304665206559143,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Francis Marshall",
           "b": "Dakota Hope",
-          "probA": 0.623707541283146,
+          "probA": 0.623002413668546,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Farman Hasanov",
           "b": "Jean-Paul Lebosnoyani",
-          "probA": 0.5742196246404666,
+          "probA": 0.5745770468473974,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Luana Santos",
           "b": "Yana Santos",
-          "probA": 0.7842234048850377,
+          "probA": 0.7850207468297552,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Cody Durden",
           "b": "Ode Osbourne",
-          "probA": 0.5541082173248127,
+          "probA": 0.5550030000852004,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Jacobe Smith",
           "b": "Randy Brown",
-          "probA": 0.7005721984379124,
+          "probA": 0.7017530118942727,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Tom Nolan",
           "b": "Renato Moicano",
-          "probA": 0.5056563841953399,
+          "probA": 0.5051257187742765,
           "winner": "a",
           "correct": true
         }
       ],
       "accuracy": 0.6666666666666666,
-      "logLoss": 0.6082254547943534
+      "logLoss": 0.6077410960682317
     },
     {
       "event": "UFC 333: Volkanovski vs. Evloev",
@@ -3502,104 +3608,104 @@
         {
           "a": "Iasmin Lucindo",
           "b": "Nicolle Caliari",
-          "probA": 0.7951140788013975,
+          "probA": 0.7945965746399674,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Kody Steele",
           "b": "Noah Gugnon",
-          "probA": 0.30847033305800564,
+          "probA": 0.30746042164150444,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Daniel Santos",
           "b": "Bolaji Oki",
-          "probA": 0.6522965786405314,
+          "probA": 0.6524906325806117,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Jacob Malkoun",
           "b": "Abubakar Vagaev",
-          "probA": 0.708964697334848,
+          "probA": 0.7084184734716946,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Asaf Chopurov",
           "b": "Colby Thicknesse",
-          "probA": 0.4718723769262051,
+          "probA": 0.47089848333009826,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Grant Dawson",
           "b": "Nurullo Aliev",
-          "probA": 0.5728313821478076,
+          "probA": 0.5727589596594803,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Cam Rowston",
           "b": "Abus Magomedov",
-          "probA": 0.6303485722180805,
+          "probA": 0.6296823363140438,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Abdul Rakhman Yakhyaev",
           "b": "Nikita Krylov",
-          "probA": 0.5887026035698896,
+          "probA": 0.5887688383702969,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Dominick Reyes",
           "b": "Azamat Murzakanov",
-          "probA": 0.5615317823701532,
+          "probA": 0.560955229986083,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Aaron Pico",
           "b": "Losene Keita",
-          "probA": 0.5548908178225964,
+          "probA": 0.5543785105594714,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Rizvan Kuniev",
           "b": "Alexander Volkov",
-          "probA": 0.44624249305097174,
+          "probA": 0.446245297655619,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Lone'er Kavanagh",
           "b": "Ramazan Temirov",
-          "probA": 0.439759587996529,
+          "probA": 0.44032002150458555,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Merab Dvalishvili",
           "b": "Petr Yan",
-          "probA": 0.5373956198459507,
+          "probA": 0.5386052910825148,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Movsar Evloev",
           "b": "Alexander Volkanovski",
-          "probA": 0.42040355268371443,
+          "probA": 0.4206392687746646,
           "winner": "b",
           "correct": true
         }
       ],
       "accuracy": 0.6428571428571429,
-      "logLoss": 0.6916077597054822
+      "logLoss": 0.6917389212247086
     },
     {
       "event": "UFC Fight Night: Buckley vs. Malott",
@@ -3608,97 +3714,97 @@
         {
           "a": "SuYoung You",
           "b": "Cody Chovancek",
-          "probA": 0.6097461799387477,
+          "probA": 0.6106278982296133,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Chelsea Chandler",
           "b": "Melissa Croden",
-          "probA": 0.23426138581640113,
+          "probA": 0.2334171845335347,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Chad Anheliger",
           "b": "Steven Koslow",
-          "probA": 0.35673674476829337,
+          "probA": 0.3566183149367093,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Mackenzie Stiller",
           "b": "Katlyn Cerminara",
-          "probA": 0.6175835685088483,
+          "probA": 0.6177626728672997,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Joel Faglier",
           "b": "Javad Mahjoub",
-          "probA": 0.6278563859979388,
+          "probA": 0.6275288761722613,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Nick Galanti",
           "b": "Julien Leblanc",
-          "probA": 0.6176501542410211,
+          "probA": 0.6151938108419167,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Tanner Boser",
           "b": "Jhonata Diniz",
-          "probA": 0.4523197981940034,
+          "probA": 0.4520452319059992,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Mandel Nallo",
           "b": "Nate Landwehr",
-          "probA": 0.45004035668833015,
+          "probA": 0.44897321392268313,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Timmy Cuamba",
           "b": "Louis Jourdain",
-          "probA": 0.6116223702048943,
+          "probA": 0.6122447478289708,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Kyle Daukaus",
           "b": "Marc-Andre Barriault",
-          "probA": 0.6530927880681243,
+          "probA": 0.6524831268794689,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Cristian Perez",
           "b": "Kyle Nelson",
-          "probA": 0.553328426433361,
+          "probA": 0.5523872339261583,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Jasmine Jasudavicius",
           "b": "Erin Blanchfield",
-          "probA": 0.2917303670948772,
+          "probA": 0.29174841536082907,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Joaquin Buckley",
           "b": "Mike Malott",
-          "probA": 0.512406367637253,
+          "probA": 0.5125115381708619,
           "winner": "b",
           "correct": false
         }
       ],
       "accuracy": 0.46153846153846156,
-      "logLoss": 0.7676828709946858
+      "logLoss": 0.7683767726680307
     },
     {
       "event": "UFC Fight Night: Allen vs. Duncan",
@@ -3707,83 +3813,83 @@
         {
           "a": "Daria Zhelezniakova",
           "b": "Alice Pereira",
-          "probA": 0.33879702643095944,
+          "probA": 0.3397686315028862,
           "winner": "b",
           "correct": true
         },
         {
           "a": "RJ Harris",
           "b": "Allen Frye Jr.",
-          "probA": 0.5523165454481066,
+          "probA": 0.5533257651383081,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Brendson Ribeiro",
           "b": "Felipe Franco",
-          "probA": 0.19735740286133405,
+          "probA": 0.19686895332894006,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Leon Shahbazyan",
           "b": "Niko Price",
-          "probA": 0.534284256892384,
+          "probA": 0.5331748931209777,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Ismael Bonfim",
           "b": "Francisco Prado",
-          "probA": 0.38992231566125696,
+          "probA": 0.39145321614262646,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Julius Walker",
           "b": "Gerald Meerschaert",
-          "probA": 0.7492105985977353,
+          "probA": 0.7486707685752066,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Malcolm Wellmaker",
           "b": "Otari Tanzilovi",
-          "probA": 0.38840408590640635,
+          "probA": 0.38787276367998286,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Andre Fili",
           "b": "Kai Kamaka III",
-          "probA": 0.45771439301160144,
+          "probA": 0.4590978192574329,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Ketlen Souza",
           "b": "Loopy Godinez",
-          "probA": 0.4251819850235293,
+          "probA": 0.4244390574522798,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Matheus Camilo",
           "b": "Jai Herbert",
-          "probA": 0.7151946573123147,
+          "probA": 0.7165766001732885,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Brendan Allen",
           "b": "Christian Leroy Duncan",
-          "probA": 0.4875895035690724,
+          "probA": 0.48797556643900497,
           "winner": "a",
           "correct": false
         }
       ],
       "accuracy": 0.45454545454545453,
-      "logLoss": 0.7443920110360535
+      "logLoss": 0.7449332981997263
     },
     {
       "event": "UFC 332: Silva vs. Wang",
@@ -3792,104 +3898,104 @@
         {
           "a": "Court McGee",
           "b": "Eric Nolan",
-          "probA": 0.364011678744982,
+          "probA": 0.361658435533037,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Ismail Naurdiev",
           "b": "Marvin Vettori",
-          "probA": 0.5995831281467341,
+          "probA": 0.5992370318888168,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Alexander Hernandez",
           "b": "Rafael Dos Anjos",
-          "probA": 0.651134228064434,
+          "probA": 0.6518001059623176,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Bruce Whitehead",
           "b": "Jacobe Smith",
-          "probA": 0.20588028037951264,
+          "probA": 0.20489534081347865,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Johnny Walker",
           "b": "Mick Parkin",
-          "probA": 0.5065549581339988,
+          "probA": 0.5060213978907397,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Anthony Wint",
           "b": "Lucas Armand",
-          "probA": 0.665521136150027,
+          "probA": 0.6674969628804069,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Marcus McGhee",
           "b": "Anthony Romero",
-          "probA": 0.70257651488203,
+          "probA": 0.7038052049626876,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Damian Pinas",
           "b": "Andrey Pulyaev",
-          "probA": 0.6360053674697588,
+          "probA": 0.6361417804076821,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Alden Coria",
           "b": "Imanol Rodriguez",
-          "probA": 0.5662079857951523,
+          "probA": 0.5692327314619634,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Ateba Gautier",
           "b": "Roman Kopylov",
-          "probA": 0.7072951500044506,
+          "probA": 0.7062101866194838,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Roberto Soldic",
           "b": "Khaos Williams",
-          "probA": 0.3911481840313079,
+          "probA": 0.39026172235569756,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Esteban Ribovics",
           "b": "King Green",
-          "probA": 0.4316479942375471,
+          "probA": 0.432607258448766,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Payton Talbott",
           "b": "Deiveson Figueiredo",
-          "probA": 0.6873602089198881,
+          "probA": 0.6862416040431917,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Wang Cong",
           "b": "Natalia Silva",
-          "probA": 0.3537291059276116,
+          "probA": 0.35469780745158225,
           "winner": "b",
           "correct": true
         }
       ],
       "accuracy": 0.7142857142857143,
-      "logLoss": 0.583610029548444
+      "logLoss": 0.5834118341226421
     },
     {
       "event": "UFC Fight Night: Rosas Jr. vs. Barcelos",
@@ -3898,56 +4004,56 @@
         {
           "a": "Vanessa Demopoulos",
           "b": "Yazmin Jauregui",
-          "probA": 0.24870022264253547,
+          "probA": 0.24928738120242241,
           "winner": "b",
           "correct": true
         },
         {
           "a": "John Castaneda",
           "b": "Alatengheili",
-          "probA": 0.6537896706767843,
+          "probA": 0.6541222667466704,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Montel Jackson",
           "b": "Ricky Simon",
-          "probA": 0.5871522909427379,
+          "probA": 0.587323950890929,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Elves Brener",
           "b": "Josiah Harrell",
-          "probA": 0.5934327577390074,
+          "probA": 0.5925896933443375,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Christian Edwards",
           "b": "Rodolfo Bellato",
-          "probA": 0.5515281750231241,
+          "probA": 0.5518638450400518,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Robert Bryczek",
           "b": "Rodolfo Vieira",
-          "probA": 0.4519183827637823,
+          "probA": 0.4519772728267917,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Rinya Nakamura",
           "b": "Brady Hiestand",
-          "probA": 0.5444323913953455,
+          "probA": 0.5449825735734524,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Tina Black",
           "b": "Melissa Amaya",
-          "probA": 0.5276424598252885,
+          "probA": 0.5275685432861843,
           "winner": "a",
           "correct": true
         },
@@ -3961,27 +4067,27 @@
         {
           "a": "Sedriques Dumas",
           "b": "Luis Hernandez",
-          "probA": 0.3517133517178839,
+          "probA": 0.35205322437946174,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Ailin Perez",
           "b": "Norma Dumont",
-          "probA": 0.5585348803411331,
+          "probA": 0.5592366562356221,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Raoni Barcelos",
           "b": "Raul Rosas Jr.",
-          "probA": 0.23178328399754328,
+          "probA": 0.23217759241882024,
           "winner": "b",
           "correct": true
         }
       ],
       "accuracy": 0.8333333333333334,
-      "logLoss": 0.5829661519925871
+      "logLoss": 0.5832579845187741
     },
     {
       "event": "UFC 331: Van vs. Pantoja 2",
@@ -3990,90 +4096,90 @@
         {
           "a": "Joanderson Brito",
           "b": "Giga Chikadze",
-          "probA": 0.7719490759395796,
+          "probA": 0.7730493750834885,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Casey O'Neill",
           "b": "Eduarda Moura",
-          "probA": 0.507600463161644,
+          "probA": 0.5086280621227822,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Edmen Shahbazyan",
           "b": "Brunno Ferreira",
-          "probA": 0.6478345056161543,
+          "probA": 0.6476182714566089,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Ozzy Diaz",
           "b": "Ryan Gandra",
-          "probA": 0.25941821453889397,
+          "probA": 0.25834949353027825,
           "winner": "b",
           "correct": true
         },
         {
           "a": "JooSang Yoo",
           "b": "Michael Aswell Jr.",
-          "probA": 0.4363613213642074,
+          "probA": 0.4346183005279177,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Robelis Despaigne",
           "b": "Tai Tuivasa",
-          "probA": 0.4696024810371652,
+          "probA": 0.4690793866825867,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Marlon Vera",
           "b": "Charles Jourdain",
-          "probA": 0.3626832476557466,
+          "probA": 0.36309975450254456,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Iwo Baraniewski",
           "b": "Alonzo Menifield",
-          "probA": 0.5706517752727118,
+          "probA": 0.570108661949976,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Gable Steveson",
           "b": "Sean Sharaf",
-          "probA": 0.9120894877873595,
+          "probA": 0.9121815316006666,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Dooho Choi",
           "b": "Patricio Pitbull",
-          "probA": 0.6636995801419152,
+          "probA": 0.6632737815358445,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Mauricio Ruffy",
           "b": "Arman Tsarukyan",
-          "probA": 0.20549245345343975,
+          "probA": 0.20589850447757374,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Joshua Van",
           "b": "Alexandre Pantoja",
-          "probA": 0.6623924885694429,
+          "probA": 0.6620202516455281,
           "winner": "a",
           "correct": true
         }
       ],
       "accuracy": 0.5833333333333334,
-      "logLoss": 0.7519479706792372
+      "logLoss": 0.7512742688645712
     },
     {
       "event": "Noche UFC: Silva vs. Delgado",
@@ -4082,97 +4188,97 @@
         {
           "a": "Regina Tarin",
           "b": "JJ Aldrich",
-          "probA": 0.5909119520815206,
+          "probA": 0.5916949255333206,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Jessie Rosas",
           "b": "Sean King III",
-          "probA": 0.5930494426655588,
+          "probA": 0.5928058942551578,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Rongzhu",
           "b": "Rafa Garcia",
-          "probA": 0.31581434446021295,
+          "probA": 0.3151838865200974,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Tommy Gantt",
           "b": "Drakkar Klose",
-          "probA": 0.6640433447735044,
+          "probA": 0.6659513051412779,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Yousri Belgaroui",
           "b": "Djorden Santos",
-          "probA": 0.8040593488250444,
+          "probA": 0.8032837114824891,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Ignacio Bahamondes",
           "b": "Muslim Salikhov",
-          "probA": 0.6789919984734344,
+          "probA": 0.679470051990194,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Edgar Chairez",
           "b": "Tim Elliott",
-          "probA": 0.600223144307221,
+          "probA": 0.5988474875584873,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Dan Ige",
           "b": "David Martinez",
-          "probA": 0.2964019802304535,
+          "probA": 0.29577787333126254,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Curtis Blaydes",
           "b": "Waldo Cortes Acosta",
-          "probA": 0.4629071266260131,
+          "probA": 0.462272981439995,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Alexa Grasso",
           "b": "Manon Fiorot",
-          "probA": 0.3525831620006627,
+          "probA": 0.3529983008845511,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Tommy McMillen",
           "b": "Marwan Rahiki",
-          "probA": 0.7863419184582368,
+          "probA": 0.7870043403776511,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Joseph Morales",
           "b": "Brandon Moreno",
-          "probA": 0.25349144795447226,
+          "probA": 0.25362479405224986,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Jean Silva",
           "b": "Jose Delgado",
-          "probA": 0.5504424966866132,
+          "probA": 0.5506836829891448,
           "winner": "a",
           "correct": true
         }
       ],
       "accuracy": 0.6153846153846154,
-      "logLoss": 0.6002482742495683
+      "logLoss": 0.5996512652582102
     },
     {
       "event": "UFC Fight Night: Hooker vs. Parnasse",
@@ -4181,104 +4287,104 @@
         {
           "a": "Delphine Benouaich",
           "b": "Sofia Montenegro",
-          "probA": 0.4361919320746945,
+          "probA": 0.4363610484720737,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Matthieu Duclos",
           "b": "Luis Felipe Dias",
-          "probA": 0.3573383629408441,
+          "probA": 0.3560980035549678,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Nora Cornolle",
           "b": "Klaudia Sygula",
-          "probA": 0.4514258148655414,
+          "probA": 0.4523461441525125,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Fabia Sintes",
           "b": "Michael Aljarouj",
-          "probA": 0.45373210821626814,
+          "probA": 0.45385537522330255,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Nathaniel Wood",
           "b": "Pavel Andrusca",
-          "probA": 0.600753943526447,
+          "probA": 0.6015067050289955,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Oumar Sy",
           "b": "Modestas Bukauskas",
-          "probA": 0.6609833255766216,
+          "probA": 0.6623733241853218,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Ryan Spann",
           "b": "Mario Pinto",
-          "probA": 0.26030666916806977,
+          "probA": 0.2609198599411225,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Morgan Charriere",
           "b": "Felipe Lima",
-          "probA": 0.4169859613658421,
+          "probA": 0.4161618253394696,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Losene Keita",
           "b": "Muhammad Naimov",
-          "probA": 0.5326650195346812,
+          "probA": 0.5330948628806066,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Kurtis Campbell",
           "b": "Trevor Peek",
-          "probA": 0.5196478445314814,
+          "probA": 0.5186677973133546,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Daniil Donchenko",
           "b": "Punahele Soriano",
-          "probA": 0.7307306959486968,
+          "probA": 0.7310205455541096,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Nursulton Ruziboev",
           "b": "Michael Page",
-          "probA": 0.4412634382201818,
+          "probA": 0.44103061006703786,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Axel Sola",
           "b": "Fares Ziam",
-          "probA": 0.36968187163061217,
+          "probA": 0.369647599074228,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Dan Hooker",
           "b": "Salahdine Parnasse",
-          "probA": 0.6046985492936995,
+          "probA": 0.6064112546767686,
           "winner": "b",
           "correct": false
         }
       ],
       "accuracy": 0.42857142857142855,
-      "logLoss": 0.7420541147234431
+      "logLoss": 0.7428324316315736
     },
     {
       "event": "UFC Fight Night: Nurmagomedov vs. Song",
@@ -4287,97 +4393,97 @@
         {
           "a": "Ding Meng",
           "b": "Cam Nelson",
-          "probA": 0.5403313066462306,
+          "probA": 0.5418433087194164,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Xiong Jingnan",
           "b": "Julia Polastri",
-          "probA": 0.1703765685104326,
+          "probA": 0.17100484324826173,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Hector Santiago",
           "b": "Lawrence Lui",
-          "probA": 0.3370543947303932,
+          "probA": 0.33565637550723265,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Xiao Long",
           "b": "Francesco Nuzzi",
-          "probA": 0.7386685328958331,
+          "probA": 0.7394873805629592,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Jack Jenkins",
           "b": "Sean Woodson",
-          "probA": 0.49482191124868613,
+          "probA": 0.49491431214055664,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Kevin Borjas",
           "b": "Rei Tsuruya",
-          "probA": 0.243545503613695,
+          "probA": 0.24291662141389458,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Namsrai Batbayar",
           "b": "Andre Lima",
-          "probA": 0.3429741321839065,
+          "probA": 0.3417384905084356,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Nilson Rojas",
           "b": "Bilal Hasan",
-          "probA": 0.4662340583844879,
+          "probA": 0.46632425874812056,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Levi Rodrigues Jr.",
           "b": "Liu Ce",
-          "probA": 0.4318329487536625,
+          "probA": 0.4335954253982666,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Sumudaerji",
           "b": "Alex Perez",
-          "probA": 0.449947243675778,
+          "probA": 0.4499481917861493,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Kai Asakura",
           "b": "Aoriqileng",
-          "probA": 0.6836837726792869,
+          "probA": 0.6862868864699628,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Denise Gomes",
           "b": "Yan Xiaonan",
-          "probA": 0.7143721301386797,
+          "probA": 0.7144260751839094,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Song Yadong",
           "b": "Umar Nurmagomedov",
-          "probA": 0.328200727881701,
+          "probA": 0.3285535907603253,
           "winner": "a",
           "correct": false
         }
       ],
       "accuracy": 0.6153846153846154,
-      "logLoss": 0.6613847590112146
+      "logLoss": 0.6619342557615803
     },
     {
       "event": "UFC Fight Night: Hernandez vs. Rodrigues",
@@ -4386,97 +4492,97 @@
         {
           "a": "Shanelle Dyer",
           "b": "Elise Reed",
-          "probA": 0.7998678198619873,
+          "probA": 0.8006485580952435,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Wes Schultz",
           "b": "Jackson McVey",
-          "probA": 0.3518792691971348,
+          "probA": 0.35022968666620796,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Gauge Young",
           "b": "Stan Dorsainvil",
-          "probA": 0.7159779880776499,
+          "probA": 0.7170696587993498,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Ryan Kuse",
           "b": "Marcio Barbosa",
-          "probA": 0.3674939765306443,
+          "probA": 0.36650262978271075,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Nasrat Haqparast",
           "b": "Chris Padilla",
-          "probA": 0.30848272025779,
+          "probA": 0.3077778329320379,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Kennedy Nzechukwu",
           "b": "Shamil Gaziev",
-          "probA": 0.575382645837241,
+          "probA": 0.576397821456439,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Lerryan Douglas",
           "b": "Jamall Emmers",
-          "probA": 0.5554814227743381,
+          "probA": 0.5556078437874031,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Terrance Chatman",
           "b": "Anthony Wint",
-          "probA": 0.5141730246361494,
+          "probA": 0.5141350688063427,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Carli Judice",
           "b": "Jeisla Chaves",
-          "probA": 0.7057605991321152,
+          "probA": 0.7053397904524682,
           "winner": "a",
           "correct": true
         },
         {
           "a": "MarQuel Mederos",
           "b": "Mason Jones",
-          "probA": 0.42467485549265,
+          "probA": 0.4246939229231073,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Reinier de Ridder",
           "b": "Roman Dolidze",
-          "probA": 0.724784089784625,
+          "probA": 0.7247372266322941,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Vitor Petrino",
           "b": "Serghei Spivac",
-          "probA": 0.5723276390827122,
+          "probA": 0.57225511178002,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Anthony Hernandez",
           "b": "Gregory Rodrigues",
-          "probA": 0.6914340761313883,
+          "probA": 0.6930494802367236,
           "winner": "b",
           "correct": false
         }
       ],
       "accuracy": 0.5384615384615384,
-      "logLoss": 0.6455778350842963
+      "logLoss": 0.6460655580171226
     },
     {
       "event": "UFC 330: Makhachev vs. Machado Garry",
@@ -4485,90 +4591,90 @@
         {
           "a": "Myktybek Orolbai",
           "b": "Jeremiah Wells",
-          "probA": 0.811979921844014,
+          "probA": 0.8121828816605788,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Ramiz Brahimaj",
           "b": "Neil Magny",
-          "probA": 0.47139035542601615,
+          "probA": 0.47139233722885426,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Lucas Fernando",
           "b": "Rafael Tobias",
-          "probA": 0.4331026329720006,
+          "probA": 0.4317411762750144,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Vicente Luque",
           "b": "Tresean Gore",
-          "probA": 0.7285370828075194,
+          "probA": 0.7292511019228353,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Donte Johnson",
           "b": "Eric McConico",
-          "probA": 0.7310385019465772,
+          "probA": 0.7321922893115176,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Charles Johnson",
           "b": "Eduardo Chapolin",
-          "probA": 0.5889990525253079,
+          "probA": 0.5903395872652587,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Joel Alvarez",
           "b": "Chidi Njokuani",
-          "probA": 0.6981777097932035,
+          "probA": 0.6987099072817713,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Esteban Ribovics",
           "b": "Edson Barboza",
-          "probA": 0.7797264510351466,
+          "probA": 0.7809532358564885,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Dustin Stoltzfus",
           "b": "Mansur Abdul-Malik",
-          "probA": 0.3881373113248673,
+          "probA": 0.38860038038844785,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Jalin Turner",
           "b": "Kaue Fernandes",
-          "probA": 0.4694209168227888,
+          "probA": 0.4702006348231125,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Mackenzie Dern",
           "b": "Gillian Robertson",
-          "probA": 0.38272217379271134,
+          "probA": 0.3818045106088735,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Ian Machado Garry",
           "b": "Islam Makhachev",
-          "probA": 0.352093732080653,
+          "probA": 0.351647650428345,
           "winner": "b",
           "correct": true
         }
       ],
       "accuracy": 0.4166666666666667,
-      "logLoss": 0.8196564523712775
+      "logLoss": 0.8198288388783112
     },
     {
       "event": "UFC Fight Night: Gamrot vs. Salkilld",
@@ -4577,90 +4683,90 @@
         {
           "a": "Gigi Canuto",
           "b": "Carol Foro",
-          "probA": 0.5846920476060645,
+          "probA": 0.5844694669075106,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Ravena Oliveira",
           "b": "Juliana Miller",
-          "probA": 0.46519096164830526,
+          "probA": 0.46594180095531984,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Miles Johns",
           "b": "Gianni Vazquez",
-          "probA": 0.5952282853474207,
+          "probA": 0.5950076739383158,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Richie Miranda",
           "b": "Manoel Sousa",
-          "probA": 0.38993895804866496,
+          "probA": 0.38875882436528436,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Jose Montanha",
           "b": "Louie Sutherland",
-          "probA": 0.3561780404021825,
+          "probA": 0.3545761611848038,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Bruno Lopes",
           "b": "Diyar Nurgozhay",
-          "probA": 0.4168053964724986,
+          "probA": 0.4151692460205428,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Guilherme Pat",
           "b": "Steven Asplund",
-          "probA": 0.3660438949801225,
+          "probA": 0.36507872032987737,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Billy Ray Goff",
           "b": "Ty Miller",
-          "probA": 0.4131966719012275,
+          "probA": 0.41318901340853614,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Alexia Thainara",
           "b": "Amanda Lemos",
-          "probA": 0.710878914899265,
+          "probA": 0.7109623968408445,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Darren Elkins",
           "b": "Yadier del Valle",
-          "probA": 0.21498221958027522,
+          "probA": 0.21420489806484183,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Billy Quarantillo",
           "b": "Diego Ferreira",
-          "probA": 0.4194729441765176,
+          "probA": 0.4198431958455218,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Mateusz Gamrot",
           "b": "Quillan Salkilld",
-          "probA": 0.42462243048710685,
+          "probA": 0.4247205323292588,
           "winner": "b",
           "correct": true
         }
       ],
       "accuracy": 0.8333333333333334,
-      "logLoss": 0.5631530699619804
+      "logLoss": 0.5630847571589125
     },
     {
       "event": "UFC Fight Night: Medic vs. Rodriguez",
@@ -4669,104 +4775,104 @@
         {
           "a": "Stephanie Luciano",
           "b": "Marina Spasic",
-          "probA": 0.7812181010635459,
+          "probA": 0.7817417448780135,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Jovan Leka",
           "b": "Alexander Poppeck",
-          "probA": 0.6458883708509131,
+          "probA": 0.645519960098574,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Hailey Cowan",
           "b": "Nina Milosevic",
-          "probA": 0.4710380893308114,
+          "probA": 0.47252599106746634,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Kyle Prepolec",
           "b": "Mateusz Rebecki",
-          "probA": 0.1545566115506624,
+          "probA": 0.15419112850912137,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Dennis Buzukja",
           "b": "Bogdan Grad",
-          "probA": 0.2731502281195121,
+          "probA": 0.27247444430103973,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Mark Vologdin",
           "b": "Borislav Nikolic",
-          "probA": 0.6184631270088308,
+          "probA": 0.6198664807878307,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Michael Oliveira",
           "b": "Oban Elliott",
-          "probA": 0.34201618003044526,
+          "probA": 0.3413377230594631,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Tofiq Musayev",
           "b": "Ludovit Klein",
-          "probA": 0.3239668081163267,
+          "probA": 0.32479485883018777,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Noah Gugnon",
           "b": "Milos Janicic",
-          "probA": 0.5521295944820463,
+          "probA": 0.5519909255352303,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Gilbert Urbina",
           "b": "Vlasto Cepo",
-          "probA": 0.4819003966780322,
+          "probA": 0.48094071072406713,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Robert Valentin",
           "b": "Dusko Todorovic",
-          "probA": 0.5227133066330975,
+          "probA": 0.5244431353025993,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Aleksandar Rakic",
           "b": "Marcin Tybura",
-          "probA": 0.6564499489424566,
+          "probA": 0.655996760521539,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Jan Blachowicz",
           "b": "Navajo Stirling",
-          "probA": 0.2781523208110179,
+          "probA": 0.2783780511081805,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Daniel Rodriguez",
           "b": "Uros Medic",
-          "probA": 0.4860978253549599,
+          "probA": 0.4866880495310892,
           "winner": "b",
           "correct": true
         }
       ],
       "accuracy": 0.7142857142857143,
-      "logLoss": 0.5969029914918866
+      "logLoss": 0.5973006351591482
     },
     {
       "event": "UFC Fight Night: Ankalaev vs. Guskov",
@@ -4775,90 +4881,90 @@
         {
           "a": "Abdul Hussein",
           "b": "Cody Gibson",
-          "probA": 0.5708911727953627,
+          "probA": 0.5696405865587333,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Nurullo Aliev",
           "b": "Mike Davis",
-          "probA": 0.6224634552996269,
+          "probA": 0.6214456743968434,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Brendson Ribeiro",
           "b": "Magomed Tuchalov",
-          "probA": 0.410736680284396,
+          "probA": 0.4113743388407529,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Ismael Bonfim",
           "b": "Axel Sola",
-          "probA": 0.5394676841006963,
+          "probA": 0.5398392858837093,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Santiago Ponzinibbio",
           "b": "Sam Patterson",
-          "probA": 0.32219267409922964,
+          "probA": 0.3211673056826422,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Dustin Jacoby",
           "b": "Muhammad Saidov",
-          "probA": 0.617414905633117,
+          "probA": 0.617504908395587,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Thomas Petersen",
           "b": "Valter Walker",
-          "probA": 0.3858591879352016,
+          "probA": 0.3840460308192063,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Saygid Izagakhmaev",
           "b": "Abubakar Vagaev",
-          "probA": 0.7208881732320037,
+          "probA": 0.7218997639135935,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Tyrell Fortune",
           "b": "Rizvan Kuniev",
-          "probA": 0.4312365004249026,
+          "probA": 0.43112889453241104,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Magomed Zaynukov",
           "b": "Damian Rzepecki",
-          "probA": 0.39729794199294766,
+          "probA": 0.39756535223369605,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Ramazan Temirov",
           "b": "Steve Erceg",
-          "probA": 0.4238902238394169,
+          "probA": 0.4232495613468068,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Bogdan Guskov",
           "b": "Magomed Ankalaev",
-          "probA": 0.32785169065296166,
+          "probA": 0.3276702787579963,
           "winner": "b",
           "correct": true
         }
       ],
       "accuracy": 0.5833333333333334,
-      "logLoss": 0.6829306680238391
+      "logLoss": 0.6833895472058334
     },
     {
       "event": "UFC Fight Night: Du Plessis vs. Usman",
@@ -4867,90 +4973,90 @@
         {
           "a": "Anna Melisano",
           "b": "Dione Barbosa",
-          "probA": 0.35374188964581604,
+          "probA": 0.3521671316916231,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Alvin Hines",
           "b": "RJ Harris",
-          "probA": 0.4247126923849028,
+          "probA": 0.4260747492103242,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Stewart Nicoll",
           "b": "Alden Coria",
-          "probA": 0.18984439765310643,
+          "probA": 0.19002460002069363,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Ezra Elliott",
           "b": "Damien Anderson",
-          "probA": 0.5507371530314364,
+          "probA": 0.5506021361503027,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Felipe Franco",
           "b": "Levi Rodrigues Jr.",
-          "probA": 0.6910702368166127,
+          "probA": 0.6923292072196364,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Seokhyeon Ko",
           "b": "Jean-Paul Lebosnoyani",
-          "probA": 0.6471034454183278,
+          "probA": 0.6463330936755229,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Jose Delgado",
           "b": "Austin Bashi",
-          "probA": 0.54274199492037,
+          "probA": 0.5425150522093382,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Alberto Montes",
           "b": "Tommy McMillen",
-          "probA": 0.35571838733543343,
+          "probA": 0.35611505335877136,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Fatima Kline",
           "b": "Tabatha Ricci",
-          "probA": 0.6969017587126097,
+          "probA": 0.6963083175403736,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Chase Hooper",
           "b": "Mitch Ramirez",
-          "probA": 0.8014356578255308,
+          "probA": 0.8021745075054768,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Jared Cannonier",
           "b": "Christian Leroy Duncan",
-          "probA": 0.27015640112247924,
+          "probA": 0.2699162861271066,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Kamaru Usman",
           "b": "Dricus Du Plessis",
-          "probA": 0.42077260178541576,
+          "probA": 0.4203944650508148,
           "winner": "b",
           "correct": true
         }
       ],
       "accuracy": 0.9166666666666666,
-      "logLoss": 0.4751458202035535
+      "logLoss": 0.47484470134806217
     },
     {
       "event": "UFC 329: McGregor vs. Holloway 2",
@@ -4959,104 +5065,104 @@
         {
           "a": "Cody Durden",
           "b": "Alessandro Costa",
-          "probA": 0.32287852380064774,
+          "probA": 0.3236817520868311,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Zach Reese",
           "b": "Ryan Gandra",
-          "probA": 0.5680292157740482,
+          "probA": 0.567867347560404,
           "winner": "b",
           "correct": false
         },
         {
           "a": "John Garza",
           "b": "Farid Basharat",
-          "probA": 0.27412891346957835,
+          "probA": 0.2732637704634259,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Damian Pinas",
           "b": "Cesar Almeida",
-          "probA": 0.7353655303632871,
+          "probA": 0.7361415135708808,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Tracy Cortez",
           "b": "Wang Cong",
-          "probA": 0.4388073589309008,
+          "probA": 0.43818464097457027,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Kai Kamaka III",
           "b": "Luke Riley",
-          "probA": 0.3114703606995715,
+          "probA": 0.3112691114856317,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Cody Garbrandt",
           "b": "Adrian Yanez",
-          "probA": 0.46076143490293575,
+          "probA": 0.46071696319888994,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Elisha Ellison",
           "b": "Gable Steveson",
-          "probA": 0.3839022913132427,
+          "probA": 0.38500008931780283,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Nikita Krylov",
           "b": "Robert Whittaker",
-          "probA": 0.4385839073421738,
+          "probA": 0.43949097103858403,
           "winner": "b",
           "correct": true
         },
         {
           "a": "King Green",
           "b": "Terrance McKinney",
-          "probA": 0.6196564000556716,
+          "probA": 0.6200026898429986,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Lone'er Kavanagh",
           "b": "Brandon Royval",
-          "probA": 0.5555360340890607,
+          "probA": 0.5549406811815175,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Cory Sandhagen",
           "b": "Mario Bautista",
-          "probA": 0.670214892642269,
+          "probA": 0.6699961290474027,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Benoit Saint Denis",
           "b": "Paddy Pimblett",
-          "probA": 0.7767423573733493,
+          "probA": 0.7776274136809367,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Max Holloway",
           "b": "Conor McGregor",
-          "probA": 0.7847325041692929,
+          "probA": 0.7854704396790091,
           "winner": "a",
           "correct": true
         }
       ],
       "accuracy": 0.7142857142857143,
-      "logLoss": 0.6162737021277452
+      "logLoss": 0.6163419149397357
     },
     {
       "event": "UFC Fight Night: Fiziev vs. Torres",
@@ -5065,97 +5171,97 @@
         {
           "a": "Tahir Abdullayev",
           "b": "Jefferson Nascimento",
-          "probA": 0.4729146609153102,
+          "probA": 0.47298709358562774,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Jean Matsumoto",
           "b": "Bekzat Almakhan",
-          "probA": 0.7047828472204238,
+          "probA": 0.7059244116948239,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Theodor Berggren",
           "b": "Daniil Donchenko",
-          "probA": 0.215882432436096,
+          "probA": 0.21536018908125812,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Kaan Ofli",
           "b": "Javier Reyes",
-          "probA": 0.3164628847923357,
+          "probA": 0.3145709961352388,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Nursulton Ruziboev",
           "b": "Andrey Pulyaev",
-          "probA": 0.5277147727590871,
+          "probA": 0.5275322901868792,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Abdul Rakhman Yakhyaev",
           "b": "Julius Walker",
-          "probA": 0.549302274519475,
+          "probA": 0.5514318642819299,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Eric Nolan",
           "b": "Farman Hasanov",
-          "probA": 0.5162070599362761,
+          "probA": 0.5185176859540046,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Abus Magomedov",
           "b": "Michal Oleksiejczuk",
-          "probA": 0.4748103602306373,
+          "probA": 0.47369647049403396,
           "winner": "a",
           "correct": false
         },
         {
           "a": "Ikram Aliskerov",
           "b": "Brunno Ferreira",
-          "probA": 0.6889690074864059,
+          "probA": 0.6882909932984846,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Charles Johnson",
           "b": "Asu Almabayev",
-          "probA": 0.3103720689849649,
+          "probA": 0.31000468360184447,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Nazim Sadykhov",
           "b": "Matheus Camilo",
-          "probA": 0.47386420649405253,
+          "probA": 0.47195583178354583,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Michel Pereira",
           "b": "Shara Magomedov",
-          "probA": 0.41254908919848005,
+          "probA": 0.41331508204688594,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Rafael Fiziev",
           "b": "Manuel Torres",
-          "probA": 0.43209916946833044,
+          "probA": 0.43312009502020626,
           "winner": "a",
           "correct": false
         }
       ],
       "accuracy": 0.6153846153846154,
-      "logLoss": 0.6122396954184103
+      "logLoss": 0.6124664439790262
     },
     {
       "event": "UFC Fight Night: Kape vs. Horiguchi",
@@ -5164,90 +5270,90 @@
         {
           "a": "Otari Tanzilovi",
           "b": "Shane Collins",
-          "probA": 0.4710991155654943,
+          "probA": 0.47117638250555444,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Karol Rosa",
           "b": "Luana Santos",
-          "probA": 0.30898272684877814,
+          "probA": 0.30835209938600855,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Levan Chokheli",
           "b": "Leon Shahbazyan",
-          "probA": 0.5132010375517487,
+          "probA": 0.5131656822351802,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Michael Aswell Jr.",
           "b": "Gaston Bolanos",
-          "probA": 0.6209146779430035,
+          "probA": 0.6218864206815297,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Mitch Raposo",
           "b": "Allan Nascimento",
-          "probA": 0.530690348731153,
+          "probA": 0.5303284006423745,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Bia Mesquita",
           "b": "Melissa Mullins",
-          "probA": 0.7044381042702917,
+          "probA": 0.7064960315192139,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Andre Lima",
           "b": "Kevin Borjas",
-          "probA": 0.8032831045334672,
+          "probA": 0.8035688611572646,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Vinicius Oliveira",
           "b": "Andre Fili",
-          "probA": 0.8327776719069885,
+          "probA": 0.8330824808965653,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Melsik Baghdasaryan",
           "b": "Murtazali Magomedov",
-          "probA": 0.4707043964605909,
+          "probA": 0.4710907756142739,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Hyder Amil",
           "b": "Christian Rodriguez",
-          "probA": 0.3357133140766165,
+          "probA": 0.3350969794679117,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Ion Cutelaba",
           "b": "Navajo Stirling",
-          "probA": 0.35444668060725987,
+          "probA": 0.3553166600773501,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Kyoji Horiguchi",
           "b": "Manel Kape",
-          "probA": 0.35435310641462114,
+          "probA": 0.35475220561692256,
           "winner": "b",
           "correct": true
         }
       ],
       "accuracy": 0.8333333333333334,
-      "logLoss": 0.6130779649177672
+      "logLoss": 0.6132856421756159
     },
     {
       "event": "UFC Freedom 250",
@@ -5256,154 +5362,62 @@
         {
           "a": "Steve Garcia",
           "b": "Diego Lopes",
-          "probA": 0.36157630809505503,
+          "probA": 0.3596550586164342,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Bo Nickal",
           "b": "Kyle Daukaus",
-          "probA": 0.7351389789268328,
+          "probA": 0.7358934236475939,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Mauricio Ruffy",
           "b": "Michael Chandler",
-          "probA": 0.5664389472612825,
+          "probA": 0.5666568549878417,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Josh Hokit",
           "b": "Derrick Lewis",
-          "probA": 0.7743218664968005,
+          "probA": 0.7752976032244221,
           "winner": "a",
           "correct": true
         },
         {
           "a": "Aiemann Zahabi",
           "b": "Sean O'Malley",
-          "probA": 0.21735686767511211,
+          "probA": 0.21648221201319895,
           "winner": "b",
           "correct": true
         },
         {
           "a": "Alex Pereira",
           "b": "Ciryl Gane",
-          "probA": 0.5635958735516486,
+          "probA": 0.564239536258353,
           "winner": "b",
           "correct": false
         },
         {
           "a": "Justin Gaethje",
           "b": "Ilia Topuria",
-          "probA": 0.23823251497143544,
+          "probA": 0.23869311535941312,
           "winner": "a",
           "correct": false
         }
       ],
       "accuracy": 0.7142857142857143,
-      "logLoss": 0.5841965153103243
-    },
-    {
-      "event": "UFC Fight Night: Muhammad vs. Bonfim",
-      "date": "2026-06-06",
-      "bouts": [
-        {
-          "a": "Ariane Carnelossi",
-          "b": "Ketlen Souza",
-          "probA": 0.26170139933968917,
-          "winner": "b",
-          "correct": true
-        },
-        {
-          "a": "Jeisla Chaves",
-          "b": "Yuneisy Duben",
-          "probA": 0.5818324170450458,
-          "winner": "a",
-          "correct": true
-        },
-        {
-          "a": "Jordan Leavitt",
-          "b": "Joanderson Brito",
-          "probA": 0.3882508759599889,
-          "winner": "b",
-          "correct": true
-        },
-        {
-          "a": "Priscila Cachoeira",
-          "b": "Chelsea Chandler",
-          "probA": 0.2545646205376163,
-          "winner": "b",
-          "correct": true
-        },
-        {
-          "a": "Bruno Silva",
-          "b": "Edgar Chairez",
-          "probA": 0.5381684607553716,
-          "winner": "b",
-          "correct": false
-        },
-        {
-          "a": "John Yannis",
-          "b": "Marcus McGhee",
-          "probA": 0.3595801397272321,
-          "winner": "b",
-          "correct": true
-        },
-        {
-          "a": "Alessandro Costa",
-          "b": "Matt Schnell",
-          "probA": 0.7503825207992303,
-          "winner": "a",
-          "correct": true
-        },
-        {
-          "a": "Junior Tafa",
-          "b": "Iwo Baraniewski",
-          "probA": 0.5251642482259133,
-          "winner": "b",
-          "correct": false
-        },
-        {
-          "a": "Santiago Luna",
-          "b": "Bryce Mitchell",
-          "probA": 0.6276252823414058,
-          "winner": "b",
-          "correct": false
-        },
-        {
-          "a": "Fares Ziam",
-          "b": "Tom Nolan",
-          "probA": 0.6793554881192959,
-          "winner": "b",
-          "correct": false
-        },
-        {
-          "a": "Brendan Allen",
-          "b": "Edmen Shahbazyan",
-          "probA": 0.6258025675625866,
-          "winner": "a",
-          "correct": true
-        },
-        {
-          "a": "Belal Muhammad",
-          "b": "Gabriel Bonfim",
-          "probA": 0.3411914119782197,
-          "winner": "b",
-          "correct": true
-        }
-      ],
-      "accuracy": 0.6666666666666666,
-      "logLoss": 0.5743053230462295
+      "logLoss": 0.583161229760125
     }
   ],
   "reproducibility": {
-    "dataVersion": "fe6210b7a33e",
+    "dataVersion": "06ac0c45f4e9",
     "oddsDataVersion": "d03e93106059",
     "featurePipeline": "features-3",
-    "codeCommit": "94fb984b016509378d6a4d3c230a936c01da6c6d",
+    "codeCommit": "9693ac5d86309ac687181cc876b7db2260161963",
     "codeDirty": false,
     "node": "v22.23.5",
     "seed": 20261025,
