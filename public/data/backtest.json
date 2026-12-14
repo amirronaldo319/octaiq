@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-13T12:51:24.482Z",
+  "generatedAt": "2026-12-14T07:38:33.941Z",
   "dataset": {
     "source": "https://github.com/Greco1899/scrape_ufc_stats",
     "license": "GPL-3.0 (repository LICENSE file)",
     "upstream": "ufcstats.com (scraped by the repository author)",
-    "retrievedAt": "2026-12-13T12:47:05.474Z",
+    "retrievedAt": "2026-12-14T07:33:26.962Z",
     "files": [
       {
         "name": "ufc_event_details.csv",
         "url": "https://raw.githubusercontent.com/Greco1899/scrape_ufc_stats/main/ufc_event_details.csv",
-        "bytes": 103687,
-        "sha256": "e96606ac5e7c5ee6834b86d7c41c273a04948da5d815b52fe8f30d02fcd361d5"
+        "bytes": 103811,
+        "sha256": "26f83e0199b52aaa3c3b2ee2fc48b001c03518d5bbed4cb8b8bb3f59755f5b5e"
       },
       {
         "name": "ufc_fight_results.csv",
         "url": "https://raw.githubusercontent.com/Greco1899/scrape_ufc_stats/main/ufc_fight_results.csv",
-        "bytes": 2128191,
-        "sha256": "a4cbb9ef60f3d8e6b3595ad945ebd0e8168b0c3cfcd49cd6047f599d5ad1670d"
+        "bytes": 2131133,
+        "sha256": "c6c09dc847d34088dfad8d764be534463b1cd25bfacdf1a7841b40a7613befba"
       },
       {
         "name": "ufc_fighter_tott.csv",
@@ -27,8 +27,8 @@
       {
         "name": "ufc_fight_stats.csv",
         "url": "https://raw.githubusercontent.com/Greco1899/scrape_ufc_stats/main/ufc_fight_stats.csv",
-        "bytes": 7750324,
-        "sha256": "a231003b3fc6be2c8bea8dd0b7db621c2e96ab37fefa8fadf44d52f12f474aee"
+        "bytes": 7760900,
+        "sha256": "78f88dd2fb475884c442d0135ad3d05e4d570caa47c3c2b3ba0205e00c9c7073"
       },
       {
         "name": "LICENSE",
@@ -39,23 +39,23 @@
     ]
   },
   "ingest": {
-    "rowsRead": 9062,
-    "bouts": 9035,
+    "rowsRead": 9075,
+    "bouts": 9048,
     "droppedNoEvent": 27,
     "droppedBadBout": 0,
     "droppedBadOutcome": 0,
     "results": {
-      "a": 4403,
-      "b": 4475,
+      "a": 4408,
+      "b": 4482,
       "draw": 67,
-      "nc": 90
+      "nc": 91
     },
     "fighterProfiles": 4621,
     "ambiguousNames": 18,
     "firstDate": "1993-11-12",
-    "lastDate": "2026-12-05",
+    "lastDate": "2026-12-12",
     "statsCoverage": {
-      "boutsWithStats": 9014,
+      "boutsWithStats": 9027,
       "statsRowsSkipped": 42,
       "statsBoutsUnmatched": 27
     }
@@ -151,10 +151,10 @@
       }
     ],
     "rows": {
-      "total": 9035,
-      "scoredDecisive": 8878,
-      "excludedDrawOrNoContest": 157,
-      "testScored": 6366,
+      "total": 9048,
+      "scoredDecisive": 8890,
+      "excludedDrawOrNoContest": 158,
+      "testScored": 6378,
       "testPeriod": "2014-2026"
     },
     "models": [
@@ -162,18 +162,18 @@
         "id": "coin",
         "label": "Coin flip (0.5)",
         "metrics": {
-          "n": 6366,
-          "logLoss": 0.6931471805600187,
+          "n": 6378,
+          "logLoss": 0.6931471805600189,
           "brier": 0.25,
           "accuracy": 0.5,
-          "ece": 0.004869619855482232,
+          "ece": 0.005017246785826268,
           "reliability": [
             {
               "lo": 0.5,
               "hi": 0.55,
-              "n": 6366,
+              "n": 6378,
               "meanPredicted": 0.5,
-              "observed": 0.49513038014451777
+              "observed": 0.49498275321417373
             },
             {
               "lo": 0.55,
@@ -244,44 +244,44 @@
         "logLoss": {
           "estimate": 0.6931471805599452,
           "lo": 0.6931471805599435,
-          "hi": 0.6931471805599451
+          "hi": 0.6931471805599452
         },
         "logLossVsElo": {
-          "estimate": 0.011488308262148915,
-          "lo": 0.007728017333914263,
-          "hi": 0.015298517475326356
+          "estimate": 0.011350136541488733,
+          "lo": 0.00753043330734954,
+          "hi": 0.014974202111446792
         }
       },
       {
         "id": "elo",
         "label": "Elo only",
         "metrics": {
-          "n": 6366,
-          "logLoss": 0.6816588722977963,
-          "brier": 0.2443415187099327,
-          "accuracy": 0.5577285579641847,
-          "ece": 0.01011720575932716,
+          "n": 6378,
+          "logLoss": 0.6817970440184565,
+          "brier": 0.2444071424512801,
+          "accuracy": 0.5576199435559737,
+          "ece": 0.010260269016686896,
           "reliability": [
             {
               "lo": 0.5,
               "hi": 0.55,
-              "n": 3126,
-              "meanPredicted": 0.5235593618691753,
-              "observed": 0.5182341650671785
+              "n": 3130,
+              "meanPredicted": 0.5235780479126639,
+              "observed": 0.5185303514376997
             },
             {
               "lo": 0.55,
               "hi": 0.6,
-              "n": 1848,
-              "meanPredicted": 0.5734353280884913,
-              "observed": 0.5643939393939394
+              "n": 1851,
+              "meanPredicted": 0.573423604985918,
+              "observed": 0.5640194489465153
             },
             {
               "lo": 0.6,
               "hi": 0.65,
-              "n": 867,
-              "meanPredicted": 0.6227260277636933,
-              "observed": 0.6055363321799307
+              "n": 871,
+              "meanPredicted": 0.6227144355146801,
+              "observed": 0.6050516647531573
             },
             {
               "lo": 0.65,
@@ -293,9 +293,9 @@
             {
               "lo": 0.7,
               "hi": 0.75,
-              "n": 104,
-              "meanPredicted": 0.7215012873458208,
-              "observed": 0.6923076923076923
+              "n": 105,
+              "meanPredicted": 0.7213129453462366,
+              "observed": 0.6857142857142857
             },
             {
               "lo": 0.75,
@@ -334,14 +334,14 @@
             }
           ],
           "calibration": {
-            "slope": 0.8826601063422426,
-            "intercept": -0.0278923658334093
+            "slope": 0.8775419799213062,
+            "intercept": -0.02814433837127834
           }
         },
         "logLoss": {
-          "estimate": 0.6816588722977962,
-          "lo": 0.6778947680835857,
-          "hi": 0.6854286707700036
+          "estimate": 0.6817970440184564,
+          "lo": 0.6781860152230512,
+          "hi": 0.6856596132331985
         },
         "logLossVsElo": {
           "estimate": 0,
@@ -353,39 +353,39 @@
         "id": "lr",
         "label": "Logistic regression (results features)",
         "metrics": {
-          "n": 6366,
-          "logLoss": 0.6575252117585735,
-          "brier": 0.2327062259392508,
-          "accuracy": 0.6092522777254162,
-          "ece": 0.011253186460008458,
+          "n": 6378,
+          "logLoss": 0.6575200802562348,
+          "brier": 0.2327008722417406,
+          "accuracy": 0.6095170899968643,
+          "ece": 0.011653237600821426,
           "reliability": [
             {
               "lo": 0.5,
               "hi": 0.55,
-              "n": 1916,
-              "meanPredicted": 0.5244724579907355,
-              "observed": 0.5328810020876826
+              "n": 1918,
+              "meanPredicted": 0.5244693671995438,
+              "observed": 0.5333680917622523
             },
             {
               "lo": 0.55,
               "hi": 0.6,
-              "n": 1764,
-              "meanPredicted": 0.5738628712326809,
-              "observed": 0.5833333333333334
+              "n": 1768,
+              "meanPredicted": 0.5738569523797877,
+              "observed": 0.583710407239819
             },
             {
               "lo": 0.6,
               "hi": 0.65,
-              "n": 1253,
-              "meanPredicted": 0.6235870353506097,
-              "observed": 0.6296887470071828
+              "n": 1255,
+              "meanPredicted": 0.6235963010242196,
+              "observed": 0.6294820717131474
             },
             {
               "lo": 0.65,
               "hi": 0.7,
-              "n": 740,
-              "meanPredicted": 0.6730988529038889,
-              "observed": 0.6959459459459459
+              "n": 742,
+              "meanPredicted": 0.6730813092293431,
+              "observed": 0.6967654986522911
             },
             {
               "lo": 0.7,
@@ -397,16 +397,16 @@
             {
               "lo": 0.75,
               "hi": 0.8,
-              "n": 182,
-              "meanPredicted": 0.7701996968522478,
-              "observed": 0.7637362637362637
+              "n": 183,
+              "meanPredicted": 0.770256211350239,
+              "observed": 0.7595628415300546
             },
             {
               "lo": 0.8,
               "hi": 0.85,
-              "n": 66,
-              "meanPredicted": 0.8161015174915764,
-              "observed": 0.803030303030303
+              "n": 67,
+              "meanPredicted": 0.816249391641084,
+              "observed": 0.8059701492537313
             },
             {
               "lo": 0.85,
@@ -431,30 +431,30 @@
             }
           ],
           "calibration": {
-            "slope": 1.0855234370736209,
-            "intercept": -0.02392848183468595
+            "slope": 1.0847919877178376,
+            "intercept": -0.02438053426872948
           }
         },
         "logLoss": {
-          "estimate": 0.6575252117585719,
-          "lo": 0.6512409664356347,
-          "hi": 0.6639003590824525
+          "estimate": 0.6575200802562331,
+          "lo": 0.6517725961170919,
+          "hi": 0.6640540777187326
         },
         "logLossVsElo": {
-          "estimate": -0.024133660539224305,
-          "lo": -0.028881534949141297,
-          "hi": -0.0191041087691684
+          "estimate": -0.024276963762223366,
+          "lo": -0.029311006070164347,
+          "hi": -0.01914636309739432
         }
       },
       {
         "id": "lrStats",
         "label": "Logistic regression (results + rolling fight stats)",
         "metrics": {
-          "n": 6366,
-          "logLoss": 0.6507687760836622,
-          "brier": 0.2295250493268494,
-          "accuracy": 0.6171065032987747,
-          "ece": 0.01465328234202691,
+          "n": 6378,
+          "logLoss": 0.6508010361537444,
+          "brier": 0.22951985618433574,
+          "accuracy": 0.6173565380997178,
+          "ece": 0.014754734500873832,
           "reliability": [
             {
               "lo": 0.5,
@@ -466,37 +466,37 @@
             {
               "lo": 0.55,
               "hi": 0.6,
-              "n": 1509,
-              "meanPredicted": 0.5743538374102858,
-              "observed": 0.5911199469847581
+              "n": 1512,
+              "meanPredicted": 0.5743513378560317,
+              "observed": 0.5912698412698413
             },
             {
               "lo": 0.6,
               "hi": 0.65,
-              "n": 1150,
-              "meanPredicted": 0.6239269506580675,
-              "observed": 0.6304347826086957
+              "n": 1154,
+              "meanPredicted": 0.6238993189723309,
+              "observed": 0.6317157712305026
             },
             {
               "lo": 0.65,
               "hi": 0.7,
-              "n": 903,
-              "meanPredicted": 0.6728405666833475,
-              "observed": 0.6578073089700996
+              "n": 905,
+              "meanPredicted": 0.6728764420502228,
+              "observed": 0.6574585635359116
             },
             {
               "lo": 0.7,
               "hi": 0.75,
-              "n": 646,
-              "meanPredicted": 0.7228475615710825,
-              "observed": 0.7043343653250774
+              "n": 647,
+              "meanPredicted": 0.7228324467376807,
+              "observed": 0.7047913446676971
             },
             {
               "lo": 0.75,
               "hi": 0.8,
-              "n": 381,
-              "meanPredicted": 0.7731598064285014,
-              "observed": 0.7559055118110236
+              "n": 382,
+              "meanPredicted": 0.7731865345492701,
+              "observed": 0.756544502617801
             },
             {
               "lo": 0.8,
@@ -508,9 +508,9 @@
             {
               "lo": 0.85,
               "hi": 0.9,
-              "n": 53,
-              "meanPredicted": 0.8692937447130092,
-              "observed": 0.8867924528301887
+              "n": 54,
+              "meanPredicted": 0.8692805693033281,
+              "observed": 0.8703703703703703
             },
             {
               "lo": 0.9,
@@ -528,65 +528,65 @@
             }
           ],
           "calibration": {
-            "slope": 0.9534666201337473,
-            "intercept": -0.027358311091465193
+            "slope": 0.9525201525142121,
+            "intercept": -0.027600926200154124
           }
         },
         "logLoss": {
-          "estimate": 0.6507687760836603,
-          "lo": 0.6439176144088837,
-          "hi": 0.6579165487722614
+          "estimate": 0.6508010361537425,
+          "lo": 0.6435530094743722,
+          "hi": 0.6582103728163707
         },
         "logLossVsElo": {
-          "estimate": -0.030890096214135822,
-          "lo": -0.03734920254019212,
-          "hi": -0.02422017223949741
+          "estimate": -0.030996007864713924,
+          "lo": -0.03741483929639567,
+          "hi": -0.02498848267431384
         }
       },
       {
         "id": "gbm",
         "label": "Boosted trees (all features)",
         "metrics": {
-          "n": 6366,
-          "logLoss": 0.6560304424695002,
-          "brier": 0.2319917533282775,
-          "accuracy": 0.6125510524662269,
-          "ece": 0.007022591311296937,
+          "n": 6378,
+          "logLoss": 0.6560379038917226,
+          "brier": 0.23199249273398997,
+          "accuracy": 0.6126528692380057,
+          "ece": 0.007003407735940678,
           "reliability": [
             {
               "lo": 0.5,
               "hi": 0.55,
-              "n": 1669,
-              "meanPredicted": 0.524906294828249,
-              "observed": 0.5278609946075494
+              "n": 1671,
+              "meanPredicted": 0.5249168396158828,
+              "observed": 0.5278276481149012
             },
             {
               "lo": 0.55,
               "hi": 0.6,
-              "n": 1498,
-              "meanPredicted": 0.5741014570811379,
-              "observed": 0.5787716955941254
+              "n": 1502,
+              "meanPredicted": 0.5740908437289883,
+              "observed": 0.5792276964047937
             },
             {
               "lo": 0.6,
               "hi": 0.65,
-              "n": 1396,
-              "meanPredicted": 0.6237423537164637,
-              "observed": 0.6318051575931232
+              "n": 1399,
+              "meanPredicted": 0.6237314853349655,
+              "observed": 0.631879914224446
             },
             {
               "lo": 0.65,
               "hi": 0.7,
-              "n": 980,
-              "meanPredicted": 0.6735959813859239,
-              "observed": 0.6642857142857143
+              "n": 981,
+              "meanPredicted": 0.6735743387669987,
+              "observed": 0.6646279306829765
             },
             {
               "lo": 0.7,
               "hi": 0.75,
-              "n": 538,
-              "meanPredicted": 0.7217769980778911,
-              "observed": 0.7304832713754646
+              "n": 540,
+              "meanPredicted": 0.7218565770136866,
+              "observed": 0.7296296296296296
             },
             {
               "lo": 0.75,
@@ -625,58 +625,58 @@
             }
           ],
           "calibration": {
-            "slope": 1.0242947106919327,
-            "intercept": -0.025121211124175615
+            "slope": 1.024178368323468,
+            "intercept": -0.02561228111702656
           }
         },
         "logLoss": {
-          "estimate": 0.656030442469501,
-          "lo": 0.6497506986890819,
-          "hi": 0.6625551582559864
+          "estimate": 0.6560379038917236,
+          "lo": 0.6496654725805542,
+          "hi": 0.6623568270776254
         },
         "logLossVsElo": {
-          "estimate": -0.02562842982829522,
-          "lo": -0.030948259640561776,
-          "hi": -0.020119334461416654
+          "estimate": -0.025759140126732916,
+          "lo": -0.031517780825424814,
+          "hi": -0.019763802733226008
         }
       },
       {
         "id": "ens",
         "label": "Ensemble (logistic + trees)",
         "metrics": {
-          "n": 6366,
-          "logLoss": 0.6499687104019544,
-          "brier": 0.2291604495455908,
-          "accuracy": 0.6175777568331763,
-          "ece": 0.012203069925774364,
+          "n": 6378,
+          "logLoss": 0.6499830701741574,
+          "brier": 0.229158719634909,
+          "accuracy": 0.617826904985889,
+          "ece": 0.012037260257033201,
           "reliability": [
             {
               "lo": 0.5,
               "hi": 0.55,
-              "n": 1692,
-              "meanPredicted": 0.5254099999400063,
-              "observed": 0.5171394799054374
+              "n": 1694,
+              "meanPredicted": 0.5254295264842201,
+              "observed": 0.5177095631641087
             },
             {
               "lo": 0.55,
               "hi": 0.6,
-              "n": 1566,
-              "meanPredicted": 0.5746539083309568,
-              "observed": 0.5862068965517241
+              "n": 1570,
+              "meanPredicted": 0.5746920620967176,
+              "observed": 0.586624203821656
             },
             {
               "lo": 0.6,
               "hi": 0.65,
-              "n": 1243,
-              "meanPredicted": 0.6236665295038942,
-              "observed": 0.6419951729686243
+              "n": 1245,
+              "meanPredicted": 0.6236548230875478,
+              "observed": 0.6417670682730924
             },
             {
               "lo": 0.65,
               "hi": 0.7,
-              "n": 938,
-              "meanPredicted": 0.6728111473100915,
-              "observed": 0.6780383795309168
+              "n": 940,
+              "meanPredicted": 0.6728218262303629,
+              "observed": 0.6787234042553192
             },
             {
               "lo": 0.7,
@@ -688,16 +688,16 @@
             {
               "lo": 0.75,
               "hi": 0.8,
-              "n": 279,
-              "meanPredicted": 0.7713960202957162,
-              "observed": 0.7670250896057348
+              "n": 280,
+              "meanPredicted": 0.7713574279434436,
+              "observed": 0.7678571428571429
             },
             {
               "lo": 0.8,
               "hi": 0.85,
-              "n": 76,
-              "meanPredicted": 0.821416146526782,
-              "observed": 0.8552631578947368
+              "n": 77,
+              "meanPredicted": 0.8212503428012322,
+              "observed": 0.8441558441558441
             },
             {
               "lo": 0.85,
@@ -722,44 +722,44 @@
             }
           ],
           "calibration": {
-            "slope": 1.0873229239764757,
-            "intercept": -0.026920938916092048
+            "slope": 1.086668199718171,
+            "intercept": -0.02726382516601738
           }
         },
         "logLoss": {
-          "estimate": 0.6499687104019564,
-          "lo": 0.6436885623785373,
-          "hi": 0.6564785180181143
+          "estimate": 0.6499830701741597,
+          "lo": 0.6436686321794155,
+          "hi": 0.6566923852056826
         },
         "logLossVsElo": {
-          "estimate": -0.031690161895839807,
-          "lo": -0.03722763479031705,
-          "hi": -0.025866652626583674
+          "estimate": -0.03181397384429679,
+          "lo": -0.03769248842125356,
+          "hi": -0.02603847739437091
         }
       }
     ],
     "statsVsResults": {
-      "estimate": -0.006756435674911517,
-      "lo": -0.011033886344380999,
-      "hi": -0.0024378108928389567
+      "estimate": -0.006719044102490559,
+      "lo": -0.010635123445919348,
+      "hi": -0.0025427154561966795
     },
     "statsAdopted": true,
     "calibrationMethods": [
       {
         "method": "none",
-        "n": 5408,
-        "logLoss": 0.6484100467529054,
+        "n": 5420,
+        "logLoss": 0.6484532311586163,
         "vsNone": null,
         "foldDiffs": []
       },
       {
         "method": "temperature",
-        "n": 5408,
-        "logLoss": 0.6487835426888166,
+        "n": 5420,
+        "logLoss": 0.6488211281629581,
         "vsNone": {
-          "estimate": 0.00037349593591195856,
-          "lo": -0.0006202015749762692,
-          "hi": 0.0014908624462132943
+          "estimate": 0.0003678970043426566,
+          "lo": -0.0007051919454102492,
+          "hi": 0.0015219343716143118
         },
         "foldDiffs": [
           -0.0007541665825248148,
@@ -772,17 +772,17 @@
           0.00053328487488014,
           0.002967396817340706,
           0.0012852330826087183,
-          0.000016612819525020873
+          -0.00003174267529714878
         ]
       },
       {
         "method": "platt",
-        "n": 5408,
-        "logLoss": 0.6487835426888166,
+        "n": 5420,
+        "logLoss": 0.6488211281629581,
         "vsNone": {
-          "estimate": 0.00037349593591195856,
-          "lo": -0.0006202015749762692,
-          "hi": 0.0014908624462132943
+          "estimate": 0.0003678970043426566,
+          "lo": -0.000705191945410165,
+          "hi": 0.0015219343716143118
         },
         "foldDiffs": [
           -0.0007541665825248145,
@@ -795,17 +795,17 @@
           0.00053328487488014,
           0.0029673968173407088,
           0.0012852330826087183,
-          0.000016612819525021294
+          -0.00003174267529714837
         ]
       },
       {
         "method": "isotonic",
-        "n": 5408,
-        "logLoss": 0.6495824175043408,
+        "n": 5420,
+        "logLoss": 0.6496187925163452,
         "vsNone": {
-          "estimate": 0.0011723707514382977,
-          "lo": -0.00009224513396844552,
-          "hi": 0.0024302227196929295
+          "estimate": 0.0011655613577319294,
+          "lo": -0.00017640139115024579,
+          "hi": 0.0024027400181281682
         },
         "foldDiffs": [
           -0.0005019421081019872,
@@ -818,7 +818,7 @@
           0.00005716240755293313,
           0.003469908614661268,
           -0.0003868585536100235,
-          0.0023309798467724915
+          0.002236712271573187
         ]
       }
     ],
@@ -828,13 +828,13 @@
         "incumbent": "results-only model",
         "mode": "promote",
         "reasons": [
-          "log loss -0.0068 versus results-only model [-0.0110, -0.0024]",
+          "log loss -0.0067 versus results-only model [-0.0106, -0.0025]",
           "the interval is entirely below zero",
           "the improvement is at least 0.002",
           "better in 11 of 13 yearly folds",
           "calibration slope 0.95 is acceptable"
         ],
-        "estimate": -0.006756435674911517,
+        "estimate": -0.006719044102490559,
         "foldWinShare": 0.8461538461538461
       },
       {
@@ -842,13 +842,13 @@
         "incumbent": "logistic stats model",
         "mode": "reject",
         "reasons": [
-          "log loss +0.0053 versus logistic stats model [+0.0012, +0.0093]",
+          "log loss +0.0052 versus logistic stats model [+0.0013, +0.0093]",
           "the interval includes zero",
           "the improvement is under the 0.002 minimum",
           "better in 3 of 13 yearly folds (needs 60%)",
           "calibration slope 1.02 is acceptable"
         ],
-        "estimate": 0.005261666385840603,
+        "estimate": 0.0052368677379810115,
         "foldWinShare": 0.23076923076923078
       },
       {
@@ -856,13 +856,13 @@
         "incumbent": "logistic stats model",
         "mode": "shadow",
         "reasons": [
-          "log loss -0.0008 versus logistic stats model [-0.0029, +0.0012]",
+          "log loss -0.0008 versus logistic stats model [-0.0028, +0.0012]",
           "the interval includes zero",
           "the improvement is under the 0.002 minimum",
           "better in 9 of 13 yearly folds",
           "calibration slope 1.09 is acceptable"
         ],
-        "estimate": -0.000800065681703986,
+        "estimate": -0.0008179659795828633,
         "foldWinShare": 0.6923076923076923
       },
       {
@@ -870,50 +870,50 @@
         "incumbent": "no recalibration",
         "mode": "reject",
         "reasons": [
-          "log loss +0.0004 versus no recalibration [-0.0006, +0.0015]",
+          "log loss +0.0004 versus no recalibration [-0.0007, +0.0015]",
           "the interval includes zero",
           "the improvement is under the 0.002 minimum",
-          "better in 4 of 11 yearly folds (needs 60%)"
+          "better in 5 of 11 yearly folds (needs 60%)"
         ],
-        "estimate": 0.00037349593591195856,
-        "foldWinShare": 0.36363636363636365
+        "estimate": 0.0003678970043426566,
+        "foldWinShare": 0.45454545454545453
       },
       {
         "name": "Calibration: platt",
         "incumbent": "no recalibration",
         "mode": "reject",
         "reasons": [
-          "log loss +0.0004 versus no recalibration [-0.0006, +0.0015]",
+          "log loss +0.0004 versus no recalibration [-0.0007, +0.0015]",
           "the interval includes zero",
           "the improvement is under the 0.002 minimum",
-          "better in 4 of 11 yearly folds (needs 60%)"
+          "better in 5 of 11 yearly folds (needs 60%)"
         ],
-        "estimate": 0.00037349593591195856,
-        "foldWinShare": 0.36363636363636365
+        "estimate": 0.0003678970043426566,
+        "foldWinShare": 0.45454545454545453
       },
       {
         "name": "Calibration: isotonic",
         "incumbent": "no recalibration",
         "mode": "reject",
         "reasons": [
-          "log loss +0.0012 versus no recalibration [-0.0001, +0.0024]",
+          "log loss +0.0012 versus no recalibration [-0.0002, +0.0024]",
           "the interval includes zero",
           "the improvement is under the 0.002 minimum",
           "better in 6 of 11 yearly folds (needs 60%)"
         ],
-        "estimate": 0.0011723707514382977,
+        "estimate": 0.0011655613577319294,
         "foldWinShare": 0.5454545454545454
       }
     ],
     "treesVsStats": {
-      "estimate": 0.005261666385840603,
-      "lo": 0.0012300869801308459,
-      "hi": 0.009251840272968938
+      "estimate": 0.0052368677379810115,
+      "lo": 0.001301954362444973,
+      "hi": 0.009318721777876906
     },
     "ensembleVsStats": {
-      "estimate": -0.000800065681703986,
-      "lo": -0.0028598126871177488,
-      "hi": 0.0012026263281049569
+      "estimate": -0.0008179659795828633,
+      "lo": -0.002826489420846195,
+      "hi": 0.0012176937587575045
     },
     "primary": "lrStats",
     "byYear": [
@@ -1015,11 +1015,11 @@
       },
       {
         "year": 2026,
-        "n": 527,
+        "n": 539,
         "coinLogLoss": 0.6931471805599468,
-        "eloLogLoss": 0.6843337982282788,
-        "lrLogLoss": 0.6439307503869683,
-        "lrStatsLogLoss": 0.6415566612861701
+        "eloLogLoss": 0.6859092344494386,
+        "lrLogLoss": 0.6441726888184007,
+        "lrStatsLogLoss": 0.6421434889384033
       }
     ],
     "experienced": [
@@ -1028,39 +1028,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 3174,
-            "logLoss": 0.6931471805599193,
+            "n": 3179,
+            "logLoss": 0.6931471805599195,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 3174,
-            "logLoss": 0.681454901312926,
-            "accuracy": 0.555765595463138
+            "n": 3179,
+            "logLoss": 0.6816305412132264,
+            "accuracy": 0.5558351682919157
           },
           {
             "id": "lr",
-            "n": 3174,
-            "logLoss": 0.6542974782177621,
-            "accuracy": 0.6131064902331443
+            "n": 3179,
+            "logLoss": 0.6541831022597705,
+            "accuracy": 0.6134004403900598
           },
           {
             "id": "lrStats",
-            "n": 3174,
-            "logLoss": 0.6426250848445949,
-            "accuracy": 0.6260239445494644
+            "n": 3179,
+            "logLoss": 0.6425472627772629,
+            "accuracy": 0.6262975778546713
           },
           {
             "id": "gbm",
-            "n": 3174,
-            "logLoss": 0.6500962364942487,
-            "accuracy": 0.6194076874606175
+            "n": 3179,
+            "logLoss": 0.650078395059029,
+            "accuracy": 0.6193771626297578
           },
           {
             "id": "ens",
-            "n": 3174,
-            "logLoss": 0.6430097263010733,
-            "accuracy": 0.6228733459357277
+            "n": 3179,
+            "logLoss": 0.6429606615135421,
+            "accuracy": 0.6231519345706197
           }
         ]
       },
@@ -1069,39 +1069,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 3192,
-            "logLoss": 0.6931471805599204,
+            "n": 3199,
+            "logLoss": 0.6931471805599209,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 3192,
-            "logLoss": 0.6818616930703421,
-            "accuracy": 0.5596804511278195
+            "n": 3199,
+            "logLoss": 0.6819625058558474,
+            "accuracy": 0.5593935604876524
           },
           {
             "id": "lr",
-            "n": 3192,
-            "logLoss": 0.6607347437944519,
-            "accuracy": 0.6054197994987469
+            "n": 3199,
+            "logLoss": 0.6608361956206446,
+            "accuracy": 0.6056580181306659
           },
           {
             "id": "lrStats",
-            "n": 3192,
-            "logLoss": 0.6588665442518292,
-            "accuracy": 0.6082393483709273
+            "n": 3199,
+            "logLoss": 0.6590032073209291,
+            "accuracy": 0.6084713973116599
           },
           {
             "id": "gbm",
-            "n": 3192,
-            "logLoss": 0.6619311848772251,
-            "accuracy": 0.605733082706767
+            "n": 3199,
+            "logLoss": 0.6619601541509113,
+            "accuracy": 0.6059706158174429
           },
           {
             "id": "ens",
-            "n": 3192,
-            "logLoss": 0.656888452111294,
-            "accuracy": 0.612312030075188
+            "n": 3199,
+            "logLoss": 0.65696157506072,
+            "accuracy": 0.6125351672397624
           }
         ]
       },
@@ -1110,39 +1110,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 623,
+            "n": 625,
             "logLoss": 0.693147180559947,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 623,
-            "logLoss": 0.6768652407163444,
-            "accuracy": 0.5658105939004815
+            "n": 625,
+            "logLoss": 0.6775787012729763,
+            "accuracy": 0.5656
           },
           {
             "id": "lr",
-            "n": 623,
-            "logLoss": 0.656220511948848,
-            "accuracy": 0.608346709470305
+            "n": 625,
+            "logLoss": 0.6556710666495177,
+            "accuracy": 0.6096
           },
           {
             "id": "lrStats",
-            "n": 623,
-            "logLoss": 0.6419064160568069,
-            "accuracy": 0.637239165329053
+            "n": 625,
+            "logLoss": 0.6414330673140286,
+            "accuracy": 0.6384
           },
           {
             "id": "gbm",
-            "n": 623,
-            "logLoss": 0.6530797389325645,
-            "accuracy": 0.622792937399679
+            "n": 625,
+            "logLoss": 0.6531641712600911,
+            "accuracy": 0.6224
           },
           {
             "id": "ens",
-            "n": 623,
-            "logLoss": 0.6435670652785327,
-            "accuracy": 0.6276083467094703
+            "n": 625,
+            "logLoss": 0.6433692831188238,
+            "accuracy": 0.6288
           }
         ]
       },
@@ -1151,39 +1151,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 936,
-            "logLoss": 0.6931471805599351,
+            "n": 938,
+            "logLoss": 0.693147180559935,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 936,
-            "logLoss": 0.6830575605397408,
-            "accuracy": 0.5480769230769231
+            "n": 938,
+            "logLoss": 0.6832665073535618,
+            "accuracy": 0.5469083155650319
           },
           {
             "id": "lr",
-            "n": 936,
-            "logLoss": 0.6625779167793092,
-            "accuracy": 0.5993589743589743
+            "n": 938,
+            "logLoss": 0.6637319530037756,
+            "accuracy": 0.5980810234541578
           },
           {
             "id": "lrStats",
-            "n": 936,
-            "logLoss": 0.6464640023516625,
-            "accuracy": 0.6271367521367521
+            "n": 938,
+            "logLoss": 0.6481570898191839,
+            "accuracy": 0.6257995735607675
           },
           {
             "id": "gbm",
-            "n": 936,
-            "logLoss": 0.6642727641329613,
-            "accuracy": 0.5993589743589743
+            "n": 938,
+            "logLoss": 0.6653074314110975,
+            "accuracy": 0.5980810234541578
           },
           {
             "id": "ens",
-            "n": 936,
-            "logLoss": 0.6522081445262746,
-            "accuracy": 0.6143162393162394
+            "n": 938,
+            "logLoss": 0.653523137295152,
+            "accuracy": 0.6130063965884861
           }
         ]
       },
@@ -1192,39 +1192,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 1250,
+            "n": 1253,
             "logLoss": 0.6931471805599237,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 1250,
-            "logLoss": 0.6411336594792365,
-            "accuracy": 0.6616
+            "n": 1253,
+            "logLoss": 0.6409844855543017,
+            "accuracy": 0.6616121308858739
           },
           {
             "id": "lr",
-            "n": 1250,
-            "logLoss": 0.583173513385219,
-            "accuracy": 0.7376
+            "n": 1253,
+            "logLoss": 0.5834768260009774,
+            "accuracy": 0.7374301675977654
           },
           {
             "id": "lrStats",
-            "n": 1250,
-            "logLoss": 0.5655319383832837,
-            "accuracy": 0.7424
+            "n": 1253,
+            "logLoss": 0.5662622710205997,
+            "accuracy": 0.7422186751795691
           },
           {
             "id": "gbm",
-            "n": 1250,
-            "logLoss": 0.5749096889998013,
-            "accuracy": 0.7424
+            "n": 1253,
+            "logLoss": 0.5752190773205564,
+            "accuracy": 0.7422186751795691
           },
           {
             "id": "ens",
-            "n": 1250,
-            "logLoss": 0.5653220907852685,
-            "accuracy": 0.7424
+            "n": 1253,
+            "logLoss": 0.5658113304102165,
+            "accuracy": 0.7422186751795691
           }
         ]
       },
@@ -1274,39 +1274,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 1182,
+            "n": 1183,
             "logLoss": 0.6931471805599257,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 1182,
-            "logLoss": 0.6780884451482995,
-            "accuracy": 0.5511844331641286
+            "n": 1183,
+            "logLoss": 0.6783170016892963,
+            "accuracy": 0.5507185122569738
           },
           {
             "id": "lr",
-            "n": 1182,
-            "logLoss": 0.657473846687775,
-            "accuracy": 0.6057529610829103
+            "n": 1183,
+            "logLoss": 0.6574206923780843,
+            "accuracy": 0.6060862214708369
           },
           {
             "id": "lrStats",
-            "n": 1182,
-            "logLoss": 0.6525295750030606,
-            "accuracy": 0.628595600676819
+            "n": 1183,
+            "logLoss": 0.6522816451649266,
+            "accuracy": 0.628909551986475
           },
           {
             "id": "gbm",
-            "n": 1182,
-            "logLoss": 0.6561468550465434,
-            "accuracy": 0.6082910321489001
+            "n": 1183,
+            "logLoss": 0.6559593841166519,
+            "accuracy": 0.6086221470836856
           },
           {
             "id": "ens",
-            "n": 1182,
-            "logLoss": 0.6508516605868374,
-            "accuracy": 0.6159052453468697
+            "n": 1183,
+            "logLoss": 0.650636310976105,
+            "accuracy": 0.6162299239222316
           }
         ]
       },
@@ -1315,39 +1315,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 5184,
-            "logLoss": 0.6931471805599962,
+            "n": 5195,
+            "logLoss": 0.6931471805599965,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 5184,
-            "logLoss": 0.6824729627473931,
-            "accuracy": 0.5592206790123457
+            "n": 5195,
+            "logLoss": 0.6825895156402854,
+            "accuracy": 0.559191530317613
           },
           {
             "id": "lr",
-            "n": 5184,
-            "logLoss": 0.6575369234703166,
-            "accuracy": 0.6100501543209876
+            "n": 5195,
+            "logLoss": 0.6575427127605358,
+            "accuracy": 0.610298363811357
           },
           {
             "id": "lrStats",
-            "n": 5184,
-            "logLoss": 0.6503672976263446,
-            "accuracy": 0.6144868827160493
+            "n": 5195,
+            "logLoss": 0.6504638734087522,
+            "accuracy": 0.614725697786333
           },
           {
             "id": "gbm",
-            "n": 5184,
-            "logLoss": 0.6560038993240406,
-            "accuracy": 0.6135223765432098
+            "n": 5195,
+            "logLoss": 0.6560557843332842,
+            "accuracy": 0.6135707410972089
           },
           {
             "id": "ens",
-            "n": 5184,
-            "logLoss": 0.649767389584338,
-            "accuracy": 0.6179591049382716
+            "n": 5195,
+            "logLoss": 0.6498343148577581,
+            "accuracy": 0.6181905678537055
           }
         ]
       },
@@ -1356,39 +1356,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 395,
+            "n": 397,
             "logLoss": 0.6931471805599467,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 395,
-            "logLoss": 0.6688714313756083,
-            "accuracy": 0.6075949367088608
+            "n": 397,
+            "logLoss": 0.6683016890718513,
+            "accuracy": 0.6095717884130982
           },
           {
             "id": "lr",
-            "n": 395,
-            "logLoss": 0.6434494865881396,
-            "accuracy": 0.6151898734177215
+            "n": 397,
+            "logLoss": 0.642916325666686,
+            "accuracy": 0.6171284634760705
           },
           {
             "id": "lrStats",
-            "n": 395,
-            "logLoss": 0.6352888465545647,
-            "accuracy": 0.6329113924050633
+            "n": 397,
+            "logLoss": 0.6343128994174339,
+            "accuracy": 0.6347607052896725
           },
           {
             "id": "gbm",
-            "n": 395,
-            "logLoss": 0.6493944679819516,
-            "accuracy": 0.620253164556962
+            "n": 397,
+            "logLoss": 0.6484534642529637,
+            "accuracy": 0.6221662468513854
           },
           {
             "id": "ens",
-            "n": 395,
-            "logLoss": 0.6393018967214669,
-            "accuracy": 0.6278481012658228
+            "n": 397,
+            "logLoss": 0.6383555510191327,
+            "accuracy": 0.6297229219143576
           }
         ]
       },
@@ -1397,39 +1397,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 677,
+            "n": 679,
             "logLoss": 0.693147180559947,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 677,
-            "logLoss": 0.6751840263743025,
-            "accuracy": 0.552437223042836
+            "n": 679,
+            "logLoss": 0.6754936411575969,
+            "accuracy": 0.5522827687776142
           },
           {
             "id": "lr",
-            "n": 677,
-            "logLoss": 0.6481179907031746,
-            "accuracy": 0.6225997045790251
+            "n": 679,
+            "logLoss": 0.6477536237375627,
+            "accuracy": 0.6237113402061856
           },
           {
             "id": "lrStats",
-            "n": 677,
-            "logLoss": 0.6267598711340062,
-            "accuracy": 0.6270310192023634
+            "n": 679,
+            "logLoss": 0.626106889968124,
+            "accuracy": 0.6281296023564065
           },
           {
             "id": "gbm",
-            "n": 677,
-            "logLoss": 0.6494490266666353,
-            "accuracy": 0.6159527326440177
+            "n": 679,
+            "logLoss": 0.6490024919001901,
+            "accuracy": 0.6170839469808542
           },
           {
             "id": "ens",
-            "n": 677,
-            "logLoss": 0.6350191293155186,
-            "accuracy": 0.6373707533234859
+            "n": 679,
+            "logLoss": 0.6344751767722675,
+            "accuracy": 0.6384388807069219
           }
         ]
       },
@@ -1438,39 +1438,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 732,
+            "n": 733,
             "logLoss": 0.693147180559947,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 732,
-            "logLoss": 0.683454652655688,
-            "accuracy": 0.5539617486338798
+            "n": 733,
+            "logLoss": 0.6833742428858985,
+            "accuracy": 0.5545702592087313
           },
           {
             "id": "lr",
-            "n": 732,
-            "logLoss": 0.6619628516053567,
-            "accuracy": 0.5997267759562842
+            "n": 733,
+            "logLoss": 0.6617953672375991,
+            "accuracy": 0.6002728512960437
           },
           {
             "id": "lrStats",
-            "n": 732,
-            "logLoss": 0.6604514528626133,
-            "accuracy": 0.6065573770491803
+            "n": 733,
+            "logLoss": 0.6602330392437994,
+            "accuracy": 0.607094133697135
           },
           {
             "id": "gbm",
-            "n": 732,
-            "logLoss": 0.659862413002604,
-            "accuracy": 0.6161202185792349
+            "n": 733,
+            "logLoss": 0.6597053234697131,
+            "accuracy": 0.616643929058663
           },
           {
             "id": "ens",
-            "n": 732,
-            "logLoss": 0.6570706970493092,
-            "accuracy": 0.6010928961748634
+            "n": 733,
+            "logLoss": 0.6568868203207263,
+            "accuracy": 0.6016371077762619
           }
         ]
       },
@@ -1602,39 +1602,39 @@
         "models": [
           {
             "id": "coin",
-            "n": 459,
+            "n": 460,
             "logLoss": 0.6931471805599468,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 459,
-            "logLoss": 0.6838143938338141,
-            "accuracy": 0.5348583877995643
+            "n": 460,
+            "logLoss": 0.6833650888871162,
+            "accuracy": 0.5358695652173913
           },
           {
             "id": "lr",
-            "n": 459,
-            "logLoss": 0.6763285012050686,
-            "accuracy": 0.5773420479302832
+            "n": 460,
+            "logLoss": 0.675273764259224,
+            "accuracy": 0.5782608695652174
           },
           {
             "id": "lrStats",
-            "n": 459,
-            "logLoss": 0.683313086810914,
-            "accuracy": 0.5751633986928104
+            "n": 460,
+            "logLoss": 0.6823583849238448,
+            "accuracy": 0.5760869565217391
           },
           {
             "id": "gbm",
-            "n": 459,
-            "logLoss": 0.6793893214073397,
-            "accuracy": 0.5904139433551199
+            "n": 460,
+            "logLoss": 0.6785734064307408,
+            "accuracy": 0.591304347826087
           },
           {
             "id": "ens",
-            "n": 459,
-            "logLoss": 0.6771494740756688,
-            "accuracy": 0.5642701525054467
+            "n": 460,
+            "logLoss": 0.6762723243897323,
+            "accuracy": 0.5652173913043478
           }
         ]
       },
@@ -1643,51 +1643,51 @@
         "models": [
           {
             "id": "coin",
-            "n": 462,
+            "n": 463,
             "logLoss": 0.6931471805599468,
             "accuracy": 0.5
           },
           {
             "id": "elo",
-            "n": 462,
-            "logLoss": 0.6759452379023421,
-            "accuracy": 0.5898268398268398
+            "n": 463,
+            "logLoss": 0.6757594008115518,
+            "accuracy": 0.5907127429805615
           },
           {
             "id": "lr",
-            "n": 462,
-            "logLoss": 0.6479411594642444,
-            "accuracy": 0.6385281385281385
+            "n": 463,
+            "logLoss": 0.6477932221038356,
+            "accuracy": 0.6393088552915767
           },
           {
             "id": "lrStats",
-            "n": 462,
-            "logLoss": 0.6332059044786124,
-            "accuracy": 0.658008658008658
+            "n": 463,
+            "logLoss": 0.632930144573744,
+            "accuracy": 0.6587473002159827
           },
           {
             "id": "gbm",
-            "n": 462,
-            "logLoss": 0.6271753199706082,
-            "accuracy": 0.6558441558441559
+            "n": 463,
+            "logLoss": 0.6274720778118378,
+            "accuracy": 0.6544276457883369
           },
           {
             "id": "ens",
-            "n": 462,
-            "logLoss": 0.6262273972016722,
-            "accuracy": 0.6666666666666666
+            "n": 463,
+            "logLoss": 0.6262283897253612,
+            "accuracy": 0.6673866090712743
           }
         ]
       }
     ],
     "calibration": {
-      "rows": 5408,
-      "lrLogLoss": 0.6560272401413579,
-      "calibratedLogLoss": 0.6559831134761398,
+      "rows": 5420,
+      "lrLogLoss": 0.6560245181741051,
+      "calibratedLogLoss": 0.6559831933426618,
       "diff": {
-        "estimate": -0.000044126665218128795,
-        "lo": -0.0002718785252329676,
-        "hi": 0.00020282347429718424
+        "estimate": -0.00004132483144332844,
+        "lo": -0.00027358225280195745,
+        "hi": 0.0001855371483655954
       },
       "temperatures": [
         0.9660908854306408,
@@ -1792,91 +1792,91 @@
         "year": 2026,
         "trainRows": 8351,
         "trainEnd": "2025-12-13",
-        "testRows": 527,
+        "testRows": 539,
         "calibrationTemperature": 1.0726396018357645
       }
     ],
     "outcomes": {
       "period": "2014-2026",
       "distance": {
-        "n": 6400,
+        "n": 6412,
         "logLoss": {
-          "estimate": 0.6756498682815056,
-          "lo": 0.6682262028182223,
-          "hi": 0.6829628334342759
+          "estimate": 0.6755119209605782,
+          "lo": 0.6684820066128984,
+          "hi": 0.6829797970815893
         },
-        "baselineLogLoss": 0.6998225323313555,
+        "baselineLogLoss": 0.6998131480353743,
         "gain": {
-          "estimate": -0.024172664049849857,
-          "lo": -0.03204445039634033,
-          "hi": -0.015364351494722784
+          "estimate": -0.02430122707479604,
+          "lo": -0.03265377472283974,
+          "hi": -0.016115169621330482
         },
-        "accuracy": 0.58375,
-        "baselineAccuracy": 0.5021875
+        "accuracy": 0.5837492202121023,
+        "baselineAccuracy": 0.5021834061135371
       },
       "koShare": {
-        "n": 3214,
+        "n": 3220,
         "logLoss": {
-          "estimate": 0.589465141441138,
-          "lo": 0.5728036026747423,
-          "hi": 0.6070893203249252
+          "estimate": 0.5891447838431998,
+          "lo": 0.5719966774125773,
+          "hi": 0.6073856247278413
         },
-        "baselineLogLoss": 0.6517887940339971,
+        "baselineLogLoss": 0.651766969184196,
         "gain": {
-          "estimate": -0.06232365259285907,
-          "lo": -0.07747483391470926,
-          "hi": -0.04561399148630031
+          "estimate": -0.06262218534099613,
+          "lo": -0.07749239698905229,
+          "hi": -0.04646389778121543
         },
-        "accuracy": 0.6916614810205352,
-        "baselineAccuracy": 0.6456129433727442
+        "accuracy": 0.6916149068322981,
+        "baselineAccuracy": 0.6456521739130435
       },
       "joint": {
-        "n": 6351,
+        "n": 6363,
         "logLoss": {
-          "estimate": 1.623704385541405,
-          "lo": 1.6074192530557512,
-          "hi": 1.6411545033970592
+          "estimate": 1.6234307798513796,
+          "lo": 1.6072733012296267,
+          "hi": 1.6404573626811463
         },
-        "baselineLogLoss": 1.7227433856593388,
+        "baselineLogLoss": 1.722716438646305,
         "gain": {
-          "estimate": -0.0990390001179338,
-          "lo": -0.11192819420244482,
-          "hi": -0.08442730048857996
+          "estimate": -0.09928565879492532,
+          "lo": -0.11270664312654533,
+          "hi": -0.08510993924337029
         },
-        "accuracy": 0.3235710911667454,
-        "baselineAccuracy": 0.2413793103448276
+        "accuracy": 0.32406097752632407,
+        "baselineAccuracy": 0.24123840955524123
       },
       "jointDirect": {
-        "n": 6351,
+        "n": 6363,
         "logLoss": {
-          "estimate": 1.622445741041904,
-          "lo": 1.604615594751002,
-          "hi": 1.6402566030472903
+          "estimate": 1.6222117558078375,
+          "lo": 1.6047544125954414,
+          "hi": 1.639482324550984
         },
-        "baselineLogLoss": 1.623704385541405,
+        "baselineLogLoss": 1.6234307798513796,
         "gain": {
-          "estimate": -0.0012586444995010663,
-          "lo": -0.007097205741933272,
-          "hi": 0.00518776626740171
+          "estimate": -0.0012190240435420608,
+          "lo": -0.007442813436130341,
+          "hi": 0.004967647123241362
         },
-        "accuracy": 0.33144386710754214,
-        "baselineAccuracy": 0.3235710911667454
+        "accuracy": 0.3319189061763319,
+        "baselineAccuracy": 0.32406097752632407
       },
       "jointHybrid": {
-        "n": 6351,
+        "n": 6363,
         "logLoss": {
-          "estimate": 1.620513424280332,
-          "lo": 1.6042559894543742,
-          "hi": 1.6383796940746729
+          "estimate": 1.6202949323594733,
+          "lo": 1.6044709542439157,
+          "hi": 1.6387618427502562
         },
-        "baselineLogLoss": 1.623704385541405,
+        "baselineLogLoss": 1.6234307798513796,
         "gain": {
-          "estimate": -0.003190961261073013,
-          "lo": -0.00936280160675037,
-          "hi": 0.002500248286993034
+          "estimate": -0.0031358474919063154,
+          "lo": -0.009122820508545716,
+          "hi": 0.0035484918769241335
         },
-        "accuracy": 0.33301842229570144,
-        "baselineAccuracy": 0.3235710911667454
+        "accuracy": 0.3334904919063335,
+        "baselineAccuracy": 0.32406097752632407
       },
       "jointUsed": "independent",
       "jointDecision": {
@@ -1884,12 +1884,12 @@
         "incumbent": "independent winner-and-method joint",
         "mode": "shadow",
         "reasons": [
-          "log loss -0.0032 versus independent winner-and-method joint [-0.0094, +0.0025]",
+          "log loss -0.0031 versus independent winner-and-method joint [-0.0091, +0.0035]",
           "the interval includes zero",
           "the improvement is at least 0.002",
           "better in 6 of 13 yearly folds (needs 60%)"
         ],
-        "estimate": -0.003190961261073013,
+        "estimate": -0.0031358474919063154,
         "foldWinShare": 0.46153846153846156
       },
       "note": "The default joint distribution multiplies the win probability by the method model, assuming winner and method are independent given the features. A direct six-outcome model is tested against it each time and used only if it is clearly better."
@@ -1985,7 +1985,7 @@
       }
     ]
   },
-  "predictionCount": 6366,
+  "predictionCount": 6378,
   "ablations": [
     {
       "label": "Results + rolling fight stats",
@@ -2004,10 +2004,10 @@
         "tdClash",
         "kdClash"
       ],
-      "n": 6366,
-      "logLoss": 0.6507687760836622,
-      "accuracy": 0.6171065032987747,
-      "brier": 0.2295250493268494,
+      "n": 6378,
+      "logLoss": 0.6508010361537444,
+      "accuracy": 0.6173565380997178,
+      "brier": 0.22951985618433574,
       "note": "The stats model. Adopted only if it beats results-only beyond noise."
     },
     {
@@ -2029,10 +2029,10 @@
         "oppElo",
         "activity"
       ],
-      "n": 6366,
-      "logLoss": 0.6534817009405791,
-      "accuracy": 0.6175777568331763,
-      "brier": 0.23079751087959163,
+      "n": 6378,
+      "logLoss": 0.6536432614573049,
+      "accuracy": 0.6176701160238319,
+      "brier": 0.2308552471953316,
       "note": "The same model before the strength-of-schedule and activity features were added."
     },
     {
@@ -2042,10 +2042,10 @@
         "reachMissing",
         "reach"
       ],
-      "n": 6366,
-      "logLoss": 0.6511910393886186,
-      "accuracy": 0.6152214891611687,
-      "brier": 0.2297121367993805,
+      "n": 6378,
+      "logLoss": 0.6512268671961408,
+      "accuracy": 0.6154750705550329,
+      "brier": 0.22969341472638383,
       "note": "Tried and not adopted: no meaningful gain over the default model."
     },
     {
@@ -2065,10 +2065,10 @@
         "tdClash",
         "kdClash"
       ],
-      "n": 6366,
-      "logLoss": 0.6575252117585735,
-      "accuracy": 0.6092522777254162,
-      "brier": 0.2327062259392508,
+      "n": 6378,
+      "logLoss": 0.6575200802562348,
+      "accuracy": 0.6095170899968643,
+      "brier": 0.2327008722417406,
       "note": "The previous primary model."
     },
     {
@@ -2086,19 +2086,19 @@
         "ageMissing",
         "reachMissing"
       ],
-      "n": 6366,
-      "logLoss": 0.6582088996037713,
-      "accuracy": 0.6040684888469997,
-      "brier": 0.23311757776927544,
+      "n": 6378,
+      "logLoss": 0.658212640669116,
+      "accuracy": 0.6043430542489808,
+      "brier": 0.2330912035755789,
       "note": "Shows how much the fight statistics carry on their own."
     },
     {
       "label": "Results + stats, plus missing-profile flags",
       "excluded": [],
-      "n": 6366,
-      "logLoss": 0.6508986544223109,
-      "accuracy": 0.6254319824065347,
-      "brier": 0.22815962217598088,
+      "n": 6378,
+      "logLoss": 0.651037860104515,
+      "accuracy": 0.6255095641266855,
+      "brier": 0.22819551079464295,
       "note": "Known leak: profile completeness today reflects future career length. Shown only for comparison."
     },
     {
@@ -2109,10 +2109,10 @@
         "ageMissing",
         "reachMissing"
       ],
-      "n": 6366,
-      "logLoss": 0.6642396766284264,
-      "accuracy": 0.5911875589066918,
-      "brier": 0.2359814833480998,
+      "n": 6378,
+      "logLoss": 0.6642457751355932,
+      "accuracy": 0.591486359360301,
+      "brier": 0.2359690961720579,
       "note": "Needs no fighter-profile snapshot at all."
     },
     {
@@ -2130,10 +2130,10 @@
         "ageMissing",
         "reachMissing"
       ],
-      "n": 6366,
-      "logLoss": 0.6633435227876441,
-      "accuracy": 0.5927584040213635,
-      "brier": 0.23556641116242613,
+      "n": 6378,
+      "logLoss": 0.6633590025539746,
+      "accuracy": 0.5930542489808718,
+      "brier": 0.2355586977727768,
       "note": "Smallest feature set."
     }
   ],
@@ -3110,9 +3110,101 @@
     "attribution": "UFC Fights (2010-2020) with Betting Odds, OpenML dataset 43464, CC BY 4.0. The original uploader is not named in the OpenML metadata.",
     "md5": "5a25fab3ff4bd389d40ce432462e4443",
     "bytes": 545652,
-    "retrievedAt": "2026-12-13T12:51:24.281Z"
+    "retrievedAt": "2026-12-14T07:38:33.752Z"
   },
   "recentEvents": [
+    {
+      "event": "UFC 335: Oliveira vs. Lopes",
+      "date": "2026-12-12",
+      "bouts": [
+        {
+          "a": "Nilson Rojas",
+          "b": "Roque Conceicao",
+          "probA": 0.4201283882273274,
+          "winner": "b",
+          "correct": true
+        },
+        {
+          "a": "Angela Hill",
+          "b": "Shanelle Dyer",
+          "probA": 0.13141772740977042,
+          "winner": "a",
+          "correct": false
+        },
+        {
+          "a": "Malcolm Wellmaker",
+          "b": "John Yannis",
+          "probA": 0.3936841780116459,
+          "winner": "b",
+          "correct": true
+        },
+        {
+          "a": "Jacqueline Cavalcanti",
+          "b": "Michelle Montague",
+          "probA": 0.5732981610099772,
+          "winner": "b",
+          "correct": false
+        },
+        {
+          "a": "Quentin Pasley",
+          "b": "Junior Tafa",
+          "probA": 0.4338875865840988,
+          "winner": "b",
+          "correct": true
+        },
+        {
+          "a": "Cody Haddon",
+          "b": "Chris Gutierrez",
+          "probA": 0.6982147376359266,
+          "winner": "a",
+          "correct": true
+        },
+        {
+          "a": "Kyler Phillips",
+          "b": "Ethyn Ewing",
+          "probA": 0.3629562561753302,
+          "winner": "b",
+          "correct": true
+        },
+        {
+          "a": "Damian Pinas",
+          "b": "Chris Ewert",
+          "probA": 0.7833699485621777,
+          "winner": "a",
+          "correct": true
+        },
+        {
+          "a": "Jared Gordon",
+          "b": "King Green",
+          "probA": 0.32006639724699637,
+          "winner": "a",
+          "correct": false
+        },
+        {
+          "a": "Charles Johnson",
+          "b": "Brandon Moreno",
+          "probA": 0.2869317356399231,
+          "winner": "b",
+          "correct": true
+        },
+        {
+          "a": "Sergei Pavlovich",
+          "b": "Alex Pereira",
+          "probA": 0.3968136359275032,
+          "winner": "b",
+          "correct": true
+        },
+        {
+          "a": "Diego Lopes",
+          "b": "Charles Oliveira",
+          "probA": 0.617274907406758,
+          "winner": "a",
+          "correct": true
+        }
+      ],
+      "accuracy": 0.75,
+      "logLoss": 0.6679150033323138
+    },
     {
       "event": "UFC Fight Night: Adesanya vs. Kopylov",
       "date": "2026-12-05",
@@ -5354,70 +5446,13 @@
       ],
       "accuracy": 0.8333333333333334,
       "logLoss": 0.6132856421756159
-    },
-    {
-      "event": "UFC Freedom 250",
-      "date": "2026-06-14",
-      "bouts": [
-        {
-          "a": "Steve Garcia",
-          "b": "Diego Lopes",
-          "probA": 0.3596550586164342,
-          "winner": "b",
-          "correct": true
-        },
-        {
-          "a": "Bo Nickal",
-          "b": "Kyle Daukaus",
-          "probA": 0.7358934236475939,
-          "winner": "a",
-          "correct": true
-        },
-        {
-          "a": "Mauricio Ruffy",
-          "b": "Michael Chandler",
-          "probA": 0.5666568549878417,
-          "winner": "a",
-          "correct": true
-        },
-        {
-          "a": "Josh Hokit",
-          "b": "Derrick Lewis",
-          "probA": 0.7752976032244221,
-          "winner": "a",
-          "correct": true
-        },
-        {
-          "a": "Aiemann Zahabi",
-          "b": "Sean O'Malley",
-          "probA": 0.21648221201319895,
-          "winner": "b",
-          "correct": true
-        },
-        {
-          "a": "Alex Pereira",
-          "b": "Ciryl Gane",
-          "probA": 0.564239536258353,
-          "winner": "b",
-          "correct": false
-        },
-        {
-          "a": "Justin Gaethje",
-          "b": "Ilia Topuria",
-          "probA": 0.23869311535941312,
-          "winner": "a",
-          "correct": false
-        }
-      ],
-      "accuracy": 0.7142857142857143,
-      "logLoss": 0.583161229760125
     }
   ],
   "reproducibility": {
-    "dataVersion": "06ac0c45f4e9",
+    "dataVersion": "872c32a2fc59",
     "oddsDataVersion": "d03e93106059",
     "featurePipeline": "features-3",
-    "codeCommit": "bdec93ff27af1d2bfa614e0e6910c79694543f6d",
+    "codeCommit": "d1a993642fca85e7e664e152599e99b1c7a17b8e",
     "codeDirty": false,
     "node": "v22.23.5",
     "seed": 20261025,
