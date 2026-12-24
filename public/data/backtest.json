@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T05:41:43.729Z",
+  "generatedAt": "2026-12-24T13:37:58.687Z",
   "dataset": {
     "source": "https://github.com/Greco1899/scrape_ufc_stats",
     "license": "GPL-3.0 (repository LICENSE file)",
     "upstream": "ufcstats.com (scraped by the repository author)",
-    "retrievedAt": "2026-12-24T05:37:49.731Z",
+    "retrievedAt": "2026-12-24T13:34:24.305Z",
     "files": [
       {
         "name": "ufc_event_details.csv",
@@ -3110,7 +3110,7 @@
     "attribution": "UFC Fights (2010-2020) with Betting Odds, OpenML dataset 43464, CC BY 4.0. The original uploader is not named in the OpenML metadata.",
     "md5": "5a25fab3ff4bd389d40ce432462e4443",
     "bytes": 545652,
-    "retrievedAt": "2026-12-24T05:41:43.587Z"
+    "retrievedAt": "2026-12-24T13:37:58.525Z"
   },
   "recentEvents": [
     {
@@ -5452,7 +5452,7 @@
     "dataVersion": "872c32a2fc59",
     "oddsDataVersion": "d03e93106059",
     "featurePipeline": "features-3",
-    "codeCommit": "d0f5fb78b29ed30d49569428644ffd64772a2eed",
+    "codeCommit": "5da9f7d5c230869f932685473bfa48b1b5604962",
     "codeDirty": false,
     "node": "v22.24.0",
     "seed": 20261025,
